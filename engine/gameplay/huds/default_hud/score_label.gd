@@ -1,0 +1,38 @@
+extends Label
+
+
+
+@export var separator: String = "-"
+
+var rating_manager: RatingManager
+
+
+func _ready() -> void:
+	rating_manager = get_tree().get_first_node_in_group(&"RatingManager")
+
+	if rating_manager:
+		rating_manager.changed.connect(update_score_label)
+
+
+func _on_hud_setup() -> void:
+	update_score_label()
+
+
+func update_score_label() -> void:
+	if not rating_manager:
+		return
+
+	var accuracy_string: String = "N/A"
+	if rating_manager._total_notes_hit > 0:
+		accuracy_string = "%.2f%%" % [
+			floorf(rating_manager.get_accuracy() * 100.0) / 100.0,
+		]
+
+	text = "Score:%d %s Misses:%d %s Accuracy:%s (%s)" % [
+		rating_manager.score,
+		separator,
+		rating_manager.misses,
+		separator,
+		accuracy_string,
+		&"N/A" if accuracy_string == "N/A" else rating_manager.get_rank(),
+	]

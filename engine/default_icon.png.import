@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://6hlha56pn1t4"
+path="res://.godot/imported/default_icon.png-8326be160fed32fc94cca424140a186a.image"
+
+[deps]
+
+source_file="res://engine/default_icon.png"
+dest_files=["res://.godot/imported/default_icon.png-8326be160fed32fc94cca424140a186a.image"]
+
+[params]
+
