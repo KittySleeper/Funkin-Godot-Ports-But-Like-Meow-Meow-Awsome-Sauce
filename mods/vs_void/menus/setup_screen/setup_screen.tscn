@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://yjlk6wuu4l6"]
+
+[ext_resource type="Script" uid="uid://b7y2ppwtjiun4" path="res://mods/vs_void/menus/setup_screen/setup_screen.gd" id="1_ug44i"]
+[ext_resource type="Script" uid="uid://b6ydf4mbyjiwc" path="res://engine/common/alphabet/alphabet.gd" id="2_0iphh"]
+
+[node name="SetupScreen" type="Node2D" unique_id=1683777405 node_paths=PackedStringArray("options")]
+script = ExtResource("1_ug44i")
+options = [NodePath("Root/Yes"), NodePath("Root/No")]
+
+[node name="Root" type="Node2D" parent="." unique_id=45333238]
+position = Vector2(640, 360)
+
+[node name="WelcomeLabel" type="Node2D" parent="Root" unique_id=212462775]
+position = Vector2(0, -64)
+script = ExtResource("2_0iphh")
+text = "Hello! It looks like you
+don't have a save yet,
+
+Would you like to quickly
+open options before
+you start playing?"
+centered = true
+horizontal_alignment = "Center"
+
+[node name="Yes" type="Node2D" parent="Root" unique_id=916286500]
+position = Vector2(-180, 240)
+script = ExtResource("2_0iphh")
+text = "yes"
+centered = true
+horizontal_alignment = "Center"
+
+[node name="No" type="Node2D" parent="Root" unique_id=1999909321]
+modulate = Color(1, 1, 1, 0.6)
+position = Vector2(180, 240)
+script = ExtResource("2_0iphh")
+text = "no"
+centered = true
+horizontal_alignment = "Center"

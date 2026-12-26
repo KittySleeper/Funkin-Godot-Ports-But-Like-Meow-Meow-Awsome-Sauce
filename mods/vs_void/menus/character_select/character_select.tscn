@@ -1,0 +1,388 @@
+[gd_scene format=3 uid="uid://d4ei47frcvxtt"]
+
+[ext_resource type="Script" uid="uid://crlihg3clgt4n" path="res://mods/vs_void/menus/character_select/character_select.gd" id="1_0mkf1"]
+[ext_resource type="Texture2D" uid="uid://e1m72gng5lrw" path="res://mods/vs_void/menus/character_select/characters/bf/title.png" id="3_xf4ma"]
+[ext_resource type="PackedScene" uid="uid://cs8v8dkux6nc1" path="res://mods/vs_void/menus/character_select/characters/bf/bf.tscn" id="4_pvui0"]
+[ext_resource type="PackedScene" uid="uid://bnbkiq8fyom50" path="res://mods/vs_void/menus/character_select/characters/gf/gf.tscn" id="5_vudb4"]
+[ext_resource type="AudioStream" uid="uid://b4nqvr8u8s230" path="res://mods/vs_void/menus/character_select/theme.ogg" id="11_t0ym7"]
+[ext_resource type="AudioStream" uid="uid://dxnmlymowxkq0" path="res://mods/vs_void/menus/character_select/scroll.ogg" id="12_y170x"]
+[ext_resource type="AudioStream" uid="uid://b5mbcpmkr3l55" path="res://mods/vs_void/menus/character_select/confirm.ogg" id="13_c4bx8"]
+[ext_resource type="AudioStream" uid="uid://cox5m46dcg57y" path="res://mods/vs_void/menus/character_select/cancel.ogg" id="14_6340k"]
+[ext_resource type="Texture2D" uid="uid://c3oojbgceqk2i" path="res://mods/vs_void/menus/character_select/background/bg.png" id="15_sfvuo"]
+[ext_resource type="Script" uid="uid://c5ju3u657fyae" path="res://addons/gdanimate/animate_symbol_2d.gd" id="16_l1h2e"]
+[ext_resource type="Script" uid="uid://dy4vnmv4435ty" path="res://addons/gdanimate/formats/animate_symbol_library.gd" id="17_i7ub1"]
+[ext_resource type="Script" uid="uid://dkyyuwqo0dy7q" path="res://addons/gdanimate/formats/texture_atlas/atlas.gd" id="18_pwodw"]
+[ext_resource type="SpriteFrames" uid="uid://dv1uj67fi7ii1" path="res://mods/vs_void/menus/character_select/background/stage.res" id="19_3ldp8"]
+[ext_resource type="Texture2D" uid="uid://cfledt83jj1al" path="res://mods/vs_void/menus/character_select/background/curtains.png" id="20_kt3aq"]
+[ext_resource type="Texture2D" uid="uid://ebdqe3v8gt0l" path="res://mods/vs_void/menus/character_select/background/character_light.png" id="21_dlv5p"]
+[ext_resource type="Script" uid="uid://u0ic25erbfqp" path="res://engine/common/backbuffer_copy_control.gd" id="22_i1smw"]
+[ext_resource type="Shader" uid="uid://m135j34o0ros" path="res://engine/common/shaders/emulated_blend_modes.gdshader" id="23_qa116"]
+[ext_resource type="Texture2D" uid="uid://bv87p132bg7yd" path="res://mods/vs_void/menus/character_select/background/fg_blur.png" id="24_272ld"]
+[ext_resource type="Shader" uid="uid://6gsj2dn7isyx" path="res://mods/vs_void/menus/character_select/mosaic_shader.gdshader" id="25_uxu4y"]
+[ext_resource type="Texture2D" uid="uid://dgnmy0e43iycx" path="res://mods/vs_void/menus/character_select/background/choose_dark.png" id="26_y80xx"]
+[ext_resource type="SpriteFrames" uid="uid://cm5l6fi650wed" path="res://mods/vs_void/menus/character_select/background/choose_blur.res" id="27_8tcme"]
+[ext_resource type="SpriteFrames" uid="uid://0pgxgtbxn7ch" path="res://mods/vs_void/menus/character_select/background/choose_backing.res" id="28_r5ood"]
+[ext_resource type="Texture2D" uid="uid://c6f3l0jvghqd0" path="res://mods/vs_void/menus/character_select/background/choose_dipshit.png" id="29_fanej"]
+[ext_resource type="Shader" uid="uid://bgwusoh6kicj3" path="res://engine/common/shaders/adjust_hscb.gdshader" id="30_3ou7l"]
+[ext_resource type="Texture2D" uid="uid://bgpmnsxmejyl" path="res://mods/vs_void/menus/character_select/characters/locked/icon.png" id="31_te3w0"]
+[ext_resource type="SpriteFrames" uid="uid://onoyfni34amh" path="res://mods/vs_void/menus/character_select/characters/icon.res" id="32_mnuqe"]
+[ext_resource type="SpriteFrames" uid="uid://c2m2qt0q6f57i" path="res://mods/vs_void/menus/character_select/characters/bf/icon.res" id="33_xnevo"]
+[ext_resource type="Material" uid="uid://h6uy4lto3tyx" path="res://engine/common/shaders/blend_additive.tres" id="34_o14x4"]
+[ext_resource type="Texture2D" uid="uid://csxfrjkmroolt" path="res://mods/vs_void/menus/character_select/selection_box/selector.png" id="35_uvpd0"]
+[ext_resource type="Script" uid="uid://dped656kdd3e7" path="res://mods/vs_void/menus/character_select/follower.gd" id="36_cmsma"]
+[ext_resource type="SpriteFrames" uid="uid://cqmrbt4q2gmsj" path="res://mods/vs_void/menus/character_select/selection_box/selector.tres" id="37_inikv"]
+[ext_resource type="Script" uid="uid://mlp1yy74q3d0" path="res://mods/vs_void/menus/character_select/camera.gd" id="38_obb56"]
+
+[sub_resource type="Resource" id="Resource_8nvxi"]
+script = ExtResource("18_pwodw")
+folder = "res://mods/funkin/menus/character_select/background/crowd"
+render_mode = "Performance"
+metadata/_custom_type_script = "uid://dkyyuwqo0dy7q"
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_xae3q"]
+blend_mode = 3
+
+[sub_resource type="Resource" id="Resource_tyvfc"]
+script = ExtResource("18_pwodw")
+folder = "res://mods/funkin/menus/character_select/background/bar"
+render_mode = "Performance"
+metadata/_custom_type_script = "uid://dkyyuwqo0dy7q"
+
+[sub_resource type="Resource" id="Resource_37ee5"]
+script = ExtResource("18_pwodw")
+folder = "res://mods/funkin/menus/character_select/background/speakers"
+render_mode = "Performance"
+metadata/_custom_type_script = "uid://dkyyuwqo0dy7q"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wrayq"]
+shader = ExtResource("23_qa116")
+shader_parameter/blend_mode = 2
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5akvo"]
+shader = ExtResource("25_uxu4y")
+shader_parameter/block_size = Vector2(1, 1)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_cggar"]
+blend_mode = 1
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_q65u0"]
+shader = ExtResource("30_3ou7l")
+shader_parameter/hue = 0.0
+shader_parameter/saturation = 0.0
+shader_parameter/contrast = 0.0
+shader_parameter/brightness = 0.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sayuy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("31_te3w0")
+}],
+"loop": 0,
+"name": &"lock",
+"speed": 24.0
+}]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_apdom"]
+shader = ExtResource("30_3ou7l")
+shader_parameter/hue = 15.0
+shader_parameter/saturation = 0.0
+shader_parameter/contrast = 0.0
+shader_parameter/brightness = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8pn6j"]
+shader = ExtResource("30_3ou7l")
+shader_parameter/hue = 30.0
+shader_parameter/saturation = 0.0
+shader_parameter/contrast = 0.0
+shader_parameter/brightness = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pwyd4"]
+shader = ExtResource("30_3ou7l")
+shader_parameter/hue = 60.0
+shader_parameter/saturation = 0.0
+shader_parameter/contrast = 0.0
+shader_parameter/brightness = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7ptoq"]
+shader = ExtResource("30_3ou7l")
+shader_parameter/hue = 60.0
+shader_parameter/saturation = 0.0
+shader_parameter/contrast = 0.0
+shader_parameter/brightness = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5ydai"]
+shader = ExtResource("30_3ou7l")
+shader_parameter/hue = 75.0
+shader_parameter/saturation = 0.0
+shader_parameter/contrast = 0.0
+shader_parameter/brightness = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_twrlh"]
+shader = ExtResource("30_3ou7l")
+shader_parameter/hue = 90.0
+shader_parameter/saturation = 0.0
+shader_parameter/contrast = 0.0
+shader_parameter/brightness = 0.0
+
+[node name="CharacterSelect" type="Node2D" unique_id=1836175676 node_paths=PackedStringArray("camera_2d", "fade_rect", "speakers", "character_selector", "choose_dipshit", "dipshit_backing", "character_options", "selector", "title", "characters_parent", "player", "spectator", "music", "scroll", "confirm", "cancel")]
+script = ExtResource("1_0mkf1")
+camera_2d = NodePath("Camera2D")
+fade_rect = NodePath("FadeRect")
+speakers = NodePath("MainScene/StageSpeakers/Sprite")
+character_selector = NodePath("SelectionHUD")
+choose_dipshit = NodePath("SelectionHUD/Text")
+dipshit_backing = NodePath("SelectionHUD/TextShadow")
+character_options = NodePath("SelectionHUD/CharacterOptions")
+selector = NodePath("SelectionHUD/Selector")
+title = NodePath("MainScene/CharacterNameSprite")
+characters_parent = NodePath("MainScene/CharactersParent")
+player = NodePath("MainScene/CharactersParent/BF")
+spectator = NodePath("MainScene/CharactersParent/GF")
+music = NodePath("Sounds/Music")
+scroll = NodePath("Sounds/Scroll")
+confirm = NodePath("Sounds/Confirm")
+cancel = NodePath("Sounds/Cancel")
+
+[node name="Sounds" type="Node" parent="." unique_id=2116847338]
+
+[node name="Music" type="AudioStreamPlayer" parent="Sounds" unique_id=1334339865]
+stream = ExtResource("11_t0ym7")
+bus = &"Music"
+
+[node name="Scroll" type="AudioStreamPlayer" parent="Sounds" unique_id=1786441825]
+stream = ExtResource("12_y170x")
+max_polyphony = 2
+bus = &"SFX"
+
+[node name="Confirm" type="AudioStreamPlayer" parent="Sounds" unique_id=1174258553]
+stream = ExtResource("13_c4bx8")
+bus = &"SFX"
+
+[node name="Cancel" type="AudioStreamPlayer" parent="Sounds" unique_id=1690688925]
+stream = ExtResource("14_6340k")
+bus = &"SFX"
+
+[node name="MainScene" type="Node2D" parent="." unique_id=198543329]
+
+[node name="Background" type="Parallax2D" parent="MainScene" unique_id=1868511915]
+scroll_scale = Vector2(0.1, 0.1)
+
+[node name="Sprite" type="Sprite2D" parent="MainScene/Background" unique_id=2010011887]
+position = Vector2(633.5, 204)
+texture = ExtResource("15_sfvuo")
+
+[node name="Crowd" type="Parallax2D" parent="MainScene" unique_id=282921937]
+scroll_scale = Vector2(0.3, 0.3)
+
+[node name="Sprite" type="Node2D" parent="MainScene/Crowd" unique_id=192690567]
+position = Vector2(-75, 209)
+script = ExtResource("16_l1h2e")
+symbol_libraries = Array[ExtResource("17_i7ub1")]([SubResource("Resource_8nvxi")])
+symbol = &"crowd"
+loop = true
+autoplay = &"crowd"
+centered = false
+
+[node name="Stage" type="AnimatedSprite2D" parent="MainScene" unique_id=408776011]
+position = Vector2(-40, 391)
+sprite_frames = ExtResource("19_3ldp8")
+animation = &"stage full instance 1"
+autoplay = "stage full instance 1"
+centered = false
+
+[node name="Curtains" type="Parallax2D" parent="MainScene" unique_id=1077082251]
+scroll_scale = Vector2(1.4, 1.4)
+
+[node name="Sprite" type="Sprite2D" parent="MainScene/Curtains" unique_id=1651862986]
+position = Vector2(-47, -49)
+texture = ExtResource("20_kt3aq")
+centered = false
+
+[node name="Bar" type="Parallax2D" parent="MainScene" unique_id=908010566]
+scroll_scale = Vector2(0, 0.7)
+
+[node name="Sprite" type="Node2D" parent="MainScene/Bar" unique_id=1814565018]
+material = SubResource("CanvasItemMaterial_xae3q")
+position = Vector2(0, 55)
+script = ExtResource("16_l1h2e")
+symbol_libraries = Array[ExtResource("17_i7ub1")]([SubResource("Resource_tyvfc")])
+symbol = &"name bar animated"
+loop = true
+autoplay = &"name bar animated"
+centered = false
+
+[node name="PlayerLight" type="Sprite2D" parent="MainScene" unique_id=394656920]
+position = Vector2(800, 250)
+texture = ExtResource("21_dlv5p")
+centered = false
+
+[node name="SpectatorLight" type="Sprite2D" parent="MainScene" unique_id=170358364]
+position = Vector2(180, 240)
+texture = ExtResource("21_dlv5p")
+centered = false
+
+[node name="CharactersParent" type="Node2D" parent="MainScene" unique_id=153096142]
+
+[node name="GF" parent="MainScene/CharactersParent" unique_id=87052843 instance=ExtResource("5_vudb4")]
+
+[node name="BF" parent="MainScene/CharactersParent" unique_id=1201775806 instance=ExtResource("4_pvui0")]
+
+[node name="StageSpeakers" type="Parallax2D" parent="MainScene" unique_id=862958292]
+scroll_scale = Vector2(1.8, 1.8)
+
+[node name="Sprite" type="Node2D" parent="MainScene/StageSpeakers" unique_id=969833391]
+position = Vector2(-73, 421)
+script = ExtResource("16_l1h2e")
+symbol_libraries = Array[ExtResource("17_i7ub1")]([SubResource("Resource_37ee5")])
+symbol = &"Speakers ALL"
+centered = false
+
+[node name="BackBufferCopy" type="Control" parent="MainScene" unique_id=261698799]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -125.0
+offset_top = 170.0
+offset_right = 1442.0
+offset_bottom = 728.0
+script = ExtResource("22_i1smw")
+metadata/_custom_type_script = "uid://u0ic25erbfqp"
+
+[node name="ForegroundBlur" type="Sprite2D" parent="MainScene" unique_id=1998309422]
+material = SubResource("ShaderMaterial_wrayq")
+position = Vector2(-125, 170)
+texture = ExtResource("24_272ld")
+centered = false
+
+[node name="CharacterNameSprite" type="Sprite2D" parent="MainScene" unique_id=283159390]
+material = SubResource("ShaderMaterial_5akvo")
+position = Vector2(1008, 100)
+scale = Vector2(0.77, 0.77)
+texture = ExtResource("3_xf4ma")
+
+[node name="SelectionHUD" type="Node2D" parent="." unique_id=700638000]
+position = Vector2(640, 0)
+
+[node name="Background" type="Sprite2D" parent="SelectionHUD" unique_id=1947203500]
+modulate = Color(1, 1, 1, 0.5)
+position = Vector2(-3, 296)
+texture = ExtResource("26_y80xx")
+
+[node name="TextGlow" type="AnimatedSprite2D" parent="SelectionHUD" unique_id=1000938082]
+material = SubResource("CanvasItemMaterial_cggar")
+position = Vector2(-208, -65)
+sprite_frames = ExtResource("27_8tcme")
+animation = &"CHOOSE vertical offset instance 1"
+autoplay = "CHOOSE vertical offset instance 1"
+centered = false
+
+[node name="TextShadow" type="AnimatedSprite2D" parent="SelectionHUD" unique_id=273842877]
+material = SubResource("CanvasItemMaterial_cggar")
+position = Vector2(-204, -17)
+sprite_frames = ExtResource("28_r5ood")
+animation = &"CHOOSE horizontal offset instance 1"
+autoplay = "CHOOSE horizontal offset instance 1"
+centered = false
+
+[node name="Text" type="Sprite2D" parent="SelectionHUD" unique_id=1883424809]
+position = Vector2(-201, -13)
+texture = ExtResource("29_fanej")
+centered = false
+
+[node name="CharacterOptions" type="Node2D" parent="SelectionHUD" unique_id=1414144150]
+
+[node name="1" type="AnimatedSprite2D" parent="SelectionHUD/CharacterOptions" unique_id=1765328847]
+material = SubResource("ShaderMaterial_q65u0")
+position = Vector2(-120.5, 198)
+sprite_frames = SubResource("SpriteFrames_sayuy")
+animation = &"lock"
+
+[node name="2" type="AnimatedSprite2D" parent="SelectionHUD/CharacterOptions" unique_id=164795013]
+material = SubResource("ShaderMaterial_apdom")
+position = Vector2(-11.5, 198)
+sprite_frames = SubResource("SpriteFrames_sayuy")
+animation = &"lock"
+
+[node name="3" type="AnimatedSprite2D" parent="SelectionHUD/CharacterOptions" unique_id=489816379]
+material = SubResource("ShaderMaterial_8pn6j")
+position = Vector2(108.5, 198)
+sprite_frames = SubResource("SpriteFrames_sayuy")
+animation = &"lock"
+
+[node name="4" type="AnimatedSprite2D" parent="SelectionHUD/CharacterOptions" unique_id=520576162]
+position = Vector2(-108.5, 322)
+sprite_frames = ExtResource("32_mnuqe")
+animation = &"PICO ICON"
+metadata/key = &"pico"
+
+[node name="5" type="AnimatedSprite2D" parent="SelectionHUD/CharacterOptions" unique_id=1494102221]
+position = Vector2(0, 322)
+sprite_frames = ExtResource("33_xnevo")
+animation = &"BF ICON"
+metadata/key = &"bf"
+
+[node name="6" type="AnimatedSprite2D" parent="SelectionHUD/CharacterOptions" unique_id=1268794391]
+material = SubResource("ShaderMaterial_pwyd4")
+position = Vector2(108.5, 321)
+sprite_frames = SubResource("SpriteFrames_sayuy")
+animation = &"lock"
+
+[node name="7" type="AnimatedSprite2D" parent="SelectionHUD/CharacterOptions" unique_id=1435043754]
+material = SubResource("ShaderMaterial_7ptoq")
+position = Vector2(-114.5, 428)
+sprite_frames = SubResource("SpriteFrames_sayuy")
+animation = &"lock"
+
+[node name="8" type="AnimatedSprite2D" parent="SelectionHUD/CharacterOptions" unique_id=340074258]
+material = SubResource("ShaderMaterial_5ydai")
+position = Vector2(-3.5, 428)
+sprite_frames = SubResource("SpriteFrames_sayuy")
+animation = &"lock"
+
+[node name="9" type="AnimatedSprite2D" parent="SelectionHUD/CharacterOptions" unique_id=2046762495]
+material = SubResource("ShaderMaterial_twrlh")
+position = Vector2(114.5, 428)
+sprite_frames = SubResource("SpriteFrames_sayuy")
+animation = &"lock"
+
+[node name="SelectorFarBack" type="Sprite2D" parent="SelectionHUD" unique_id=849339914 node_paths=PackedStringArray("target")]
+modulate = Color(0.235294, 0.454902, 0.968627, 1)
+material = ExtResource("34_o14x4")
+position = Vector2(-2, 323)
+texture = ExtResource("35_uvpd0")
+script = ExtResource("36_cmsma")
+target = NodePath("../Selector")
+speed = 16.0
+
+[node name="SelectorBack" type="Sprite2D" parent="SelectionHUD" unique_id=1422033655 node_paths=PackedStringArray("target")]
+modulate = Color(0.243137, 0.733333, 1, 1)
+material = ExtResource("34_o14x4")
+position = Vector2(-2, 323)
+texture = ExtResource("35_uvpd0")
+script = ExtResource("36_cmsma")
+target = NodePath("../Selector")
+speed = 20.0
+
+[node name="Selector" type="AnimatedSprite2D" parent="SelectionHUD" unique_id=446672872]
+position = Vector2(-2, 323)
+sprite_frames = ExtResource("37_inikv")
+animation = &"idle"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=472909301]
+position = Vector2(640, 360)
+limit_left = -25
+limit_top = -26
+limit_right = 1296
+limit_bottom = 720
+limit_smoothed = true
+position_smoothing_enabled = true
+script = ExtResource("38_obb56")
+
+[node name="FadeRect" type="ColorRect" parent="." unique_id=351425751]
+offset_left = -217.0
+offset_top = -232.0
+offset_right = 1554.0
+offset_bottom = 937.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+metadata/_edit_lock_ = true

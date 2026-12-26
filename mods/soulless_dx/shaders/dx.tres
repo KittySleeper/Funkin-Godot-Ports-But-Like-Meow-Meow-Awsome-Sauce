@@ -1,0 +1,6 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://d17yoaekrmqx5"]
+
+[ext_resource type="Shader" uid="uid://dnoe7d8l7m7pt" path="res://mods/soulless_dx/shaders/dx.gdshader" id="1_n6lh6"]
+
+[resource]
+shader = ExtResource("1_n6lh6")

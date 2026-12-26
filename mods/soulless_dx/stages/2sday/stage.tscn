@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://ckvgoc323yy81"]
+
+[ext_resource type="Script" uid="uid://ud3qxx7jtefs" path="res://mods/soulless_dx/stages/2sday/stage.gd" id="1_mjloo"]
+[ext_resource type="Script" uid="uid://dvnwbtnvi747m" path="res://engine/gameplay/stages/character_preview.gd" id="2_abca1"]
+[ext_resource type="Texture2D" uid="uid://cu4axxsitf5d5" path="res://mods/soulless_dx/stages/2sday/pole.png" id="2_kdo31"]
+[ext_resource type="Texture2D" uid="uid://cjkbt2m6hc5f3" path="res://mods/soulless_dx/stages/2sday/buildings.png" id="2_mjloo"]
+[ext_resource type="Texture2D" uid="uid://dfxn8brd4y3t7" path="res://mods/soulless_dx/stages/2sday/train.png" id="3_mjloo"]
+
+[node name="2SDAY" type="Node2D" unique_id=741115307 node_paths=PackedStringArray("spawn_spectator", "spawn_player", "spawn_opponent")]
+script = ExtResource("1_mjloo")
+default_zoom = 0.6
+spawn_spectator = NodePath("SpectatorSpawn")
+spawn_player = NodePath("PlayerSpawn")
+spawn_opponent = NodePath("OpponentSpawn")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1121419880]
+offset_left = -3897.0
+offset_top = -3897.0
+offset_right = 3937.0
+offset_bottom = 3937.0
+color = Color(0.8, 0.8, 0.8, 1)
+
+[node name="buildings" type="Parallax2D" parent="." unique_id=640986560]
+modulate = Color(0.8, 0.8, 0.8, 1)
+scroll_offset = Vector2(0, -79.99999)
+repeat_size = Vector2(1223.415, 0)
+autoscroll = Vector2(-3000, 0)
+repeat_times = 16
+
+[node name="buildings" type="Sprite2D" parent="buildings" unique_id=1938072944]
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_mjloo")
+
+[node name="buildings2" type="Parallax2D" parent="." unique_id=1675271413]
+scroll_scale = Vector2(0.6, 1)
+scroll_offset = Vector2(0, -32)
+repeat_size = Vector2(1838.97, 0)
+autoscroll = Vector2(-3000, 0)
+repeat_times = 16
+
+[node name="buildings" type="Sprite2D" parent="buildings2" unique_id=1030756002]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("2_mjloo")
+
+[node name="pole" type="Parallax2D" parent="." unique_id=1360383345]
+scroll_scale = Vector2(0.8, 1)
+repeat_size = Vector2(3445.14, 0)
+autoscroll = Vector2(-4000, 0)
+repeat_times = 16
+
+[node name="pole" type="Sprite2D" parent="pole" unique_id=819115702]
+position = Vector2(9.999999, -9.999999)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_kdo31")
+
+[node name="Train" type="Sprite2D" parent="." unique_id=591943092]
+position = Vector2(0, 550)
+texture = ExtResource("3_mjloo")
+
+[node name="SpectatorSpawn" type="Marker2D" parent="." unique_id=1964904064]
+visible = false
+position = Vector2(0, 156)
+script = ExtResource("2_abca1")
+
+[node name="PlayerSpawn" type="Marker2D" parent="." unique_id=1242627047]
+position = Vector2(639, 150)
+script = ExtResource("2_abca1")
+character_path = "uid://dlemqyxupe5t"
+
+[node name="OpponentSpawn" type="Marker2D" parent="." unique_id=1894938374]
+position = Vector2(-497, 158)
+script = ExtResource("2_abca1")
+character_path = "uid://b25qsegcmry08"

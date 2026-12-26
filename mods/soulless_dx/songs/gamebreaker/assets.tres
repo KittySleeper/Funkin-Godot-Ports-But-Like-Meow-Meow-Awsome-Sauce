@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SongAssets" format=3 uid="uid://cx8y6b3va6nyy"]
+
+[ext_resource type="PackedScene" uid="uid://buuo6ptdn4ayd" path="res://mods/soulless_dx/characters/gamebreaker/dx/phase1.tscn" id="1_pt63n"]
+[ext_resource type="Script" uid="uid://dk2lxfhv5lvf4" path="res://engine/gameplay/songs/assets.gd" id="1_vts8v"]
+[ext_resource type="PackedScene" uid="uid://cqpv1furiplv7" path="res://mods/soulless_dx/characters/gamebreaker/pico/phase1.tscn" id="2_c7x2o"]
+[ext_resource type="PackedScene" uid="uid://l1dqw6ovt7lg" path="res://engine/gameplay/characters/empty.tscn" id="3_gpyjv"]
+[ext_resource type="PackedScene" uid="uid://ctgwwyeponyw3" path="res://mods/soulless_dx/stages/gamebreaker/stage.tscn" id="5_cmuij"]
+
+[resource]
+script = ExtResource("1_vts8v")
+player = ExtResource("2_c7x2o")
+spectator = ExtResource("3_gpyjv")
+opponent = ExtResource("1_pt63n")
+stage = ExtResource("5_cmuij")
+metadata/_custom_type_script = "uid://dk2lxfhv5lvf4"

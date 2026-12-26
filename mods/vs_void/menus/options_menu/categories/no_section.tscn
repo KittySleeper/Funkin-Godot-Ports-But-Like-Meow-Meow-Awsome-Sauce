@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://qs0tm8wc7ci4"]
+
+[ext_resource type="Script" uid="uid://dg6we4tla2a53" path="res://mods/vs_void/menus/options_menu/categories/category_base.gd" id="1_dis7t"]
+[ext_resource type="Script" uid="uid://b6ydf4mbyjiwc" path="res://engine/common/alphabet/alphabet.gd" id="2_3stpf"]
+
+[node name="None" type="Node2D" unique_id=258251732]
+script = ExtResource("1_dis7t")
+
+[node name="Label" type="Node2D" parent="." unique_id=757009502]
+script = ExtResource("2_3stpf")
+text = "sorry!
+this section is unfinished!"
+centered = true
+horizontal_alignment = "Center"

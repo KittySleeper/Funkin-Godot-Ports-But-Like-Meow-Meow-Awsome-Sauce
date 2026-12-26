@@ -1,0 +1,7 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://cb5ywdrgsl4ep"]
+
+[ext_resource type="FontFile" uid="uid://cx48ouemv0m7j" path="res://mods/soulless_dx/fonts/ComicSansBOLD.ttf" id="1_3glnt"]
+
+[resource]
+font = ExtResource("1_3glnt")
+font_size = 65

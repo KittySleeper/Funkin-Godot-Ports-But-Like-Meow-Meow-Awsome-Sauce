@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://tqdjt3se3in0"]
+
+[ext_resource type="Script" uid="uid://du2nl30lbhird" path="res://mods/vs_void/menus/options_menu/categories/accessibility.gd" id="1_mff23"]
+[ext_resource type="Script" uid="uid://beq2lcone4bba" path="res://mods/vs_void/menus/options_menu/options/checkbox/checkbox.gd" id="2_qpob2"]
+[ext_resource type="Script" uid="uid://b6ydf4mbyjiwc" path="res://engine/common/alphabet/alphabet.gd" id="3_h4ky8"]
+[ext_resource type="SpriteFrames" uid="uid://del3vtk3iwivv" path="res://mods/vs_void/menus/options_menu/options/checkbox/checkbox.res" id="4_lyj28"]
+
+[node name="Accessibility" type="Node2D" unique_id=836521435 node_paths=PackedStringArray("selected_option")]
+position = Vector2(-320, 0)
+script = ExtResource("1_mff23")
+selected_option = NodePath("FlashingLights")
+
+[node name="FlashingLights" type="Node2D" parent="." unique_id=1168581670 node_paths=PackedStringArray("alphabet", "checkbox")]
+position = Vector2(73, 0)
+script = ExtResource("2_qpob2")
+key = &"flashing_lights"
+alphabet = NodePath("Label")
+checkbox = NodePath("Checkbox")
+
+[node name="Label" type="Node2D" parent="FlashingLights" unique_id=1130308851]
+script = ExtResource("3_h4ky8")
+text = "flashing lights"
+centered = true
+
+[node name="Checkbox" type="AnimatedSprite2D" parent="FlashingLights" unique_id=259587310]
+position = Vector2(421, 0)
+scale = Vector2(0.8, 0.8)
+sprite_frames = ExtResource("4_lyj28")
+animation = &"selected"
+offset = Vector2(-5, -35)
+
+[connection signal="animation_finished" from="FlashingLights/Checkbox" to="FlashingLights" method="_on_checkbox_animation_finished"]

@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://bdxb4ihofri2o"]
+
+[ext_resource type="Script" uid="uid://bn5n82vuwrrl8" path="res://engine/gameplay/stages/stage.gd" id="1_j53i3"]
+[ext_resource type="Script" uid="uid://dvnwbtnvi747m" path="res://engine/gameplay/stages/character_preview.gd" id="2_7xmp7"]
+[ext_resource type="Texture2D" uid="uid://bn6or8p4rul4c" path="res://mods/vs_void/stages/oblivion/tintedSpaceBG.png" id="2_uc7g5"]
+[ext_resource type="Texture2D" uid="uid://bdkisho01av8k" path="res://mods/vs_void/stages/oblivion/oblivionDark1.png" id="3_frvwl"]
+[ext_resource type="Texture2D" uid="uid://cmq2rkx4wch61" path="res://mods/vs_void/stages/oblivion/oblivionDark2.png" id="4_6tsm2"]
+[ext_resource type="Texture2D" uid="uid://cxhaimkg3nk48" path="res://mods/vs_void/stages/oblivion/oblivionDark3.png" id="5_bhqen"]
+[ext_resource type="Texture2D" uid="uid://chhnmmx0086yt" path="res://mods/vs_void/stages/oblivion/oblivionSpace.png" id="6_0qxlm"]
+[ext_resource type="Texture2D" uid="uid://br25v0y5j30v" path="res://mods/vs_void/stages/oblivion/holoBroken.png" id="6_2fif6"]
+[ext_resource type="SpriteFrames" uid="uid://dpx18801uvqwf" path="res://mods/vs_void/stages/oblivion/neoBop.res" id="7_2fif6"]
+[ext_resource type="Script" uid="uid://xcwf8fppek0h" path="res://engine/common/animated_sprite.gd" id="8_uxtvq"]
+[ext_resource type="SpriteFrames" uid="uid://dglpo53kqogos" path="res://mods/vs_void/stages/oblivion/spacestage.res" id="10_uxtvq"]
+[ext_resource type="Texture2D" uid="uid://kcwbdg6ds4jn" path="res://mods/vs_void/stages/oblivion/spacerocksFG.png" id="11_03g0f"]
+[ext_resource type="Texture2D" uid="uid://dr08hn7pjpoek" path="res://mods/vs_void/stages/oblivion/camTint.png" id="13_d40ln"]
+
+[node name="Oblivion" type="Node2D" unique_id=741115307 node_paths=PackedStringArray("spawn_spectator", "spawn_player", "spawn_opponent")]
+script = ExtResource("1_j53i3")
+default_zoom = 0.6
+spawn_spectator = NodePath("SpectatorSpawn")
+spawn_player = NodePath("PlayerSpawn")
+spawn_opponent = NodePath("OpponentSpawn")
+
+[node name="TintedSpaceBg" type="Parallax2D" parent="." unique_id=413702011]
+scroll_scale = Vector2(0.1, 0.1)
+
+[node name="TintedSpaceBg" type="Sprite2D" parent="TintedSpaceBg" unique_id=1427599295]
+position = Vector2(-500, -220)
+scale = Vector2(1.7, 1.7)
+texture = ExtResource("2_uc7g5")
+centered = false
+
+[node name="OblivionDark1" type="Parallax2D" parent="." unique_id=1827421740]
+scroll_scale = Vector2(0.1, 0.1)
+
+[node name="OblivionDark1" type="Sprite2D" parent="OblivionDark1" unique_id=1158985270]
+position = Vector2(-720, -240)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("3_frvwl")
+centered = false
+
+[node name="OblivionDark2" type="Parallax2D" parent="." unique_id=1229742987]
+scroll_scale = Vector2(0.22, 0.22)
+
+[node name="OblivionDark2" type="Sprite2D" parent="OblivionDark2" unique_id=90099857]
+position = Vector2(-720, -240)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("4_6tsm2")
+centered = false
+
+[node name="OblivionDark3" type="Parallax2D" parent="." unique_id=217211021]
+scroll_scale = Vector2(0.35, 0.35)
+
+[node name="OblivionDark3" type="Sprite2D" parent="OblivionDark3" unique_id=1162870619]
+position = Vector2(-720, -240)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("5_bhqen")
+centered = false
+
+[node name="HoloBroken" type="Parallax2D" parent="." unique_id=1772395329]
+
+[node name="HoloBroken" type="Sprite2D" parent="HoloBroken" unique_id=2099260442]
+position = Vector2(515.9999, 200)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("6_2fif6")
+
+[node name="OblivionSpace" type="Parallax2D" parent="." unique_id=1809494730]
+visible = false
+scroll_scale = Vector2(0.45, 0.45)
+
+[node name="OblivionSpace" type="Sprite2D" parent="OblivionSpace" unique_id=1202894138]
+position = Vector2(-900, 200)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("6_0qxlm")
+centered = false
+
+[node name="NeoBoppin" type="Parallax2D" parent="." unique_id=658032793]
+scroll_scale = Vector2(0.5, 0.5)
+
+[node name="AnimatedSprite" type="AnimatedSprite2D" parent="NeoBoppin" unique_id=284874564]
+position = Vector2(-540, -220)
+scale = Vector2(1.2, 1.2)
+sprite_frames = ExtResource("7_2fif6")
+animation = &"idle"
+centered = false
+script = ExtResource("8_uxtvq")
+metadata/_custom_type_script = "uid://xcwf8fppek0h"
+
+[node name="SpaceStage" type="AnimatedSprite2D" parent="." unique_id=1700408619]
+position = Vector2(-500, -330)
+scale = Vector2(1.2, 1.2)
+sprite_frames = ExtResource("10_uxtvq")
+animation = &"idle"
+centered = false
+script = ExtResource("8_uxtvq")
+metadata/_custom_type_script = "uid://xcwf8fppek0h"
+
+[node name="SpacerocksFg" type="Parallax2D" parent="." unique_id=1427303803]
+scroll_scale = Vector2(1.6, 1.6)
+
+[node name="SpacerocksFg" type="Sprite2D" parent="SpacerocksFg" unique_id=254195690]
+position = Vector2(-1620, -160)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("11_03g0f")
+centered = false
+
+[node name="SpectatorSpawn" type="Marker2D" parent="." unique_id=1964904064]
+position = Vector2(794, 795)
+script = ExtResource("2_7xmp7")
+character_path = "uid://bragoy3tisav2"
+
+[node name="PlayerSpawn" type="Marker2D" parent="." unique_id=1242627047]
+position = Vector2(959, 858)
+script = ExtResource("2_7xmp7")
+
+[node name="OpponentSpawn" type="Marker2D" parent="." unique_id=1894938374]
+position = Vector2(123, 858)
+script = ExtResource("2_7xmp7")
+character_path = "uid://ctt15tx7g5xlg"
+
+[node name="CamTint" type="Parallax2D" parent="." unique_id=1810127167]
+z_index = 5
+scroll_scale = Vector2(0, 0)
+metadata/_edit_lock_ = true
+
+[node name="CamTint" type="Sprite2D" parent="CamTint" unique_id=1770457577]
+position = Vector2(-450, -410)
+scale = Vector2(1.45, 1.45)
+texture = ExtResource("13_d40ln")
+centered = false
+metadata/_edit_lock_ = true

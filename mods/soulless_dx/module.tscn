@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://by1jhamw4tr8o"]
+
+[ext_resource type="Script" uid="uid://dpjfto3o2fr1j" path="res://mods/soulless_dx/module.gd" id="1_y0dkn"]
+
+[node name="Module" type="Node2D" unique_id=574727965]
+script = ExtResource("1_y0dkn")

@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://ctgwwyeponyw3"]
+
+[ext_resource type="Script" uid="uid://dx5513rfro0be" path="res://mods/soulless_dx/stages/gamebreaker/stage.gd" id="1_3gxx4"]
+[ext_resource type="Texture2D" uid="uid://2ofe3lbwb0gv" path="res://mods/soulless_dx/stages/gamebreaker/sky.png" id="2_3gxx4"]
+[ext_resource type="Script" uid="uid://dvnwbtnvi747m" path="res://engine/gameplay/stages/character_preview.gd" id="2_4fna1"]
+[ext_resource type="Texture2D" uid="uid://bjcs4p5ukjd2t" path="res://mods/soulless_dx/stages/gamebreaker/bushes.png" id="3_mqsfj"]
+[ext_resource type="Texture2D" uid="uid://c68rujq5yal0o" path="res://mods/soulless_dx/stages/gamebreaker/backbg.png" id="4_ipgxd"]
+[ext_resource type="Texture2D" uid="uid://br4x4awt1x0tm" path="res://mods/soulless_dx/stages/gamebreaker/frontbg.png" id="5_p6vux"]
+[ext_resource type="Texture2D" uid="uid://myt1pk71gfa2" path="res://mods/soulless_dx/stages/gamebreaker/lifebox.png" id="6_71omx"]
+
+[node name="gamebreaker" type="Node2D" unique_id=741115307 node_paths=PackedStringArray("spawn_spectator", "spawn_player", "spawn_opponent")]
+script = ExtResource("1_3gxx4")
+default_zoom = 0.75
+spawn_spectator = NodePath("SpectatorSpawn")
+spawn_player = NodePath("PlayerSpawn")
+spawn_opponent = NodePath("OpponentSpawn")
+
+[node name="SpectatorSpawn" type="Marker2D" parent="." unique_id=1964904064]
+visible = false
+position = Vector2(0, 156)
+script = ExtResource("2_4fna1")
+
+[node name="Sky" type="Sprite2D" parent="." unique_id=677372640]
+position = Vector2(-30, 74)
+texture = ExtResource("2_3gxx4")
+
+[node name="Bushes" type="Sprite2D" parent="." unique_id=980966974]
+position = Vector2(-30, 74)
+texture = ExtResource("3_mqsfj")
+
+[node name="Backbg" type="Sprite2D" parent="." unique_id=748631808]
+position = Vector2(-30, 74)
+texture = ExtResource("4_ipgxd")
+
+[node name="Frontbg" type="Sprite2D" parent="." unique_id=1480206278]
+z_index = 1
+position = Vector2(-30, 74)
+texture = ExtResource("5_p6vux")
+
+[node name="Lifebox" type="Sprite2D" parent="." unique_id=205287869]
+z_index = 1
+position = Vector2(-29, 75)
+texture = ExtResource("6_71omx")
+
+[node name="OpponentSpawn" type="Marker2D" parent="." unique_id=1894938374 node_paths=PackedStringArray("custom_camera_offset")]
+z_index = 1
+position = Vector2(-529, 1121)
+scale = Vector2(1.35, 1.35)
+script = ExtResource("2_4fna1")
+character_path = "uid://buuo6ptdn4ayd"
+custom_camera_offset = NodePath("CameraOffset")
+
+[node name="CameraOffset" type="Marker2D" parent="OpponentSpawn" unique_id=663636011]
+position = Vector2(128.88889, -287.4075)
+
+[node name="PlayerSpawn" type="Marker2D" parent="." unique_id=1242627047 node_paths=PackedStringArray("custom_camera_offset")]
+z_index = 2
+position = Vector2(622, 1841)
+scale = Vector2(1.35, 1.35)
+script = ExtResource("2_4fna1")
+character_path = "uid://cqpv1furiplv7"
+custom_camera_offset = NodePath("CameraOffset")
+
+[node name="CameraOffset" type="Marker2D" parent="PlayerSpawn" unique_id=1087634701]
+position = Vector2(-324.185, -654.7407)

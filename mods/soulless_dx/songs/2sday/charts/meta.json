@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"icon": "face",
+	"difficulties": [
+		"NORMAL"
+	],
+	"parsedColor": -138639,
+	"color": "#FDE271",
+	"name": "2sday",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "2sday",
+	"beatsPerMesure": 4,
+	"needsVoices": true,
+	"bpm": 157
+}

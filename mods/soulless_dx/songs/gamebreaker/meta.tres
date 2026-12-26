@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SongMetadata" format=3 uid="uid://bs0km6jjatjg4"]
+
+[ext_resource type="Script" uid="uid://3bi6wwv6us1w" path="res://engine/gameplay/songs/metadata.gd" id="1_hgiqg"]
+[ext_resource type="Texture2D" uid="uid://ch6u0202fq2qr" path="res://mods/soulless_dx/menus/song_sel/assets/portraits/gamebreaker.jpg" id="2_rnnan"]
+
+[resource]
+script = ExtResource("1_hgiqg")
+display_name = &"Gamebreaker"
+skip_countdown = true
+whatever_the_fuck = {
+"composer": "Saster",
+"portrait": ExtResource("2_rnnan")
+}
+metadata/_custom_type_script = "uid://3bi6wwv6us1w"

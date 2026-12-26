@@ -1,0 +1,173 @@
+[gd_scene format=3 uid="uid://b17jslgn3mfbb"]
+
+[ext_resource type="Script" uid="uid://m8058qdp2o28" path="res://mods/vs_void/menus/options_menu/funkin_options.gd" id="1_vu27n"]
+[ext_resource type="Texture2D" uid="uid://dauf2ilxf00np" path="res://mods/vs_void/menus/background_inverted.png" id="2_a2fng"]
+[ext_resource type="Script" uid="uid://bsd2jnsc2itli" path="res://mods/vs_void/menus/options_menu/categories/icons/category_icon.gd" id="3_c0ov7"]
+[ext_resource type="PackedScene" uid="uid://bvnu6wwe1gnt7" path="res://mods/vs_void/menus/options_menu/categories/gameplay.tscn" id="4_enrin"]
+[ext_resource type="SpriteFrames" uid="uid://c7x8owau378n8" path="res://mods/vs_void/menus/options_menu/categories/icons/icons.res" id="5_3cd46"]
+[ext_resource type="Script" uid="uid://b6ydf4mbyjiwc" path="res://engine/common/alphabet/alphabet.gd" id="6_1n7cw"]
+[ext_resource type="PackedScene" uid="uid://bhwmvwn8djtyf" path="res://mods/vs_void/menus/options_menu/categories/interface.tscn" id="7_5vhbx"]
+[ext_resource type="PackedScene" uid="uid://bdnyphen5d2le" path="res://mods/vs_void/menus/options_menu/categories/performance.tscn" id="8_rdrep"]
+[ext_resource type="PackedScene" uid="uid://3yjq0thyccsr" path="res://mods/vs_void/menus/options_menu/categories/sound.tscn" id="9_1opai"]
+[ext_resource type="PackedScene" uid="uid://tqdjt3se3in0" path="res://mods/vs_void/menus/options_menu/categories/accessibility.tscn" id="10_ars70"]
+[ext_resource type="SpriteFrames" uid="uid://coy0r1flqfqew" path="res://mods/vs_void/menus/main_menu/buttons.res" id="11_m8ovh"]
+[ext_resource type="Script" uid="uid://8walu0nrnnsq" path="res://mods/vs_void/menus/options_menu/options_label.gd" id="12_dquwx"]
+
+[node name="OptionsMenu" type="Node2D" unique_id=1964132103 node_paths=PackedStringArray("interface", "categories", "section", "options_label", "scroll_container")]
+script = ExtResource("1_vu27n")
+interface = NodePath("Categories")
+categories = NodePath("Categories/ScrollContainer/VBox")
+section = NodePath("CurrentCategory")
+options_label = NodePath("Header/MenuLogo")
+scroll_container = NodePath("Categories/ScrollContainer")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1096006807]
+modulate = Color(0.66294646, 0.22196867, 0.48183066, 1)
+position = Vector2(640, 360)
+texture = ExtResource("2_a2fng")
+
+[node name="Categories" type="Control" parent="." unique_id=1846687671]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 96.0
+offset_right = 1280.0
+offset_bottom = 720.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Categories" unique_id=375144319]
+clip_contents = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+vertical_scroll_mode = 3
+
+[node name="VBox" type="VBoxContainer" parent="Categories/ScrollContainer" unique_id=342458646]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Gameplay" type="Control" parent="Categories/ScrollContainer/VBox" unique_id=191551518 node_paths=PackedStringArray("sprite")]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+script = ExtResource("3_c0ov7")
+category = ExtResource("4_enrin")
+sprite = NodePath("Sprite")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="Categories/ScrollContainer/VBox/Gameplay" unique_id=829061760]
+position = Vector2(75, 75)
+sprite_frames = ExtResource("5_3cd46")
+animation = &"gameplay"
+autoplay = "gameplay"
+
+[node name="Label" type="Node2D" parent="Categories/ScrollContainer/VBox/Gameplay" unique_id=713277252]
+position = Vector2(369, 75)
+script = ExtResource("6_1n7cw")
+text = "Gameplay"
+centered = true
+
+[node name="Interface" type="Control" parent="Categories/ScrollContainer/VBox" unique_id=440121986 node_paths=PackedStringArray("sprite")]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+script = ExtResource("3_c0ov7")
+category = ExtResource("7_5vhbx")
+sprite = NodePath("Sprite")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="Categories/ScrollContainer/VBox/Interface" unique_id=1564963516]
+position = Vector2(75, 75)
+sprite_frames = ExtResource("5_3cd46")
+animation = &"interface"
+autoplay = "interface"
+
+[node name="Label" type="Node2D" parent="Categories/ScrollContainer/VBox/Interface" unique_id=1382033397]
+position = Vector2(380, 75)
+script = ExtResource("6_1n7cw")
+text = "Interface"
+centered = true
+
+[node name="Performance" type="Control" parent="Categories/ScrollContainer/VBox" unique_id=130435505 node_paths=PackedStringArray("sprite")]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+script = ExtResource("3_c0ov7")
+category = ExtResource("8_rdrep")
+sprite = NodePath("Sprite")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="Categories/ScrollContainer/VBox/Performance" unique_id=936929223]
+position = Vector2(75, 75)
+sprite_frames = ExtResource("5_3cd46")
+animation = &"performance"
+autoplay = "performance"
+
+[node name="Label" type="Node2D" parent="Categories/ScrollContainer/VBox/Performance" unique_id=2056110518]
+position = Vector2(434, 75)
+script = ExtResource("6_1n7cw")
+text = "Performance"
+centered = true
+
+[node name="Sound" type="Control" parent="Categories/ScrollContainer/VBox" unique_id=356151389 node_paths=PackedStringArray("sprite")]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+script = ExtResource("3_c0ov7")
+category = ExtResource("9_1opai")
+sprite = NodePath("Sprite")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="Categories/ScrollContainer/VBox/Sound" unique_id=1757859474]
+position = Vector2(75, 75)
+sprite_frames = ExtResource("5_3cd46")
+animation = &"sound"
+autoplay = "sound"
+
+[node name="Label" type="Node2D" parent="Categories/ScrollContainer/VBox/Sound" unique_id=1989601646]
+position = Vector2(290, 75)
+script = ExtResource("6_1n7cw")
+text = "Sound"
+centered = true
+
+[node name="Accessibility" type="Control" parent="Categories/ScrollContainer/VBox" unique_id=773796349 node_paths=PackedStringArray("sprite")]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+script = ExtResource("3_c0ov7")
+category = ExtResource("10_ars70")
+sprite = NodePath("Sprite")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="Categories/ScrollContainer/VBox/Accessibility" unique_id=76133333]
+position = Vector2(75, 75)
+sprite_frames = ExtResource("5_3cd46")
+animation = &"accessibility"
+autoplay = "accessibility"
+
+[node name="Label" type="Node2D" parent="Categories/ScrollContainer/VBox/Accessibility" unique_id=994589360]
+position = Vector2(466, 75)
+script = ExtResource("6_1n7cw")
+text = "Accessibility"
+centered = true
+
+[node name="CurrentCategory" type="Node2D" parent="." unique_id=725752799]
+position = Vector2(1920, 360)
+
+[node name="Header" type="Control" parent="." unique_id=750777781]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1280.0
+offset_bottom = 96.0
+
+[node name="HeaderBackground" type="ColorRect" parent="Header" unique_id=217595242]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5)
+
+[node name="MenuLogo" type="AnimatedSprite2D" parent="Header" unique_id=1836989782]
+position = Vector2(163, 48)
+scale = Vector2(0.6, 0.6)
+sprite_frames = ExtResource("11_m8ovh")
+animation = &"options idle"
+autoplay = "options idle"
+script = ExtResource("12_dquwx")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="NoteSkin" format=3 uid="uid://crnjft2qnbekv"]
+
+[ext_resource type="SpriteFrames" uid="uid://bfbsnium8qa7o" path="res://mods/vs_void/styles/pixel/arrows.res" id="1_nevdc"]
+[ext_resource type="Script" uid="uid://dfdr435gif8gk" path="res://engine/gameplay/notes/note_skin.gd" id="2_8vi86"]
+
+[resource]
+script = ExtResource("2_8vi86")
+receptor_frames = ExtResource("1_nevdc")
+receptor_filter = 1
+receptor_scale = Vector2(6, 6)
+note_frames = ExtResource("1_nevdc")
+note_filter = 1
+note_scale = Vector2(6, 6)
+sustain_size = 54.0
+sustain_tail_size = 54.0
+splash_filter = 1
+metadata/_custom_type_script = "uid://dfdr435gif8gk"

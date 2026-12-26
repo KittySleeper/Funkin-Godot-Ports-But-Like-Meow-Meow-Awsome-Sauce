@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="HUDSkin" format=3 uid="uid://bc3bbqgwve0ri"]
+
+[ext_resource type="AudioStream" uid="uid://b6hwy3c873hha" path="res://mods/vs_void/styles/pixel/pause_theme.ogg" id="1_lpir5"]
+[ext_resource type="Script" uid="uid://bwjjpqxupvxcc" path="res://engine/gameplay/huds/hud_skin.gd" id="2_58r37"]
+
+[resource]
+script = ExtResource("2_58r37")
+pause_music = ExtResource("1_lpir5")
+metadata/_custom_type_script = "uid://bwjjpqxupvxcc"

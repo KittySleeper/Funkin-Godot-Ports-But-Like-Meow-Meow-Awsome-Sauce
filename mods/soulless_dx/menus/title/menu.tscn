@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://bm1yxgcphoh7y"]
+
+[ext_resource type="Texture2D" uid="uid://c72agl7pxsu0a" path="res://mods/soulless_dx/menus/title/assets/bg.png" id="1_k1ac1"]
+[ext_resource type="Script" uid="uid://b0aunm3iq4hlt" path="res://mods/soulless_dx/menus/title/menu.gd" id="1_pa5k8"]
+[ext_resource type="Texture2D" uid="uid://bbq07m4vf6dg1" path="res://mods/soulless_dx/menus/title/assets/checker.png" id="2_pa5k8"]
+[ext_resource type="Texture2D" uid="uid://dig60jvfnp8vd" path="res://mods/soulless_dx/logos/logoBase.png" id="4_2rdbx"]
+[ext_resource type="AudioStream" uid="uid://csst6olvrnvuk" path="res://mods/soulless_dx/sounds/vine.ogg" id="5_3wmgx"]
+[ext_resource type="Script" uid="uid://c5ju3u657fyae" path="res://addons/gdanimate/animate_symbol_2d.gd" id="6_16ah5"]
+[ext_resource type="FontFile" uid="uid://cx48ouemv0m7j" path="res://mods/soulless_dx/fonts/ComicSansBOLD.ttf" id="6_biexd"]
+[ext_resource type="Script" uid="uid://dy4vnmv4435ty" path="res://addons/gdanimate/formats/animate_symbol_library.gd" id="7_4bftj"]
+[ext_resource type="Script" uid="uid://dkyyuwqo0dy7q" path="res://addons/gdanimate/formats/texture_atlas/atlas.gd" id="8_ajclc"]
+
+[sub_resource type="Resource" id="Resource_g4v7s"]
+script = ExtResource("8_ajclc")
+folder = "res://mods/soulless_dx/menus/title/assets/characters"
+override_enable = false
+metadata/_custom_type_script = "uid://dkyyuwqo0dy7q"
+
+[sub_resource type="LabelSettings" id="LabelSettings_g4v7s"]
+font = ExtResource("6_biexd")
+font_size = 61
+
+[node name="TitleMenu" type="Node2D" unique_id=2054423961]
+script = ExtResource("1_pa5k8")
+
+[node name="vineboom" type="AudioStreamPlayer" parent="." unique_id=74978218]
+stream = ExtResource("5_3wmgx")
+bus = &"SFX"
+
+[node name="camera" type="Camera2D" parent="." unique_id=1461732051]
+position = Vector2(640, 360)
+metadata/_edit_lock_ = true
+
+[node name="title_shi" type="Node2D" parent="." unique_id=531535031]
+visible = false
+
+[node name="bg" type="Sprite2D" parent="title_shi" unique_id=1231110464]
+modulate = Color(1, 0.6666667, 0, 1)
+position = Vector2(650, 350)
+texture = ExtResource("1_k1ac1")
+
+[node name="checker" type="Parallax2D" parent="title_shi" unique_id=1961572960]
+modulate = Color(1, 1, 1, 0.1)
+repeat_size = Vector2(255.955, 255.285)
+autoscroll = Vector2(-100, -100)
+repeat_times = 50
+metadata/_edit_lock_ = true
+
+[node name="checker" type="Sprite2D" parent="title_shi/checker" unique_id=344766543]
+texture = ExtResource("2_pa5k8")
+metadata/_edit_lock_ = true
+
+[node name="logo" type="Sprite2D" parent="title_shi" unique_id=303737024]
+position = Vector2(1594, 330)
+texture = ExtResource("4_2rdbx")
+
+[node name="blackthing" type="ColorRect" parent="title_shi" unique_id=1256446012]
+offset_left = -864.0
+offset_right = -214.0
+offset_bottom = 936.0
+rotation = -0.12217305
+color = Color(0, 0, 0, 1)
+
+[node name="guy" type="Node2D" parent="title_shi/blackthing" unique_id=678079074]
+position = Vector2(335, 500)
+script = ExtResource("6_16ah5")
+symbol_libraries = Array[ExtResource("7_4bftj")]([SubResource("Resource_g4v7s")])
+symbol = &"bfLeft"
+metadata/_custom_type_script = "uid://c5ju3u657fyae"
+
+[node name="title_text" type="Label" parent="." unique_id=664991795]
+offset_right = 1280.0
+offset_bottom = 720.0
+label_settings = SubResource("LabelSettings_g4v7s")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="flashyflashy" type="ColorRect" parent="." unique_id=995018882]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(1, 1, 1, 0)

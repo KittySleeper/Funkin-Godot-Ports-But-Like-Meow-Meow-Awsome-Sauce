@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SongAssets" format=3 uid="uid://cifwhrxxvxmoa"]
+
+[ext_resource type="Script" uid="uid://dk2lxfhv5lvf4" path="res://engine/gameplay/songs/assets.gd" id="1_dniv7"]
+[ext_resource type="PackedScene" uid="uid://dlemqyxupe5t" path="res://mods/soulless_dx/characters/2sday/pico.tscn" id="1_njcev"]
+[ext_resource type="PackedScene" uid="uid://b25qsegcmry08" path="res://mods/soulless_dx/characters/2sday/requital.tscn" id="1_v48b0"]
+[ext_resource type="PackedScene" uid="uid://l1dqw6ovt7lg" path="res://engine/gameplay/characters/empty.tscn" id="4_b6154"]
+[ext_resource type="PackedScene" uid="uid://ckvgoc323yy81" path="res://mods/soulless_dx/stages/2sday/stage.tscn" id="5_b6154"]
+
+[resource]
+script = ExtResource("1_dniv7")
+player = ExtResource("1_njcev")
+spectator = ExtResource("4_b6154")
+opponent = ExtResource("1_v48b0")
+stage = ExtResource("5_b6154")
+metadata/_custom_type_script = "uid://dk2lxfhv5lvf4"

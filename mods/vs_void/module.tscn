@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dmqcf3ocnpiqw"]
+
+[ext_resource type="Script" uid="uid://byts8ddv4rmho" path="res://mods/vs_void/module.gd" id="1_6ss4h"]
+
+[node name="Void" type="Node" unique_id=1092177004]
+script = ExtResource("1_6ss4h")

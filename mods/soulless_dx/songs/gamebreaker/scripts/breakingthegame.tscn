@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bxjbbiu86jqs0"]
+
+[ext_resource type="Script" uid="uid://cdfikq5htqnbp" path="res://mods/soulless_dx/songs/gamebreaker/scripts/breakingthegame.gd" id="1_3dc76"]
+[ext_resource type="PackedScene" uid="uid://cpgfmqluk22ks" path="res://mods/soulless_dx/characters/gamebreaker/dx/phase2.tscn" id="2_r6tmq"]
+[ext_resource type="PackedScene" uid="uid://dfimfjefo2x3m" path="res://mods/soulless_dx/characters/gamebreaker/dx/phase3.tscn" id="3_6nrsa"]
+
+[node name="Breakingthegame" type="Node" unique_id=2079477785]
+script = ExtResource("1_3dc76")
+metadata/_custom_type_script = "uid://ccygr6542u5ga"
+
+[node name="dx2" parent="." unique_id=1298651439 instance=ExtResource("2_r6tmq")]
+visible = false
+z_index = 2
+position = Vector2(-524, 1127)
+scale = Vector2(1.35, 1.35)
+
+[node name="dx3" parent="." unique_id=1957746903 instance=ExtResource("3_6nrsa")]
+visible = false
+z_index = 2
+position = Vector2(-576, 1008)

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongMetadata" format=3 uid="uid://cilgvlf5e8c0k"]
+
+[ext_resource type="Script" uid="uid://3bi6wwv6us1w" path="res://engine/gameplay/songs/metadata.gd" id="1_ryp7u"]
+[ext_resource type="Texture2D" uid="uid://cqcj5p3qaa5by" path="res://mods/soulless_dx/menus/song_sel/assets/portraits/requital.png" id="2_7gkvs"]
+
+[resource]
+script = ExtResource("1_ryp7u")
+display_name = &"2SDAY"
+whatever_the_fuck = {
+"composer": "Keith",
+"portrait": ExtResource("2_7gkvs")
+}
+metadata/_custom_type_script = "uid://3bi6wwv6us1w"

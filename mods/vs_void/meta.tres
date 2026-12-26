@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ModMetaData" format=3 uid="uid://4hxae7qisyf5"]
+
+[ext_resource type="Script" uid="uid://ci3l2l4tvd7en" path="res://engine/mods/mod_data.gd" id="1_0l1oo"]
+
+[resource]
+script = ExtResource("1_0l1oo")
+display_name = "Vs Void"
+window_title = "Friday Night Funkin': Vs Void"
+window_icon = "uid://jrre4w5y6y48"
+metadata/_custom_type_script = "uid://ci3l2l4tvd7en"

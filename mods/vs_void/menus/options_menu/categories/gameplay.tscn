@@ -1,0 +1,156 @@
+[gd_scene format=3 uid="uid://bvnu6wwe1gnt7"]
+
+[ext_resource type="Script" uid="uid://cv3wrs8g2xktk" path="res://mods/vs_void/menus/options_menu/categories/gameplay.gd" id="1_nf4lv"]
+[ext_resource type="Script" uid="uid://b6ydf4mbyjiwc" path="res://engine/common/alphabet/alphabet.gd" id="2_4g051"]
+[ext_resource type="Script" uid="uid://dw84a1pft21rr" path="res://mods/vs_void/menus/options_menu/options/preview_option.gd" id="3_vufwi"]
+[ext_resource type="PackedScene" uid="uid://dfacpioj0qvyv" path="res://mods/vs_void/menus/options_menu/option_previews/keybinds.tscn" id="4_a1yhp"]
+[ext_resource type="Script" uid="uid://beq2lcone4bba" path="res://mods/vs_void/menus/options_menu/options/checkbox/checkbox.gd" id="5_pipfi"]
+[ext_resource type="SpriteFrames" uid="uid://del3vtk3iwivv" path="res://mods/vs_void/menus/options_menu/options/checkbox/checkbox.res" id="6_364lh"]
+[ext_resource type="Script" uid="uid://cqvmnxo06jf88" path="res://mods/vs_void/menus/options_menu/options/offset_option.gd" id="7_l4hya"]
+[ext_resource type="PackedScene" uid="uid://benhyqxynifie" path="res://mods/vs_void/menus/options_menu/option_previews/notes.tscn" id="8_aq16y"]
+[ext_resource type="Script" uid="uid://cd5m2sffveak8" path="res://mods/vs_void/menus/options_menu/options/list.gd" id="9_ygk8t"]
+[ext_resource type="Script" uid="uid://ju2kfuyr8kjc" path="res://mods/vs_void/menus/options_menu/options/number_option.gd" id="10_hd2gf"]
+
+[node name="Gameplay" type="Node2D" unique_id=670083870 node_paths=PackedStringArray("list_parent", "options")]
+position = Vector2(-320, 0)
+script = ExtResource("1_nf4lv")
+list_parent = NodePath("ListParent")
+options = NodePath("ListParent/Options")
+
+[node name="ListParent" type="Node2D" parent="." unique_id=669453813]
+position = Vector2(0, -184)
+
+[node name="ScrollSpeed" type="Node2D" parent="ListParent" unique_id=1325525582]
+position = Vector2(-4, 429)
+script = ExtResource("2_4g051")
+text = "scroll speed"
+centered = true
+
+[node name="Options" type="Node2D" parent="ListParent" unique_id=389505798]
+
+[node name="Keybinds" type="Node2D" parent="ListParent/Options" unique_id=1202440570 node_paths=PackedStringArray("current_preview")]
+position = Vector2(-84, 0)
+script = ExtResource("3_vufwi")
+preview = ExtResource("4_a1yhp")
+current_preview = NodePath("../../../PreviewBG/PreviewPoint")
+
+[node name="Label" type="Node2D" parent="ListParent/Options/Keybinds" unique_id=1014633512]
+script = ExtResource("2_4g051")
+text = "keybinds"
+centered = true
+
+[node name="Downscroll" type="Node2D" parent="ListParent/Options" unique_id=1772824742 node_paths=PackedStringArray("alphabet", "checkbox")]
+position = Vector2(-32, 96)
+script = ExtResource("5_pipfi")
+key = &"downscroll"
+alphabet = NodePath("Label")
+checkbox = NodePath("Checkbox")
+
+[node name="Label" type="Node2D" parent="ListParent/Options/Downscroll" unique_id=1678682315]
+script = ExtResource("2_4g051")
+text = "downscroll"
+centered = true
+
+[node name="Checkbox" type="AnimatedSprite2D" parent="ListParent/Options/Downscroll" unique_id=463237807]
+position = Vector2(319, 0)
+scale = Vector2(0.8, 0.8)
+sprite_frames = ExtResource("6_364lh")
+animation = &"selected"
+offset = Vector2(-5, -35)
+
+[node name="Middlescroll" type="Node2D" parent="ListParent/Options" unique_id=788844534 node_paths=PackedStringArray("alphabet", "checkbox")]
+position = Vector2(6, 192)
+script = ExtResource("5_pipfi")
+key = &"middlescroll"
+alphabet = NodePath("Label")
+checkbox = NodePath("Checkbox")
+
+[node name="Label" type="Node2D" parent="ListParent/Options/Middlescroll" unique_id=1201887809]
+script = ExtResource("2_4g051")
+text = "middlescroll"
+centered = true
+
+[node name="Checkbox" type="AnimatedSprite2D" parent="ListParent/Options/Middlescroll" unique_id=1259979974]
+position = Vector2(351, 0)
+scale = Vector2(0.8, 0.8)
+sprite_frames = ExtResource("6_364lh")
+animation = &"unselected"
+
+[node name="Offset" type="Node2D" parent="ListParent/Options" unique_id=1554961303 node_paths=PackedStringArray("root", "value_label", "current_preview")]
+position = Vector2(9, 288)
+script = ExtResource("7_l4hya")
+value_suffix = &"ms"
+root = NodePath("../../..")
+value_label = NodePath("Value")
+preview = ExtResource("8_aq16y")
+current_preview = NodePath("../../../PreviewBG/PreviewPoint")
+
+[node name="Label" type="Node2D" parent="ListParent/Options/Offset" unique_id=185917779]
+position = Vector2(-140, 0)
+script = ExtResource("2_4g051")
+text = "offset:"
+centered = true
+
+[node name="Value" type="Node2D" parent="ListParent/Options/Offset" unique_id=1330376467]
+position = Vector2(32, -34)
+script = ExtResource("2_4g051")
+text = "< 0 >"
+
+[node name="ScrollMethod" type="Node2D" parent="ListParent/Options" unique_id=476497392 node_paths=PackedStringArray("value_label")]
+position = Vector2(7, 533)
+script = ExtResource("9_ygk8t")
+list = ["chart_multiplier", "constant"]
+display_overrides = Dictionary[Variant, String]({
+"chart_multiplier": "chart"
+})
+display_raw = false
+value_label = NodePath("Value")
+
+[node name="Label" type="Node2D" parent="ListParent/Options/ScrollMethod" unique_id=1383171770]
+position = Vector2(-135, 0)
+script = ExtResource("2_4g051")
+text = "method:"
+centered = true
+
+[node name="Value" type="Node2D" parent="ListParent/Options/ScrollMethod" unique_id=260499134]
+position = Vector2(48, -34)
+script = ExtResource("2_4g051")
+text = "chart"
+
+[node name="ScrollValue" type="Node2D" parent="ListParent/Options" unique_id=610762522 node_paths=PackedStringArray("root", "value_label", "current_preview")]
+position = Vector2(-16, 629)
+script = ExtResource("10_hd2gf")
+key = &"note_scroll_value"
+integers = false
+ranged = true
+minimum = 0.1
+step = 0.1
+preview = ExtResource("8_aq16y")
+root = NodePath("../../..")
+value_label = NodePath("Value")
+current_preview = NodePath("../../../PreviewBG/PreviewPoint")
+
+[node name="Label" type="Node2D" parent="ListParent/Options/ScrollValue" unique_id=1563398405]
+position = Vector2(-140, 0)
+script = ExtResource("2_4g051")
+text = "value:"
+centered = true
+
+[node name="Value" type="Node2D" parent="ListParent/Options/ScrollValue" unique_id=383306095]
+position = Vector2(16, -34)
+script = ExtResource("2_4g051")
+text = "0"
+
+[node name="PreviewBG" type="ColorRect" parent="." unique_id=282127877]
+offset_left = 480.0
+offset_top = -264.0
+offset_right = 960.0
+offset_bottom = 360.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0.5)
+
+[node name="PreviewPoint" type="Marker2D" parent="PreviewBG" unique_id=308406691]
+position = Vector2(240, 312)
+
+[connection signal="animation_finished" from="ListParent/Options/Downscroll/Checkbox" to="ListParent/Options/Downscroll" method="_on_checkbox_animation_finished"]
+[connection signal="animation_finished" from="ListParent/Options/Middlescroll/Checkbox" to="ListParent/Options/Middlescroll" method="_on_checkbox_animation_finished"]

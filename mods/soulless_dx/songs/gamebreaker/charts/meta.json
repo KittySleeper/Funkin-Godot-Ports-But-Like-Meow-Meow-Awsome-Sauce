@@ -1,0 +1,9 @@
+{
+	"displayName": "Gamebreaker",
+	"bpm": 145,
+	"icon": "DX",
+	"color": "#9271FD",
+	"coopAllowed": false,
+	"opponentModeAllowed": false,
+	"mod": "Random Stuff"
+}

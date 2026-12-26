@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ModMetaData" format=3 uid="uid://du5g0kjtile0n"]
+
+[ext_resource type="Script" uid="uid://ci3l2l4tvd7en" path="res://engine/mods/mod_data.gd" id="1_k2ps7"]
+
+[resource]
+script = ExtResource("1_k2ps7")
+display_name = "Soulless DX"
+window_title = "Soulless DX"
+window_icon = "uid://bli3iilynb0o3"
+metadata/_custom_type_script = "uid://ci3l2l4tvd7en"

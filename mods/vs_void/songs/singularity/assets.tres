@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongAssets" format=3 uid="uid://cehhnujf53l0f"]
+
+[ext_resource type="PackedScene" uid="uid://ctt15tx7g5xlg" path="res://mods/vs_void/characters/ac_void/void.tscn" id="1_512k2"]
+[ext_resource type="Script" uid="uid://dk2lxfhv5lvf4" path="res://engine/gameplay/songs/assets.gd" id="1_mqgge"]
+[ext_resource type="PackedScene" uid="uid://bragoy3tisav2" path="res://mods/funkin/characters/gf/gf.tscn" id="3_sob5l"]
+[ext_resource type="PackedScene" uid="uid://bdxb4ihofri2o" path="res://mods/vs_void/stages/oblivion/oblivion.tscn" id="4_i6c1g"]
+
+[resource]
+script = ExtResource("1_mqgge")
+spectator = ExtResource("3_sob5l")
+opponent = ExtResource("1_512k2")
+stage = ExtResource("4_i6c1g")
+metadata/_custom_type_script = "uid://dk2lxfhv5lvf4"

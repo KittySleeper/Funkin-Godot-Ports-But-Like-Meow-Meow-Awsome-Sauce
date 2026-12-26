@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Friday Night Funkin'"
+config/name="Funkin' Godot Ports But Like Meow Meow Awsome Sauce"
 config/description="Friday Night Funkin' remade in Godot for extensibility, usability, and performance."
 config/version="3.0.1-beta"
 config/tags=PackedStringArray("2d")
