@@ -37,7 +37,6 @@ extends Node2D
 @export var dances: bool = true
 @export var dance_steps: Array[StringName] = [&"idle"]
 @export_range(0.0, 1024.0, 0.01) var sing_steps: float = 8.0
-@export var alt_animation: String = ""
 
 @export_group("Death")
 @export_file("*.tscn") var death_character: String = "uid://w4v0gymuehdt"
@@ -91,15 +90,11 @@ func play_anim(anim: StringName, force: bool = false, special: bool = false) -> 
 	if (in_special_anim and not special) and animation_player.is_playing():
 		return
 	if not has_anim(anim):
-		push_warning("Character missing animation \"%s\"!" % [anim])
+		push_warning("Character (%s) missing animation \"%s\"!" % [name, anim])
 		return
 
 	in_special_anim = special
 	animation = anim
-	
-	if has_anim(anim + alt_animation):
-		animation += alt_animation
-		
 	singing = animation.begins_with(&"sing_")
 
 	if animation_player.current_animation == anim and force:

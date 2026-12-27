@@ -29,7 +29,7 @@ func _ready_post() -> void:
 	game.hud.health_bar.position.y += 5000
 	game.hud.time_bar.position.y -= 5000
 
-	for strumline: Strumline2D in [game.hud.opponent_renderer, game.hud.player_renderer]:
+	for strumline: Strumline2D in [game.hud.opponent_strumline, game.hud.player_strumline]:
 		strumline.position.y -= 5000
 		
 func _on_step_hit(step: int) -> void:
@@ -47,7 +47,7 @@ func _on_step_hit(step: int) -> void:
 			camera.zoom_target = Vector2.ONE
 			
 		176:
-			for strumline: Strumline2D in [game.hud.opponent_renderer, game.hud.player_renderer]:
+			for strumline: Strumline2D in [game.hud.opponent_strumline, game.hud.player_strumline]:
 				create_tween().set_trans(Tween.TRANS_CIRC).set_ease(Tween.EASE_IN_OUT).tween_property(strumline, "position:y", strumline.position.y + 5000, 16 * (Conductor.instance.step_delta / 1))
 			
 		304:
@@ -153,9 +153,9 @@ func _on_step_hit(step: int) -> void:
 		3872:
 			create_tween().tween_property(game.hud, "modulate:a", 1, 16 * (Conductor.instance.step_delta / 1))
 			
-			game.hud.player_renderer.position.x = 320.0
-			game.hud.opponent_renderer.position.x = -320
-			game.hud.opponent_renderer.modulate.a = 0.25
+			game.hud.player_strumline.position.x = 320.0
+			game.hud.opponent_strumline.position.x = -320
+			game.hud.opponent_strumline.modulate.a = 0.25
 			game.hud.health_bar.position.y += 5000
 		
 		3889:
@@ -177,8 +177,8 @@ func _on_step_hit(step: int) -> void:
 		3952:
 			var epic_tween: Tween = create_tween().set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_CIRC).set_parallel(true)
 			
-			epic_tween.tween_property(game.hud.opponent_renderer, "position:x", 320.0, 16 * (Conductor.instance.step_delta / 1))
-			epic_tween.tween_property(game.hud.player_renderer, "position:x", 960.0, 16 * (Conductor.instance.step_delta / 1))
+			epic_tween.tween_property(game.hud.opponent_strumline, "position:x", 320.0, 16 * (Conductor.instance.step_delta / 1))
+			epic_tween.tween_property(game.hud.player_strumline, "position:x", 960.0, 16 * (Conductor.instance.step_delta / 1))
 			epic_tween.tween_property(game.hud.health_bar, "position:y", game.hud.health_bar.position.y - 5000, 16 * (Conductor.instance.step_delta / 1))
 			
 		4016, 4032, 4048, 4064, 4088, 4104, 4120, 4136:
