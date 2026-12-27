@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="NoteSkin" format=3 uid="uid://bqjxv35g1hjde"]
+
+[ext_resource type="SpriteFrames" uid="uid://c2r2tbgg8gtfg" path="res://mods/irida/hud/skins/shadow/notes/notes.res" id="1_yjo8t"]
+[ext_resource type="Script" uid="uid://dfdr435gif8gk" path="res://engine/gameplay/notes/note_skin.gd" id="2_kewo0"]
+[ext_resource type="SpriteFrames" uid="uid://chlwupoh7n2fv" path="res://mods/irida/hud/skins/shadow/note_splashes/splashes.res" id="3_kewo0"]
+
+[resource]
+script = ExtResource("2_kewo0")
+receptor_frames = ExtResource("1_yjo8t")
+note_frames = ExtResource("1_yjo8t")
+sustain_tile_texture = true
+splash_frames = ExtResource("3_kewo0")
+metadata/_custom_type_script = "uid://dfdr435gif8gk"

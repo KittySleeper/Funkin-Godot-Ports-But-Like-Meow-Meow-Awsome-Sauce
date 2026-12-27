@@ -38,6 +38,8 @@ extends Node2D
 @export var dance_steps: Array[StringName] = [&"idle"]
 @export_range(0.0, 1024.0, 0.01) var sing_steps: float = 8.0
 
+@export var alt_animation: String = ""
+
 @export_group("Death")
 @export_file("*.tscn") var death_character: String = "uid://w4v0gymuehdt"
 @export var gameover_assets: GameoverAssets
@@ -92,6 +94,9 @@ func play_anim(anim: StringName, force: bool = false, special: bool = false) -> 
 	if not has_anim(anim):
 		push_warning("Character (%s) missing animation \"%s\"!" % [name, anim])
 		return
+		
+	if has_anim(anim + alt_animation):
+		anim += alt_animation
 
 	in_special_anim = special
 	animation = anim

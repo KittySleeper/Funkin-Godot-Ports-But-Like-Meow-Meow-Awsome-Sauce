@@ -1,15 +1,25 @@
 [gd_scene format=3 uid="uid://1akjytykkgnl"]
 
-[ext_resource type="Script" uid="uid://cuh3v6jw2ti70" path="res://engine/gameplay/hud/default_hud/default_hud.gd" id="1_5e82y"]
-[ext_resource type="Resource" uid="uid://oxo327xfxemo" path="res://engine/gameplay/hud/default_hud/default_hud_skin.tres" id="2_oihok"]
+[ext_resource type="Script" uid="uid://3k6y4lhbqau" path="res://mods/irida/hud/hud.gd" id="1_deru6"]
+[ext_resource type="Resource" uid="uid://bt2r7cy3nd3vi" path="res://mods/irida/hud/skins/default/hud_skin.tres" id="2_deru6"]
 [ext_resource type="PackedScene" uid="uid://bw26xmws3cv1o" path="res://mods/irida/hud/health_bar.tscn" id="3_deru6"]
-[ext_resource type="PackedScene" uid="uid://t1fpdj8vxahn" path="res://engine/gameplay/hud/default_hud/time_bar/time_bar.tscn" id="4_yo465"]
-[ext_resource type="PackedScene" uid="uid://cv4xvjycy32bv" path="res://engine/gameplay/hud/default_hud/ratings/rating_container.tscn" id="5_0080g"]
+[ext_resource type="FontFile" uid="uid://bnwe4jihefasw" path="res://mods/irida/fonts/SuperMario256.ttf" id="4_deru6"]
+[ext_resource type="Script" uid="uid://n1qpj6x0ccr7" path="res://mods/irida/hud/time_label.gd" id="5_r5sme"]
 [ext_resource type="Script" uid="uid://pc372g2dpnb3" path="res://engine/gameplay/hud/default_hud/countdown/countdown_container.gd" id="6_lh2ep"]
+[ext_resource type="PackedScene" uid="uid://cm0cbdr24jebq" path="res://mods/irida/hud/rating_container.tscn" id="6_r5sme"]
 [ext_resource type="PackedScene" uid="uid://br57cux32f3cx" path="res://engine/gameplay/notes/strumline_2d/4k_strumline.tscn" id="7_yb50r"]
 [ext_resource type="Resource" uid="uid://dlrt7akx732we" path="res://mods/irida/hud/skins/default/note_style.tres" id="8_deru6"]
 
-[node name="DefaultHUD" type="Control" unique_id=1372711265 node_paths=PackedStringArray("player_strumline", "opponent_strumline", "health_bar", "countdown_container", "time_bar", "rating_container")]
+[sub_resource type="LabelSettings" id="LabelSettings_r5sme"]
+font = ExtResource("4_deru6")
+font_size = 70
+font_color = Color(0.54509807, 0, 0, 1)
+stacked_shadow_count = 2
+stacked_shadow_0/outline_size = 8
+stacked_shadow_1/offset = Vector2(0.505, 1)
+stacked_shadow_1/outline_size = 8
+
+[node name="DefaultHUD" type="Control" unique_id=1372711265 node_paths=PackedStringArray("player_strumline", "opponent_strumline", "health_bar", "countdown_container", "time_label", "rating_container")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -18,25 +28,31 @@ grow_horizontal = 2
 grow_vertical = 2
 pivot_offset = Vector2(640, 360)
 mouse_filter = 2
-script = ExtResource("1_5e82y")
+script = ExtResource("1_deru6")
 player_strumline = NodePath("PlayerStrumline2D")
 opponent_strumline = NodePath("OpponentStrumline2D")
 health_bar = NodePath("HealthBar")
 countdown_container = NodePath("CountdownContainer")
-time_bar = NodePath("TimeBar")
+time_label = NodePath("TimeLabel")
 rating_container = NodePath("RatingContainer")
-hud_skin = ExtResource("2_oihok")
+hud_skin = ExtResource("2_deru6")
 metadata/_edit_lock_ = true
 
 [node name="HealthBar" parent="." unique_id=1421310572 instance=ExtResource("3_deru6")]
 position = Vector2(640, 640)
 
-[node name="TimeBar" parent="." unique_id=1087964716 instance=ExtResource("4_yo465")]
-layout_mode = 1
-anchors_preset = -1
+[node name="TimeLabel" type="Label" parent="." unique_id=1846226935]
+layout_mode = 0
+offset_top = 58.155
+offset_right = 1280.0
+offset_bottom = 129.155
+text = "0:00"
+label_settings = SubResource("LabelSettings_r5sme")
+horizontal_alignment = 1
+script = ExtResource("5_r5sme")
 
-[node name="RatingContainer" parent="." unique_id=1940396623 instance=ExtResource("5_0080g")]
-position = Vector2(640, 360)
+[node name="RatingContainer" parent="." unique_id=2140702957 instance=ExtResource("6_r5sme")]
+position = Vector2(1215, 655)
 
 [node name="CountdownContainer" type="Marker2D" parent="." unique_id=1614052304 groups=["CountdownContainer"]]
 position = Vector2(640, 360)
@@ -51,7 +67,5 @@ position = Vector2(320, 100)
 skin = ExtResource("8_deru6")
 
 [connection signal="downscroll_changed" from="." to="HealthBar" method="_on_hud_downscroll_changed"]
-[connection signal="downscroll_changed" from="." to="TimeBar" method="_on_hud_downscroll_changed"]
 [connection signal="setup" from="." to="HealthBar" method="_on_hud_setup"]
-[connection signal="setup" from="." to="RatingContainer" method="_on_hud_setup"]
 [connection signal="setup" from="." to="CountdownContainer" method="_on_hud_setup"]

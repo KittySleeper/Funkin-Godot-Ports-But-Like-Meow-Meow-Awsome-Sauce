@@ -202,6 +202,7 @@ func update_skin() -> void:
 		return
 
 	for receptor: Receptor2D in receptors:
+		receptor.splash.hide()
 		receptor.apply_skin(skin)
 
 	var all_notes := get_all_notes()

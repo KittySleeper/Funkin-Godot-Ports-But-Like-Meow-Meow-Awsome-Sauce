@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://cm0cbdr24jebq"]
+
+[ext_resource type="Script" uid="uid://da2g4h2l6wxqo" path="res://mods/irida/hud/rating_container.gd" id="1_qfepy"]
+[ext_resource type="Texture2D" uid="uid://corr1f6ej7xv8" path="res://mods/irida/hud/skins/default/combo/sick.png" id="2_eoapi"]
+[ext_resource type="Resource" uid="uid://bt2r7cy3nd3vi" path="res://mods/irida/hud/skins/default/hud_skin.tres" id="2_qfepy"]
+[ext_resource type="Texture2D" uid="uid://db6qqruh8512s" path="res://mods/irida/hud/skins/default/combo/combo_atlas.png" id="3_qfepy"]
+[ext_resource type="FontFile" uid="uid://b5sq5n4iqxrih" path="res://engine/common/fonts/funkin.ttf" id="4_kv1fn"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_6egcm"]
+font = ExtResource("4_kv1fn")
+font_size = 64
+outline_size = 16
+outline_color = Color(0, 0, 0, 1)
+
+[node name="RatingContainer" type="Node2D" unique_id=1940396623 node_paths=PackedStringArray("rating_sprite", "combo_node", "ms_label")]
+script = ExtResource("1_qfepy")
+rating_sprite = NodePath("Rating")
+combo_node = NodePath("Combo")
+ms_label = NodePath("MSLabel")
+hud_skin = ExtResource("2_qfepy")
+
+[node name="Rating" type="Sprite2D" parent="." unique_id=403727332]
+position = Vector2(0, -45.350006)
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("2_eoapi")
+
+[node name="Combo" type="Node2D" parent="." unique_id=72799944]
+position = Vector2(-40, 17)
+scale = Vector2(0.3, 0.3)
+
+[node name="1" type="Sprite2D" parent="Combo" unique_id=852011492]
+texture = ExtResource("3_qfepy")
+hframes = 10
+metadata/_edit_lock_ = true
+
+[node name="MSLabel" type="Label" parent="." unique_id=419103817]
+visible = false
+offset_left = -640.0
+offset_top = 59.649994
+offset_right = 640.0
+offset_bottom = 108.649994
+pivot_offset = Vector2(640, 24.5)
+text = "0ms"
+label_settings = SubResource("LabelSettings_6egcm")
+horizontal_alignment = 1
+vertical_alignment = 1

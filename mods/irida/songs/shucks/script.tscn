@@ -37,7 +37,7 @@ position = Vector2(685, 937)
 [node name="detg_run" parent="." unique_id=127858510 instance=ExtResource("11_jmssk")]
 visible = false
 z_index = 1
-position = Vector2(407, 1261)
+position = Vector2(231, 1165)
 
 [node name="marvin_run" parent="." unique_id=1357316144 instance=ExtResource("11_sfikv")]
 visible = false

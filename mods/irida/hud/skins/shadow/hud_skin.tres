@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="HUDSkin" format=3 uid="uid://b1wvenriaiyrw"]
+
+[ext_resource type="Texture2D" uid="uid://baisp5bxry6ff" path="res://mods/irida/hud/skins/shadow/combo/bad-shadow.png" id="1_sveyq"]
+[ext_resource type="Texture2D" uid="uid://dsufpx0oaylyu" path="res://mods/irida/hud/skins/shadow/combo/combo_atlas.png" id="2_e1pr7"]
+[ext_resource type="Texture2D" uid="uid://dlq85pio82xjd" path="res://mods/irida/hud/skins/shadow/combo/good-shadow.png" id="3_hfkyv"]
+[ext_resource type="Texture2D" uid="uid://dhw5nyiixt7dp" path="res://mods/irida/hud/skins/shadow/combo/sick-shadow.png" id="4_fych4"]
+[ext_resource type="Script" uid="uid://bwjjpqxupvxcc" path="res://engine/gameplay/hud/hud_skin.gd" id="5_fr4j1"]
+[ext_resource type="Texture2D" uid="uid://c8sjrnr647ls4" path="res://mods/irida/hud/skins/shadow/combo/shit-shadow.png" id="6_fr4j1"]
+
+[resource]
+script = ExtResource("5_fr4j1")
+marvelous = ExtResource("4_fych4")
+sick = ExtResource("4_fych4")
+good = ExtResource("3_hfkyv")
+bad = ExtResource("1_sveyq")
+shit = ExtResource("6_fr4j1")
+rating_scale = Vector2(0.35, 0.35)
+combo_atlas = ExtResource("2_e1pr7")
+combo_scale = Vector2(0.3, 0.3)
+metadata/_custom_type_script = "uid://bwjjpqxupvxcc"

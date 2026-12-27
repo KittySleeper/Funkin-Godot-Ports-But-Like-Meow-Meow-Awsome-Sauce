@@ -17,6 +17,7 @@ func _ready_post() -> void:
 	marvin = game.player
 	
 	game.stage.changePhase("dark")
+	game.hud._change_hud_skin("dark")
 	
 	game.opponent = $detg_shadow	
 	game.player = $marvin_shadow
@@ -27,10 +28,12 @@ func _ready_post() -> void:
 	camera.position = game.player.camera_offset.global_position
 	
 	game.hud.health_bar.position.y += 5000
-	game.hud.time_bar.position.y -= 5000
+	game.hud.time_label.position.y -= 5000
 
 	for strumline: Strumline2D in [game.hud.opponent_strumline, game.hud.player_strumline]:
 		strumline.position.y -= 5000
+		
+	game.hud.health_bar.reload_icons()
 		
 func _on_step_hit(step: int) -> void:
 	#print(step)
@@ -56,7 +59,7 @@ func _on_step_hit(step: int) -> void:
 			epic_tween.tween_property(camera, "zoom", Vector2(0.75, 0.75), 16 * (Conductor.instance.step_delta / 1))
 			camera.zoom_target = Vector2(0.75, 0.75)
 			
-			epic_tween.tween_property(game.hud.time_bar, "position:y", game.hud.time_bar.position.y + 5000, 16 * (Conductor.instance.step_delta / 1))
+			epic_tween.tween_property(game.hud.time_label, "position:y", game.hud.time_label.position.y + 5000, 16 * (Conductor.instance.step_delta / 1))
 			epic_tween.tween_property(game.hud.health_bar, "position:y", game.hud.health_bar.position.y - 5000, 16 * (Conductor.instance.step_delta / 1))
 			
 		452:
@@ -72,6 +75,9 @@ func _on_step_hit(step: int) -> void:
 				character.show()
 				
 			game.stage.changePhase("p1")
+			game.hud._change_hud_skin("default")
+			
+			game.hud.health_bar.reload_icons()
 			
 			camera.zoom_lerps = true
 			camera.position_lerps = true
@@ -206,7 +212,7 @@ func _on_step_hit(step: int) -> void:
 			camera.zoom = Vector2(0.4, 0.4)
 			camera.camera_zoom = Vector2(0.4, 0.4)
 			camera.zoom_target = Vector2(0.4, 0.4)
-			camera.position = Vector2(150, 250)
+			camera.position = Vector2(350, 200)
 			
 			game.opponent = $detg_run
 			game.player = $marvin_run
@@ -226,10 +232,20 @@ func _on_step_hit(step: int) -> void:
 			game.opponent.animation_finished.connect(
 				thing
 			)
-		4680:
-			camera.zoom_target = Vector2(1, 1)
-			create_tween().tween_property(camera, "zoom", Vector2(1, 1), 16 * (Conductor.instance.step_delta / 1)).set_trans(Tween.TRANS_CIRC).set_ease(Tween.EASE_OUT)
-			create_tween().tween_property(camera, "position", Vector2(650, 300), 16 * (Conductor.instance.step_delta / 1)).set_trans(Tween.TRANS_CIRC).set_ease(Tween.EASE_OUT)
+		4672:
+			camera.zoom_target = Vector2(0.85, 0.85)
+			create_tween().tween_property(camera, "zoom", Vector2(0.85, 0.85), 16 * (Conductor.instance.step_delta / 1)).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
+			create_tween().tween_property(camera, "position", Vector2(850, 350), 16 * (Conductor.instance.step_delta / 1)).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
+			
+		4696:
+			camera.position = Vector2(100, 75)
+			
+		4704:
+			camera.zoom_target = Vector2(0.4, 0.4)
+			create_tween().tween_property(camera, "zoom", Vector2(0.4, 0.4), 8 * (Conductor.instance.step_delta / 1)).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
+			create_tween().tween_property(camera, "position", Vector2(350, 200), 8 * (Conductor.instance.step_delta / 1)).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
+			
+			stage.get_node("p3/run").play("bodies")
 
 func thing(_anim_name: String) -> void:
 	game.opponent.dance(true)

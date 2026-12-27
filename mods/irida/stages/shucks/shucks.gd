@@ -16,7 +16,7 @@ func _on_event_hit(event: EventData) -> void:
 			
 #func _process(delta: float) -> void:
 #	$p1/colorcorrection/color_correction.material.set_shader_parameter("hue", $p1/colorcorrection/color_correction.material.get_shader_parameter("hue") + (0.85 * (delta * 60)))
-		
+	
 func changePhase(phase: String) -> void:
 	var bullshit:Array = ["p1", "p2", "p3"]
 	

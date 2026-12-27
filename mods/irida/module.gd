@@ -9,7 +9,7 @@ func _ready() -> void:
 	MenuSounds.scroll.stream = load("uid://bmt2cyc46u6om")
 	MenuSounds.confirm.stream = load("uid://cw4cxfwsg33fg")
 	MenuSounds.cancel.stream = load("uid://ks4syot2ec3p")
-	SceneManager.replace_transitions_with(load("uid://6c6svnfsdils"))
+	SceneManager.replace_transitions_with(load("uid://tbnms28dl4nc"))
 
 	if ResourceLoader.exists(target_scene):
 		SceneManager.swap_to_file(target_scene)

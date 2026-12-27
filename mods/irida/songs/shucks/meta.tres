@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="SongMetadata" format=3 uid="uid://s2r3k1jng1ay"]
 
-[ext_resource type="Script" uid="uid://3bi6wwv6us1w" path="res://engine/gameplay/songs/metadata.gd" id="1_3h154"]
+[ext_resource type="Script" uid="uid://3bi6wwv6us1w" path="res://engine/gameplay/songs/song_metadata.gd" id="1_3h154"]
 
 [resource]
 script = ExtResource("1_3h154")
