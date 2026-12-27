@@ -58,7 +58,7 @@ static func load_legacy(song_folder: String, difficulty: StringName) -> Chart:
 		chart.events.append_array(load_psych_events(song_data["events"]))
 
 	if sections.is_empty():
-		return chart
+		return
 
 	var must_hit: bool = sections[0].mustHitSection
 	chart.events.push_back(CameraPan.new(time, &"player" if must_hit else &"opponent"))
@@ -123,6 +123,9 @@ static func load_legacy(song_folder: String, difficulty: StringName) -> Chart:
 				note_data.type = StringName(note[3])
 			else:
 				note_data.type = &"default"
+				
+			if section.get("altAnim", false) and not section.mustHitSection:
+				note_data.type = &"Alt Animation"
 
 			chart.strumlines[side].add_note(note_data)
 

@@ -1,0 +1,295 @@
+[gd_scene format=3 uid="uid://bejei0pc0yctu"]
+
+[ext_resource type="Script" uid="uid://b3mlrewynwk56" path="res://mods/irida/stages/shucks/shucks.gd" id="1_v0mmg"]
+[ext_resource type="Texture2D" uid="uid://uku1fnn1muin" path="res://mods/irida/stages/shucks/assets/bgshuck.png" id="2_uqin7"]
+[ext_resource type="Script" uid="uid://dvnwbtnvi747m" path="res://engine/gameplay/stages/character_preview.gd" id="2_wssmt"]
+[ext_resource type="SpriteFrames" uid="uid://bvyn6qxjqac2a" path="res://mods/irida/stages/shucks/assets/bg.res" id="3_fxiu1"]
+[ext_resource type="Script" uid="uid://xcwf8fppek0h" path="res://engine/common/animated_sprite.gd" id="4_3rqir"]
+[ext_resource type="Shader" uid="uid://xxnveoqp5nm1" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/adjust_hsv_screen.gdshader" id="5_8e5wd"]
+[ext_resource type="Shader" uid="uid://boal0d6xvnwul" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/flixel_multiply.gdshader" id="5_iruf3"]
+[ext_resource type="Texture2D" uid="uid://dfbkmo748yfqn" path="res://mods/irida/stages/shucks/assets/glow.png" id="6_bh78q"]
+[ext_resource type="Shader" uid="uid://y7623peora1t" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/bloom.gdshader" id="6_f1msb"]
+[ext_resource type="Texture2D" uid="uid://crfpkbqf0tywk" path="res://mods/irida/stages/shucks/assets/darknessred.png" id="9_v0mmg"]
+[ext_resource type="Texture2D" uid="uid://5tiip8kk5bt4" path="res://mods/irida/stages/shucks/assets/darkness.png" id="10_enyig"]
+[ext_resource type="Texture2D" uid="uid://bn7qif8ks7frl" path="res://mods/irida/stages/shucks/assets/chairbg.png" id="11_8u4ca"]
+[ext_resource type="Texture2D" uid="uid://n854crew14hp" path="res://mods/irida/stages/shucks/assets/chair.png" id="12_eqo3a"]
+[ext_resource type="Shader" uid="uid://bkrfhlwy1mno6" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/blendmodes.gdshader" id="12_nthhp"]
+[ext_resource type="Texture2D" uid="uid://cqigdhyln7dbh" path="res://mods/irida/stages/shucks/assets/chairdark.png" id="13_eqo3a"]
+[ext_resource type="Texture2D" uid="uid://cln818wsbe6uo" path="res://mods/irida/stages/shucks/assets/chairglow.png" id="14_yhstw"]
+[ext_resource type="SpriteFrames" uid="uid://tql7fjgqp4pp" path="res://mods/irida/stages/shucks/assets/runhallway.res" id="16_eqo3a"]
+[ext_resource type="Shader" uid="uid://j1bagil86udl" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/rimjob.gdshader" id="17_yhstw"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_iruf3"]
+blend_mode = 1
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_iruf3"]
+shader = ExtResource("5_iruf3")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_f1msb"]
+shader = ExtResource("5_iruf3")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8e5wd"]
+shader = ExtResource("5_iruf3")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yf5fn"]
+shader = ExtResource("6_f1msb")
+shader_parameter/Threshold = 0.005
+shader_parameter/Intensity = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_g4v7s"]
+shader = ExtResource("5_8e5wd")
+shader_parameter/hue = -10.0
+shader_parameter/saturation = -10.0
+shader_parameter/contrast = 30.0
+shader_parameter/brightness = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fcnqv"]
+shader = ExtResource("12_nthhp")
+shader_parameter/blend_mode = 2
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3gngh"]
+shader = ExtResource("12_nthhp")
+shader_parameter/blend_mode = 5
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ic1st"]
+shader = ExtResource("17_yhstw")
+shader_parameter/blur_strength = 1.07999997585984
+shader_parameter/inline_scale = 1.022000001045
+shader_parameter/strength = 1.0050000477375
+shader_parameter/rim_mix = 1.6000001728539193
+shader_parameter/affect_black = false
+shader_parameter/pixel_perfect = false
+shader_parameter/shadow_color = Color(0.31631687, 0.21432073, 0, 1)
+shader_parameter/shadow_color_2 = Color(0.5677937, 0.5677937, 0, 1)
+shader_parameter/angle = 94.20000676812504
+shader_parameter/angle_2 = 5.364432013266196e-06
+shader_parameter/dist = 16.10000023990932
+shader_parameter/dist_2 = 7.20000010728864
+shader_parameter/blend_mode = 1
+shader_parameter/hue = -1.2999858117499912
+shader_parameter/saturation = 25.000005937500006
+shader_parameter/brightness = -14.99998741249999
+shader_parameter/contrast = 0.0
+shader_parameter/alpha = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wnubu"]
+shader = ExtResource("17_yhstw")
+shader_parameter/blur_strength = 1.07999997585984
+shader_parameter/inline_scale = 1.022000001045
+shader_parameter/strength = 1.0050000477375
+shader_parameter/rim_mix = 1.6000001728539193
+shader_parameter/affect_black = false
+shader_parameter/pixel_perfect = false
+shader_parameter/shadow_color = Color(0.31631687, 0.21432073, 0, 1)
+shader_parameter/shadow_color_2 = Color(0.5677937, 0.5677937, 0, 1)
+shader_parameter/angle = 94.20000676812504
+shader_parameter/angle_2 = 5.364432013266196e-06
+shader_parameter/dist = 16.10000023990932
+shader_parameter/dist_2 = 7.20000010728864
+shader_parameter/blend_mode = 1
+shader_parameter/hue = -1.2999858117499912
+shader_parameter/saturation = 25.000005937500006
+shader_parameter/brightness = -14.99998741249999
+shader_parameter/contrast = 0.0
+shader_parameter/alpha = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mk2mw"]
+shader = ExtResource("17_yhstw")
+shader_parameter/blur_strength = 1.07999997585984
+shader_parameter/inline_scale = 1.022000001045
+shader_parameter/strength = 1.0050000477375
+shader_parameter/rim_mix = 1.6000001728539193
+shader_parameter/affect_black = false
+shader_parameter/pixel_perfect = false
+shader_parameter/shadow_color = Color(0.31631687, 0.21432073, 0, 1)
+shader_parameter/shadow_color_2 = Color(0.5677937, 0.5677937, 0, 1)
+shader_parameter/angle = 94.20000676812504
+shader_parameter/angle_2 = 5.364432013266196e-06
+shader_parameter/dist = 16.10000023990932
+shader_parameter/dist_2 = 7.20000010728864
+shader_parameter/blend_mode = 1
+shader_parameter/hue = -1.2999858117499912
+shader_parameter/saturation = 25.000005937500006
+shader_parameter/brightness = -14.99998741249999
+shader_parameter/contrast = 0.0
+shader_parameter/alpha = 1.0
+
+[node name="shucks" type="Node2D" unique_id=741115307 node_paths=PackedStringArray("spawn_spectator", "spawn_player", "spawn_opponent")]
+script = ExtResource("1_v0mmg")
+default_zoom = 0.4
+spawn_spectator = NodePath("spectator")
+spawn_player = NodePath("player")
+spawn_opponent = NodePath("opponent")
+
+[node name="p1" type="Node2D" parent="." unique_id=1321244463]
+
+[node name="bgshuck" type="Sprite2D" parent="p1" unique_id=1655062552]
+position = Vector2(485, 200)
+texture = ExtResource("2_uqin7")
+
+[node name="chains" type="Parallax2D" parent="p1" unique_id=135914738]
+scroll_scale = Vector2(0.8, 1)
+
+[node name="chains" type="AnimatedSprite2D" parent="p1/chains" unique_id=659539752]
+position = Vector2(485, 200)
+sprite_frames = ExtResource("3_fxiu1")
+animation = &"chain"
+script = ExtResource("4_3rqir")
+metadata/_custom_type_script = "uid://xcwf8fppek0h"
+
+[node name="hook" type="Parallax2D" parent="p1" unique_id=1877231013]
+z_index = 5
+scroll_scale = Vector2(0.7, 1)
+
+[node name="hook" type="AnimatedSprite2D" parent="p1/hook" unique_id=1168991514]
+z_index = 5
+position = Vector2(485.00006, 200)
+sprite_frames = ExtResource("3_fxiu1")
+animation = &"hook"
+script = ExtResource("4_3rqir")
+metadata/_custom_type_script = "uid://xcwf8fppek0h"
+
+[node name="light" type="Parallax2D" parent="p1" unique_id=700308935]
+scroll_scale = Vector2(1.1, 1)
+
+[node name="lightbase" type="AnimatedSprite2D" parent="p1/light" unique_id=862817130]
+position = Vector2(485, 190)
+sprite_frames = ExtResource("3_fxiu1")
+animation = &"lightbase"
+script = ExtResource("4_3rqir")
+metadata/_custom_type_script = "uid://xcwf8fppek0h"
+
+[node name="light" type="AnimatedSprite2D" parent="p1/light" unique_id=697988280]
+position = Vector2(485, 200)
+sprite_frames = ExtResource("3_fxiu1")
+animation = &"light"
+script = ExtResource("4_3rqir")
+metadata/_custom_type_script = "uid://xcwf8fppek0h"
+
+[node name="light_2" type="AnimatedSprite2D" parent="p1/light" unique_id=2121600903]
+position = Vector2(543.37415, 200)
+sprite_frames = ExtResource("3_fxiu1")
+animation = &"extralight"
+script = ExtResource("4_3rqir")
+metadata/_custom_type_script = "uid://xcwf8fppek0h"
+
+[node name="glow" type="AnimatedSprite2D" parent="p1/light" unique_id=1318381876]
+z_index = 5
+material = SubResource("CanvasItemMaterial_iruf3")
+position = Vector2(554.2206, 200)
+sprite_frames = ExtResource("3_fxiu1")
+animation = &"glow"
+script = ExtResource("4_3rqir")
+metadata/_custom_type_script = "uid://xcwf8fppek0h"
+
+[node name="glow_3" type="AnimatedSprite2D" parent="p1/light" unique_id=1840192897]
+modulate = Color(1, 1, 1, 0.6)
+z_index = 5
+material = SubResource("CanvasItemMaterial_iruf3")
+position = Vector2(554.2206, 200)
+sprite_frames = ExtResource("3_fxiu1")
+animation = &"glow3"
+script = ExtResource("4_3rqir")
+metadata/_custom_type_script = "uid://xcwf8fppek0h"
+
+[node name="postprocessing" type="CanvasLayer" parent="p1" unique_id=747742984]
+layer = 0
+
+[node name="back_buffer_copy" type="BackBufferCopy" parent="p1/postprocessing" unique_id=687419512]
+copy_mode = 2
+
+[node name="glow_2" type="Sprite2D" parent="p1/postprocessing" unique_id=112568005]
+z_index = 5
+material = SubResource("ShaderMaterial_iruf3")
+position = Vector2(640, 360)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("6_bh78q")
+
+[node name="back_buffer_copy_3" type="BackBufferCopy" parent="p1/postprocessing" unique_id=517295951]
+copy_mode = 2
+
+[node name="darknessred" type="Sprite2D" parent="p1/postprocessing" unique_id=1706706653]
+material = SubResource("ShaderMaterial_f1msb")
+position = Vector2(600, 370)
+texture = ExtResource("9_v0mmg")
+
+[node name="back_buffer_copy_4" type="BackBufferCopy" parent="p1/postprocessing" unique_id=232870254]
+copy_mode = 2
+
+[node name="darkness" type="Sprite2D" parent="p1/postprocessing" unique_id=1276596492]
+material = SubResource("ShaderMaterial_8e5wd")
+position = Vector2(640, 360)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("10_enyig")
+
+[node name="back_buffer_copy_6" type="BackBufferCopy" parent="p1/postprocessing" unique_id=1749199406]
+copy_mode = 2
+
+[node name="bloom" type="ColorRect" parent="p1/postprocessing" unique_id=891986390]
+z_index = 5
+material = SubResource("ShaderMaterial_yf5fn")
+offset_right = 1280.0
+offset_bottom = 720.0
+
+[node name="colorcorrection" type="CanvasLayer" parent="p1" unique_id=272556417]
+layer = 0
+
+[node name="color_correction" type="ColorRect" parent="p1/colorcorrection" unique_id=26363150]
+z_index = 5
+material = SubResource("ShaderMaterial_g4v7s")
+offset_right = 1280.0
+offset_bottom = 720.0
+
+[node name="p2" type="Node2D" parent="." unique_id=458533654]
+visible = false
+
+[node name="chairbg" type="Sprite2D" parent="p2" unique_id=2127374596]
+position = Vector2(571, 237)
+texture = ExtResource("11_8u4ca")
+
+[node name="chair" type="Sprite2D" parent="p2" unique_id=440953415]
+position = Vector2(672, 184)
+texture = ExtResource("12_eqo3a")
+
+[node name="chairdark" type="Sprite2D" parent="p2" unique_id=2106393484]
+material = SubResource("ShaderMaterial_fcnqv")
+position = Vector2(573.4999, 240.49997)
+scale = Vector2(1.3688571, 1.3704283)
+texture = ExtResource("13_eqo3a")
+
+[node name="chairglow" type="Sprite2D" parent="p2" unique_id=1883001348]
+material = SubResource("ShaderMaterial_3gngh")
+position = Vector2(571, 230)
+texture = ExtResource("14_yhstw")
+
+[node name="p3" type="Node2D" parent="." unique_id=1112971316]
+visible = false
+
+[node name="run" type="AnimatedSprite2D" parent="p3" unique_id=862980239]
+position = Vector2(689.0001, 261.00003)
+scale = Vector2(3.3796012, 3.3796036)
+sprite_frames = ExtResource("16_eqo3a")
+animation = &"intro"
+script = ExtResource("4_3rqir")
+metadata/_custom_type_script = "uid://xcwf8fppek0h"
+
+[node name="spectator" type="Marker2D" parent="." unique_id=1964904064]
+material = SubResource("ShaderMaterial_ic1st")
+position = Vector2(689, 261)
+scale = Vector2(1.2, 1.2)
+script = ExtResource("2_wssmt")
+character_path = "uid://b2eb6hvla1iv7"
+
+[node name="player" type="Marker2D" parent="." unique_id=1242627047]
+material = SubResource("ShaderMaterial_wnubu")
+position = Vector2(1259, 983.00006)
+scale = Vector2(1.2, 1.2)
+script = ExtResource("2_wssmt")
+character_path = "uid://cejrgt11ijhx2"
+
+[node name="opponent" type="Marker2D" parent="." unique_id=1894938374]
+material = SubResource("ShaderMaterial_mk2mw")
+position = Vector2(-373, 955)
+scale = Vector2(1.2, 1.2)
+script = ExtResource("2_wssmt")
+character_path = "uid://cb6h2kkjn858s"

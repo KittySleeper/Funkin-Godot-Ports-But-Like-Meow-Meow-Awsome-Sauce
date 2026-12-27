@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://dd3uh7hthf3l0"]
+
+[ext_resource type="Script" uid="uid://dqd34pt5t6ym6" path="res://mods/irida/songs/shucks/script.gd" id="1_rff7h"]
+[ext_resource type="PackedScene" uid="uid://hlygnqxwqdju" path="res://mods/irida/characters/shucks/detg/char/shadow/char.tscn" id="3_4rn5l"]
+[ext_resource type="PackedScene" uid="uid://e6ux0tut3w5m" path="res://mods/irida/characters/shucks/marvin/char/shadow/char.tscn" id="4_v64hl"]
+[ext_resource type="PackedScene" uid="uid://ceuojo4y6dtsw" path="res://mods/irida/characters/shucks/detg/char/chair/char.tscn" id="5_sf6ch"]
+[ext_resource type="VideoStream" uid="uid://bdyohpgkgboi0" path="res://mods/irida/videos/shucks/door.ogv" id="5_v64hl"]
+[ext_resource type="Texture2D" uid="uid://1gpu23pojhad" path="res://mods/irida/title_cards/shucks.png" id="6_0qa47"]
+[ext_resource type="VideoStream" uid="uid://b3htq1qlr7785" path="res://mods/irida/videos/shucks/lyrics.ogv" id="6_tarsd"]
+[ext_resource type="PackedScene" uid="uid://dql14ltku2d5t" path="res://mods/irida/characters/shucks/marvin/char/chair/char.tscn" id="6_ukmsr"]
+[ext_resource type="VideoStream" uid="uid://d4d8w30ssrjic" path="res://mods/irida/videos/shucks/youbitch.ogv" id="8_sf6ch"]
+[ext_resource type="PackedScene" uid="uid://cpuh1e7qkhc5k" path="res://mods/irida/characters/shucks/detg/char/run/char.tscn" id="11_jmssk"]
+[ext_resource type="PackedScene" uid="uid://duf5023acelpp" path="res://mods/irida/characters/shucks/marvin/char/run/char.tscn" id="11_sfikv"]
+[ext_resource type="SpriteFrames" uid="uid://0n8s3qqpaqc8" path="res://mods/irida/stages/shucks/assets/ShucksText.res" id="12_jmssk"]
+[ext_resource type="Script" uid="uid://xcwf8fppek0h" path="res://engine/common/animated_sprite.gd" id="13_lf42v"]
+
+[node name="script" type="Node2D" unique_id=591322033]
+script = ExtResource("1_rff7h")
+
+[node name="detg_shadow" parent="." unique_id=1784103068 instance=ExtResource("3_4rn5l")]
+position = Vector2(281, 315)
+
+[node name="marvin_shadow" parent="." unique_id=1788221470 instance=ExtResource("4_v64hl")]
+position = Vector2(1364, 576)
+
+[node name="detg_chair" parent="." unique_id=2102302050 instance=ExtResource("5_sf6ch")]
+visible = false
+z_index = 1
+position = Vector2(-105, 810)
+scale = Vector2(1.2, 1.2)
+
+[node name="marvin_chair" parent="." unique_id=1048663816 instance=ExtResource("6_ukmsr")]
+visible = false
+z_index = 1
+position = Vector2(685, 937)
+
+[node name="detg_run" parent="." unique_id=127858510 instance=ExtResource("11_jmssk")]
+visible = false
+z_index = 1
+position = Vector2(407, 1261)
+
+[node name="marvin_run" parent="." unique_id=1357316144 instance=ExtResource("11_sfikv")]
+visible = false
+z_index = 1
+position = Vector2(727.00006, 1516)
+scale = Vector2(1.5, 1.5)
+
+[node name="videos" type="CanvasLayer" parent="." unique_id=1719808791]
+layer = 0
+
+[node name="door" type="VideoStreamPlayer" parent="videos" unique_id=1838614782]
+offset_right = 40.0
+offset_bottom = 40.0
+stream = ExtResource("5_v64hl")
+autoplay = true
+
+[node name="lyrics" type="VideoStreamPlayer" parent="videos" unique_id=763126779]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("6_tarsd")
+expand = true
+
+[node name="bitch" type="VideoStreamPlayer" parent="videos" unique_id=1797355344]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("8_sf6ch")
+expand = true
+
+[node name="whateverthefuck" type="CanvasLayer" parent="." unique_id=1844964773]
+
+[node name="shucks" type="Sprite2D" parent="whateverthefuck" unique_id=959367353]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(650, 370)
+texture = ExtResource("6_0qa47")
+
+[node name="AWSHUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUCKS" type="AnimatedSprite2D" parent="whateverthefuck" unique_id=412282342]
+visible = false
+position = Vector2(650, 350)
+scale = Vector2(1.25, 1.25)
+sprite_frames = ExtResource("12_jmssk")
+animation = &"ShucksText ShucksText"
+script = ExtResource("13_lf42v")
+metadata/_custom_type_script = "uid://xcwf8fppek0h"
+
+[node name="red_when_needed" type="ColorRect" parent="whateverthefuck" unique_id=500490013]
+modulate = Color(1, 1, 1, 0)
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(1, 0, 0, 1)

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://det8ldalvlsg2"]
+
+[ext_resource type="PackedScene" uid="uid://bhack4iq5f6qa" path="res://engine/menus/freeplay_menu.tscn" id="1_62h7e"]
+
+[node name="FreeplayMenu" unique_id=1733449955 instance=ExtResource("1_62h7e")]
+songs_folder = "res://mods/irida/songs/"
+songs = Array[StringName]([&"shucks"])

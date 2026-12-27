@@ -17,6 +17,9 @@ extends Resource
 @export var skip_countdown: bool = false
 @export_file("*.tscn") var scene_path: String
 
+@export_group("Misc")
+@export var whatever_the_fuck:Dictionary
+
 
 static func load_from_song(song: String, songs_folder: String) -> SongMetadata:
 	var path := "%s/%s/meta.tres" % [songs_folder, song]

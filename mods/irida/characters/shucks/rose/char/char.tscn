@@ -1,0 +1,1149 @@
+[gd_scene format=3 uid="uid://b2eb6hvla1iv7"]
+
+[ext_resource type="Script" uid="uid://dmoepm00llloi" path="res://engine/gameplay/characters/character.gd" id="1_fy4la"]
+[ext_resource type="Script" uid="uid://b7lu04jsahckp" path="res://engine/gameplay/characters/health_icon.gd" id="2_45b8r"]
+[ext_resource type="Texture2D" uid="uid://d2c1hlp80sm2q" path="res://mods/funkin/characters/gf/icon.png" id="3_lohxl"]
+[ext_resource type="Script" uid="uid://c5ju3u657fyae" path="res://addons/gdanimate/animate_symbol_2d.gd" id="4_vmb1p"]
+[ext_resource type="Script" uid="uid://dy4vnmv4435ty" path="res://addons/gdanimate/formats/animate_symbol_library.gd" id="5_m358q"]
+[ext_resource type="Script" uid="uid://dkyyuwqo0dy7q" path="res://addons/gdanimate/formats/texture_atlas/atlas.gd" id="6_nwq01"]
+[ext_resource type="Script" uid="uid://s4mrcnjetwud" path="res://addons/gdanimate/formats/sparrow/frame.gd" id="7_m358q"]
+[ext_resource type="Script" uid="uid://nqbs7y41i566" path="res://addons/gdanimate/formats/sparrow/atlas.gd" id="8_nwq01"]
+[ext_resource type="Texture2D" uid="uid://cakpvpcuf4cic" path="res://mods/irida/characters/shucks/rose/char/atlas/rose-shucks-dead.png" id="9_2xero"]
+[ext_resource type="Texture2D" uid="uid://cr8naqg56bcii" path="res://mods/irida/characters/shucks/rose/char/atlas/roseDying.png" id="10_phj6s"]
+
+[sub_resource type="Resource" id="Resource_1qgms"]
+script = ExtResource("2_45b8r")
+texture = ExtResource("3_lohxl")
+color = Color(0.647288, 0, 0.3019, 1)
+
+[sub_resource type="Resource" id="Resource_rd82c"]
+script = ExtResource("6_nwq01")
+folder = "res://mods/irida/characters/shucks/rose/char/atlas/normal"
+override_enable = false
+metadata/_custom_type_script = "uid://dkyyuwqo0dy7q"
+
+[sub_resource type="Resource" id="Resource_htjwq"]
+script = ExtResource("7_m358q")
+name = &"i0000"
+region = Rect2(1, 1, 591, 443)
+offset = Rect2(-1, -47, 593, 446)
+
+[sub_resource type="Resource" id="Resource_7ryc6"]
+script = ExtResource("7_m358q")
+name = &"i0001"
+region = Rect2(1, 1, 591, 443)
+offset = Rect2(-1, -47, 593, 446)
+
+[sub_resource type="Resource" id="Resource_jrydu"]
+script = ExtResource("7_m358q")
+name = &"i0002"
+region = Rect2(595, 1, 587, 445)
+offset = Rect2(-3, -45, 593, 446)
+
+[sub_resource type="Resource" id="Resource_pfjto"]
+script = ExtResource("7_m358q")
+name = &"i0003"
+region = Rect2(595, 1, 587, 445)
+offset = Rect2(-3, -45, 593, 446)
+
+[sub_resource type="Resource" id="Resource_ix6yg"]
+script = ExtResource("7_m358q")
+name = &"i0004"
+region = Rect2(1185, 1, 589, 445)
+offset = Rect2(-2, -45, 593, 446)
+
+[sub_resource type="Resource" id="Resource_yk5n3"]
+script = ExtResource("7_m358q")
+name = &"i0005"
+region = Rect2(3561, 1, 589, 446)
+offset = Rect2(-2, -44, 593, 446)
+
+[sub_resource type="Resource" id="Resource_dvyqq"]
+script = ExtResource("7_m358q")
+name = &"i0006"
+region = Rect2(1777, 1, 592, 445)
+offset = Rect2(0, -45, 593, 446)
+
+[sub_resource type="Resource" id="Resource_r07v4"]
+script = ExtResource("7_m358q")
+name = &"i0007"
+region = Rect2(1777, 1, 592, 445)
+offset = Rect2(0, -45, 593, 446)
+
+[sub_resource type="Resource" id="Resource_cav7i"]
+script = ExtResource("7_m358q")
+name = &"i0008"
+region = Rect2(2372, 1, 591, 445)
+offset = Rect2(-1, -45, 593, 446)
+
+[sub_resource type="Resource" id="Resource_cpjn5"]
+script = ExtResource("7_m358q")
+name = &"i0009"
+region = Rect2(2372, 1, 591, 445)
+offset = Rect2(-1, -45, 593, 446)
+
+[sub_resource type="Resource" id="Resource_1lpli"]
+script = ExtResource("7_m358q")
+name = &"i0010"
+region = Rect2(4153, 1, 587, 446)
+offset = Rect2(-3, -44, 593, 446)
+
+[sub_resource type="Resource" id="Resource_pcltn"]
+script = ExtResource("7_m358q")
+name = &"i0011"
+region = Rect2(4153, 1, 587, 446)
+offset = Rect2(-3, -44, 593, 446)
+
+[sub_resource type="Resource" id="Resource_gxpse"]
+script = ExtResource("7_m358q")
+name = &"i0012"
+region = Rect2(4743, 1, 589, 446)
+offset = Rect2(-2, -44, 593, 446)
+
+[sub_resource type="Resource" id="Resource_6ni2f"]
+script = ExtResource("7_m358q")
+name = &"i0013"
+region = Rect2(4743, 1, 589, 446)
+offset = Rect2(-2, -44, 593, 446)
+
+[sub_resource type="Resource" id="Resource_u86b6"]
+script = ExtResource("7_m358q")
+name = &"i0014"
+region = Rect2(2966, 1, 592, 445)
+offset = Rect2(0, -45, 593, 446)
+
+[sub_resource type="Resource" id="Resource_po807"]
+script = ExtResource("7_m358q")
+name = &"i0015"
+region = Rect2(2966, 1, 592, 445)
+offset = Rect2(0, -45, 593, 446)
+
+[sub_resource type="Resource" id="Resource_7sx8p"]
+script = ExtResource("8_nwq01")
+source_path = "res://mods/irida/characters/shucks/rose/char/atlas/rose-shucks-dead.xml"
+texture = ExtResource("9_2xero")
+frames = Array[ExtResource("7_m358q")]([SubResource("Resource_htjwq"), SubResource("Resource_7ryc6"), SubResource("Resource_jrydu"), SubResource("Resource_pfjto"), SubResource("Resource_ix6yg"), SubResource("Resource_yk5n3"), SubResource("Resource_dvyqq"), SubResource("Resource_r07v4"), SubResource("Resource_cav7i"), SubResource("Resource_cpjn5"), SubResource("Resource_1lpli"), SubResource("Resource_pcltn"), SubResource("Resource_gxpse"), SubResource("Resource_6ni2f"), SubResource("Resource_u86b6"), SubResource("Resource_po807")])
+symbols = PackedStringArray("i")
+metadata/_custom_type_script = "uid://nqbs7y41i566"
+
+[sub_resource type="Resource" id="Resource_fk6hi"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0000"
+region = Rect2(0, 0, 583, 446)
+offset = Rect2(-3, -7, 586, 453)
+
+[sub_resource type="Resource" id="Resource_7ltti"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0001"
+region = Rect2(583, 0, 583, 446)
+offset = Rect2(-3, -7, 586, 453)
+
+[sub_resource type="Resource" id="Resource_tdp68"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0002"
+region = Rect2(1166, 0, 583, 446)
+offset = Rect2(-3, -7, 586, 453)
+
+[sub_resource type="Resource" id="Resource_xq5w7"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0003"
+region = Rect2(1166, 0, 583, 446)
+offset = Rect2(-3, -7, 586, 453)
+
+[sub_resource type="Resource" id="Resource_7h711"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0004"
+region = Rect2(1166, 0, 583, 446)
+offset = Rect2(-3, -7, 586, 453)
+
+[sub_resource type="Resource" id="Resource_e6oy2"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0005"
+region = Rect2(1749, 0, 583, 446)
+offset = Rect2(-3, -7, 586, 453)
+
+[sub_resource type="Resource" id="Resource_n1plj"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0006"
+region = Rect2(2332, 0, 583, 446)
+offset = Rect2(-3, -7, 586, 453)
+
+[sub_resource type="Resource" id="Resource_ocs6p"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0007"
+region = Rect2(2332, 0, 583, 446)
+offset = Rect2(-3, -7, 586, 453)
+
+[sub_resource type="Resource" id="Resource_caif0"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0008"
+region = Rect2(2915, 0, 583, 449)
+offset = Rect2(-3, -4, 586, 453)
+
+[sub_resource type="Resource" id="Resource_x22b7"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0009"
+region = Rect2(2915, 0, 583, 449)
+offset = Rect2(-3, -4, 586, 453)
+
+[sub_resource type="Resource" id="Resource_s2rku"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0010"
+region = Rect2(3498, 0, 584, 452)
+offset = Rect2(-2, -1, 586, 453)
+
+[sub_resource type="Resource" id="Resource_rr6ub"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0011"
+region = Rect2(3498, 0, 584, 452)
+offset = Rect2(-2, -1, 586, 453)
+
+[sub_resource type="Resource" id="Resource_uhc65"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0012"
+region = Rect2(3498, 0, 584, 452)
+offset = Rect2(-2, -1, 586, 453)
+
+[sub_resource type="Resource" id="Resource_l8fx0"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0013"
+region = Rect2(0, 452, 583, 453)
+offset = Rect2(0, 0, 586, 453)
+
+[sub_resource type="Resource" id="Resource_idg8n"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0014"
+region = Rect2(0, 452, 583, 453)
+offset = Rect2(0, 0, 586, 453)
+
+[sub_resource type="Resource" id="Resource_oe52r"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0015"
+region = Rect2(0, 452, 583, 453)
+offset = Rect2(0, 0, 586, 453)
+
+[sub_resource type="Resource" id="Resource_8bi8l"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0016"
+region = Rect2(583, 452, 583, 453)
+offset = Rect2(-1, 0, 586, 453)
+
+[sub_resource type="Resource" id="Resource_3verl"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0017"
+region = Rect2(583, 452, 583, 453)
+offset = Rect2(-1, 0, 586, 453)
+
+[sub_resource type="Resource" id="Resource_enstq"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0018"
+region = Rect2(583, 452, 583, 453)
+offset = Rect2(-1, 0, 586, 453)
+
+[sub_resource type="Resource" id="Resource_ib635"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0019"
+region = Rect2(583, 452, 583, 453)
+offset = Rect2(-1, 0, 586, 453)
+
+[sub_resource type="Resource" id="Resource_4jdac"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0020"
+region = Rect2(1166, 452, 583, 452)
+offset = Rect2(-1, -1, 586, 453)
+
+[sub_resource type="Resource" id="Resource_qek3a"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0021"
+region = Rect2(1166, 452, 583, 452)
+offset = Rect2(-1, -1, 586, 453)
+
+[sub_resource type="Resource" id="Resource_smady"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0022"
+region = Rect2(1749, 452, 583, 452)
+offset = Rect2(-1, -1, 586, 453)
+
+[sub_resource type="Resource" id="Resource_g1b0h"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0023"
+region = Rect2(1749, 452, 583, 452)
+offset = Rect2(-1, -1, 586, 453)
+
+[sub_resource type="Resource" id="Resource_0tmcm"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0024"
+region = Rect2(1749, 452, 583, 452)
+offset = Rect2(-1, -1, 586, 453)
+
+[sub_resource type="Resource" id="Resource_i8kpw"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0025"
+region = Rect2(1749, 452, 583, 452)
+offset = Rect2(-1, -1, 586, 453)
+
+[sub_resource type="Resource" id="Resource_28fdx"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0026"
+region = Rect2(2332, 452, 583, 452)
+offset = Rect2(-1, -1, 586, 453)
+
+[sub_resource type="Resource" id="Resource_6eu8t"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0027"
+region = Rect2(2332, 452, 583, 452)
+offset = Rect2(-1, -1, 586, 453)
+
+[sub_resource type="Resource" id="Resource_1hnuu"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0028"
+region = Rect2(2915, 452, 584, 449)
+offset = Rect2(-2, -4, 586, 453)
+
+[sub_resource type="Resource" id="Resource_caodv"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0029"
+region = Rect2(2915, 452, 584, 449)
+offset = Rect2(-2, -4, 586, 453)
+
+[sub_resource type="Resource" id="Resource_jy0tg"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0030"
+region = Rect2(2915, 452, 584, 449)
+offset = Rect2(-2, -4, 586, 453)
+
+[sub_resource type="Resource" id="Resource_uryyh"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0031"
+region = Rect2(3499, 452, 584, 437)
+offset = Rect2(-2, -16, 586, 453)
+
+[sub_resource type="Resource" id="Resource_oykb2"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0032"
+region = Rect2(3499, 452, 584, 437)
+offset = Rect2(-2, -16, 586, 453)
+
+[sub_resource type="Resource" id="Resource_rmw76"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0033"
+region = Rect2(0, 905, 584, 437)
+offset = Rect2(-2, -16, 586, 453)
+
+[sub_resource type="Resource" id="Resource_xudpp"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0034"
+region = Rect2(0, 905, 584, 437)
+offset = Rect2(-2, -16, 586, 453)
+
+[sub_resource type="Resource" id="Resource_wouws"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0035"
+region = Rect2(584, 905, 584, 435)
+offset = Rect2(-2, -18, 586, 453)
+
+[sub_resource type="Resource" id="Resource_lq5ys"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0036"
+region = Rect2(584, 905, 584, 435)
+offset = Rect2(-2, -18, 586, 453)
+
+[sub_resource type="Resource" id="Resource_o61cs"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0037"
+region = Rect2(584, 905, 584, 435)
+offset = Rect2(-2, -18, 586, 453)
+
+[sub_resource type="Resource" id="Resource_ilk5a"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0038"
+region = Rect2(1168, 905, 584, 437)
+offset = Rect2(-2, -16, 586, 453)
+
+[sub_resource type="Resource" id="Resource_e2oge"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0039"
+region = Rect2(1168, 905, 584, 437)
+offset = Rect2(-2, -16, 586, 453)
+
+[sub_resource type="Resource" id="Resource_fsq0y"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0040"
+region = Rect2(1752, 905, 584, 438)
+offset = Rect2(-2, -15, 586, 453)
+
+[sub_resource type="Resource" id="Resource_115o5"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0041"
+region = Rect2(1752, 905, 584, 438)
+offset = Rect2(-2, -15, 586, 453)
+
+[sub_resource type="Resource" id="Resource_gasln"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0042"
+region = Rect2(1752, 905, 584, 438)
+offset = Rect2(-2, -15, 586, 453)
+
+[sub_resource type="Resource" id="Resource_dpw3r"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0043"
+region = Rect2(1752, 905, 584, 438)
+offset = Rect2(-2, -15, 586, 453)
+
+[sub_resource type="Resource" id="Resource_ei58r"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0044"
+region = Rect2(1752, 905, 584, 438)
+offset = Rect2(-2, -15, 586, 453)
+
+[sub_resource type="Resource" id="Resource_b708j"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0045"
+region = Rect2(1752, 905, 584, 438)
+offset = Rect2(-2, -15, 586, 453)
+
+[sub_resource type="Resource" id="Resource_387yf"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0046"
+region = Rect2(1752, 905, 584, 438)
+offset = Rect2(-2, -15, 586, 453)
+
+[sub_resource type="Resource" id="Resource_a5yyu"]
+script = ExtResource("7_m358q")
+name = &"roseDYING0047"
+region = Rect2(1752, 905, 584, 438)
+offset = Rect2(-2, -15, 586, 453)
+
+[sub_resource type="Resource" id="Resource_gds3x"]
+script = ExtResource("7_m358q")
+name = &"roseDeadIdle0000"
+region = Rect2(2336, 905, 584, 438)
+offset = Rect2(0, 0, 584, 438)
+
+[sub_resource type="Resource" id="Resource_n6x7v"]
+script = ExtResource("8_nwq01")
+source_path = "res://mods/irida/characters/shucks/rose/char/atlas/roseDying.xml"
+texture = ExtResource("10_phj6s")
+frames = Array[ExtResource("7_m358q")]([SubResource("Resource_fk6hi"), SubResource("Resource_7ltti"), SubResource("Resource_tdp68"), SubResource("Resource_xq5w7"), SubResource("Resource_7h711"), SubResource("Resource_e6oy2"), SubResource("Resource_n1plj"), SubResource("Resource_ocs6p"), SubResource("Resource_caif0"), SubResource("Resource_x22b7"), SubResource("Resource_s2rku"), SubResource("Resource_rr6ub"), SubResource("Resource_uhc65"), SubResource("Resource_l8fx0"), SubResource("Resource_idg8n"), SubResource("Resource_oe52r"), SubResource("Resource_8bi8l"), SubResource("Resource_3verl"), SubResource("Resource_enstq"), SubResource("Resource_ib635"), SubResource("Resource_4jdac"), SubResource("Resource_qek3a"), SubResource("Resource_smady"), SubResource("Resource_g1b0h"), SubResource("Resource_0tmcm"), SubResource("Resource_i8kpw"), SubResource("Resource_28fdx"), SubResource("Resource_6eu8t"), SubResource("Resource_1hnuu"), SubResource("Resource_caodv"), SubResource("Resource_jy0tg"), SubResource("Resource_uryyh"), SubResource("Resource_oykb2"), SubResource("Resource_rmw76"), SubResource("Resource_xudpp"), SubResource("Resource_wouws"), SubResource("Resource_lq5ys"), SubResource("Resource_o61cs"), SubResource("Resource_ilk5a"), SubResource("Resource_e2oge"), SubResource("Resource_fsq0y"), SubResource("Resource_115o5"), SubResource("Resource_gasln"), SubResource("Resource_dpw3r"), SubResource("Resource_ei58r"), SubResource("Resource_b708j"), SubResource("Resource_387yf"), SubResource("Resource_a5yyu"), SubResource("Resource_gds3x")])
+symbols = PackedStringArray("roseDYING", "roseDeadIdle")
+metadata/_custom_type_script = "uid://nqbs7y41i566"
+
+[sub_resource type="Animation" id="Animation_bgpi6"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"idleleft"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:loop_mode")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["Play Once"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("sprite:offset")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("sprite:symbol_library_index")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_m358q"]
+resource_name = "dying"
+length = 1.916672432728112
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"roseDYING"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-14.63, -14.635)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("sprite:symbol_library_index")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [2]
+}
+
+[sub_resource type="Animation" id="Animation_nb43r"]
+resource_name = "idle_alt"
+length = 0.5833379867747426
+loop_mode = 1
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"i"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-16.17, -52.91)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("sprite:symbol_library_index")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_4o0t4"]
+resource_name = "cheer"
+length = 0.5416712853386998
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"idleleft"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_fy4la"]
+resource_name = "idle_right"
+length = 0.5416712853386998
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"idleright"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_45b8r"]
+resource_name = "look_left"
+length = 0.5416712853386998
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"lookleft"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_lohxl"]
+resource_name = "look_right"
+length = 0.5416712853386998
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"lookright"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_nf54q"]
+resource_name = "shut"
+length = 19.70835394591838
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"voiceline"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(49.415, 387.64)]
+}
+
+[sub_resource type="Animation" id="Animation_4j6uk"]
+resource_name = "sing_down"
+length = 0.583338
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"down"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_nbymw"]
+resource_name = "sing_left"
+length = 0.583338
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"left"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_dygxm"]
+resource_name = "sing_right"
+length = 0.583338
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"right"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_rvqok"]
+resource_name = "sing_up"
+length = 0.583338
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"up"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_mki60"]
+_data = {
+&"RESET": SubResource("Animation_bgpi6"),
+&"dying": SubResource("Animation_m358q"),
+&"idle_alt": SubResource("Animation_nb43r"),
+&"idle_left": SubResource("Animation_4o0t4"),
+&"idle_right": SubResource("Animation_fy4la"),
+&"look_left": SubResource("Animation_45b8r"),
+&"look_right": SubResource("Animation_lohxl"),
+&"shut": SubResource("Animation_nf54q"),
+&"sing_down": SubResource("Animation_4j6uk"),
+&"sing_left": SubResource("Animation_nbymw"),
+&"sing_right": SubResource("Animation_dygxm"),
+&"sing_up": SubResource("Animation_rvqok")
+}
+
+[node name="rose" type="Node2D" unique_id=1784103068 node_paths=PackedStringArray("sprite", "animation_player", "camera_offset")]
+script = ExtResource("1_fy4la")
+sprite = NodePath("sprite")
+animation_player = NodePath("animation_player")
+camera_offset = NodePath("camera_offset")
+icon = SubResource("Resource_1qgms")
+
+[node name="sprite" type="Node2D" parent="." unique_id=1966871797]
+position = Vector2(-284, -442)
+script = ExtResource("4_vmb1p")
+symbol_libraries = Array[ExtResource("5_m358q")]([SubResource("Resource_rd82c"), SubResource("Resource_7sx8p"), SubResource("Resource_n6x7v")])
+symbol = &"idleleft"
+centered = false
+metadata/_custom_type_script = "uid://c5ju3u657fyae"
+
+[node name="animation_player" type="AnimationPlayer" parent="." unique_id=1081631293]
+libraries/ = SubResource("AnimationLibrary_mki60")
+
+[node name="camera_offset" type="Marker2D" parent="." unique_id=1605101436]
+position = Vector2(0, -227)

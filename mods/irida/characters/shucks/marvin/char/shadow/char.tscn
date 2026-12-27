@@ -1,0 +1,2042 @@
+[gd_scene format=3 uid="uid://e6ux0tut3w5m"]
+
+[ext_resource type="Script" uid="uid://dmoepm00llloi" path="res://engine/gameplay/characters/character.gd" id="1_eyf5n"]
+[ext_resource type="Script" uid="uid://b7lu04jsahckp" path="res://engine/gameplay/characters/health_icon.gd" id="2_dwvva"]
+[ext_resource type="Texture2D" uid="uid://d2c1hlp80sm2q" path="res://mods/funkin/characters/gf/icon.png" id="3_fyxkc"]
+[ext_resource type="Script" uid="uid://c5ju3u657fyae" path="res://addons/gdanimate/animate_symbol_2d.gd" id="4_wjpui"]
+[ext_resource type="Script" uid="uid://dy4vnmv4435ty" path="res://addons/gdanimate/formats/animate_symbol_library.gd" id="5_kfyoa"]
+[ext_resource type="Script" uid="uid://s4mrcnjetwud" path="res://addons/gdanimate/formats/sparrow/frame.gd" id="6_fyxkc"]
+[ext_resource type="Script" uid="uid://nqbs7y41i566" path="res://addons/gdanimate/formats/sparrow/atlas.gd" id="7_wjpui"]
+[ext_resource type="Texture2D" uid="uid://bomcc50sfq5fh" path="res://mods/irida/characters/shucks/marvin/char/shadow/atlas/marvin-shucks-shadow.png" id="8_kfyoa"]
+
+[sub_resource type="Resource" id="Resource_1qgms"]
+script = ExtResource("2_dwvva")
+texture = ExtResource("3_fyxkc")
+color = Color(0.647288, 0, 0.3019, 1)
+
+[sub_resource type="Resource" id="Resource_034ih"]
+script = ExtResource("6_fyxkc")
+name = &"d0000"
+region = Rect2(985, 1372, 147, 134)
+offset = Rect2(-3, -36, 143, 147)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_jmnb0"]
+script = ExtResource("6_fyxkc")
+name = &"d0001"
+region = Rect2(985, 1372, 147, 134)
+offset = Rect2(-3, -36, 143, 147)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_f5eee"]
+script = ExtResource("6_fyxkc")
+name = &"d0002"
+region = Rect2(1395, 305, 136, 144)
+offset = Rect2(0, -29, 143, 147)
+
+[sub_resource type="Resource" id="Resource_whcjv"]
+script = ExtResource("6_fyxkc")
+name = &"d0003"
+region = Rect2(1395, 305, 136, 144)
+offset = Rect2(0, -29, 143, 147)
+
+[sub_resource type="Resource" id="Resource_87g7o"]
+script = ExtResource("6_fyxkc")
+name = &"d0004"
+region = Rect2(1395, 305, 136, 144)
+offset = Rect2(0, -29, 143, 147)
+
+[sub_resource type="Resource" id="Resource_bo70x"]
+script = ExtResource("6_fyxkc")
+name = &"d0005"
+region = Rect2(1135, 1376, 147, 128)
+offset = Rect2(-6, 0, 143, 147)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_vh7qy"]
+script = ExtResource("6_fyxkc")
+name = &"d0006"
+region = Rect2(1135, 1376, 147, 128)
+offset = Rect2(-6, 0, 143, 147)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_y24qs"]
+script = ExtResource("6_fyxkc")
+name = &"d0007"
+region = Rect2(1135, 1376, 147, 128)
+offset = Rect2(-6, 0, 143, 147)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_k80nw"]
+script = ExtResource("6_fyxkc")
+name = &"i0000"
+region = Rect2(1252, 488, 140, 153)
+offset = Rect2(-1, -4, 141, 155)
+
+[sub_resource type="Resource" id="Resource_cmj0s"]
+script = ExtResource("6_fyxkc")
+name = &"i0001"
+region = Rect2(1252, 488, 140, 153)
+offset = Rect2(-1, -4, 141, 155)
+
+[sub_resource type="Resource" id="Resource_e5vul"]
+script = ExtResource("6_fyxkc")
+name = &"i0002"
+region = Rect2(1252, 488, 140, 153)
+offset = Rect2(-1, -4, 141, 155)
+
+[sub_resource type="Resource" id="Resource_on3i5"]
+script = ExtResource("6_fyxkc")
+name = &"i0003"
+region = Rect2(1252, 488, 140, 153)
+offset = Rect2(-1, -4, 141, 155)
+
+[sub_resource type="Resource" id="Resource_k6wwl"]
+script = ExtResource("6_fyxkc")
+name = &"i0004"
+region = Rect2(1265, 812, 133, 153)
+offset = Rect2(-3, -3, 141, 155)
+
+[sub_resource type="Resource" id="Resource_bc1nn"]
+script = ExtResource("6_fyxkc")
+name = &"i0005"
+region = Rect2(1265, 812, 133, 153)
+offset = Rect2(-3, -3, 141, 155)
+
+[sub_resource type="Resource" id="Resource_ymxdg"]
+script = ExtResource("6_fyxkc")
+name = &"i0006"
+region = Rect2(1265, 812, 133, 153)
+offset = Rect2(-3, -3, 141, 155)
+
+[sub_resource type="Resource" id="Resource_qj86t"]
+script = ExtResource("6_fyxkc")
+name = &"i0007"
+region = Rect2(1244, 654, 128, 155)
+offset = Rect2(-4, 0, 141, 155)
+
+[sub_resource type="Resource" id="Resource_auug3"]
+script = ExtResource("6_fyxkc")
+name = &"i0008"
+region = Rect2(1244, 654, 128, 155)
+offset = Rect2(-4, 0, 141, 155)
+
+[sub_resource type="Resource" id="Resource_dmvha"]
+script = ExtResource("6_fyxkc")
+name = &"i0009"
+region = Rect2(1244, 654, 128, 155)
+offset = Rect2(-4, 0, 141, 155)
+
+[sub_resource type="Resource" id="Resource_k73m2"]
+script = ExtResource("6_fyxkc")
+name = &"i0010"
+region = Rect2(693, 1481, 136, 133)
+offset = Rect2(-3, -16, 141, 155)
+
+[sub_resource type="Resource" id="Resource_tqo2y"]
+script = ExtResource("6_fyxkc")
+name = &"i0011"
+region = Rect2(693, 1481, 136, 133)
+offset = Rect2(-3, -16, 141, 155)
+
+[sub_resource type="Resource" id="Resource_ecp6b"]
+script = ExtResource("6_fyxkc")
+name = &"i0012"
+region = Rect2(1395, 452, 132, 139)
+offset = Rect2(0, -21, 141, 155)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_frsq1"]
+script = ExtResource("6_fyxkc")
+name = &"i0013"
+region = Rect2(1395, 452, 132, 139)
+offset = Rect2(0, -21, 141, 155)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_3ov6e"]
+script = ExtResource("6_fyxkc")
+name = &"i0014"
+region = Rect2(1395, 452, 132, 139)
+offset = Rect2(0, -21, 141, 155)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_vba16"]
+script = ExtResource("6_fyxkc")
+name = &"i0015"
+region = Rect2(1349, 1073, 136, 138)
+offset = Rect2(-2, -19, 141, 155)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_vstgh"]
+script = ExtResource("6_fyxkc")
+name = &"i0016"
+region = Rect2(1349, 1073, 136, 138)
+offset = Rect2(-2, -19, 141, 155)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_pt157"]
+script = ExtResource("6_fyxkc")
+name = &"i0017"
+region = Rect2(1349, 1073, 136, 138)
+offset = Rect2(-2, -19, 141, 155)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_4t3mx"]
+script = ExtResource("6_fyxkc")
+name = &"i0018"
+region = Rect2(1392, 157, 137, 145)
+offset = Rect2(-3, -10, 141, 155)
+
+[sub_resource type="Resource" id="Resource_q71ol"]
+script = ExtResource("6_fyxkc")
+name = &"i0019"
+region = Rect2(1392, 157, 137, 145)
+offset = Rect2(-3, -10, 141, 155)
+
+[sub_resource type="Resource" id="Resource_6t1ay"]
+script = ExtResource("6_fyxkc")
+name = &"i0020"
+region = Rect2(1392, 157, 137, 145)
+offset = Rect2(-3, -10, 141, 155)
+
+[sub_resource type="Resource" id="Resource_1mxef"]
+script = ExtResource("6_fyxkc")
+name = &"i0021"
+region = Rect2(693, 1330, 138, 148)
+offset = Rect2(-3, -7, 141, 155)
+
+[sub_resource type="Resource" id="Resource_io7ow"]
+script = ExtResource("6_fyxkc")
+name = &"i0022"
+region = Rect2(693, 1330, 138, 148)
+offset = Rect2(-3, -7, 141, 155)
+
+[sub_resource type="Resource" id="Resource_p315c"]
+script = ExtResource("6_fyxkc")
+name = &"i0023"
+region = Rect2(693, 1330, 138, 148)
+offset = Rect2(-3, -7, 141, 155)
+
+[sub_resource type="Resource" id="Resource_f6qwk"]
+script = ExtResource("6_fyxkc")
+name = &"left0000"
+region = Rect2(1, 242, 219, 132)
+offset = Rect2(0, 0, 132, 219)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_14d8b"]
+script = ExtResource("6_fyxkc")
+name = &"left0001"
+region = Rect2(1, 242, 219, 132)
+offset = Rect2(0, 0, 132, 219)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_ix4ba"]
+script = ExtResource("6_fyxkc")
+name = &"left0002"
+region = Rect2(272, 1, 132, 215)
+offset = Rect2(-5, -4, 132, 219)
+
+[sub_resource type="Resource" id="Resource_m6nd0"]
+script = ExtResource("6_fyxkc")
+name = &"left0003"
+region = Rect2(272, 1, 132, 215)
+offset = Rect2(-5, -4, 132, 219)
+
+[sub_resource type="Resource" id="Resource_okwcf"]
+script = ExtResource("6_fyxkc")
+name = &"left0004"
+region = Rect2(272, 1, 132, 215)
+offset = Rect2(-5, -4, 132, 219)
+
+[sub_resource type="Resource" id="Resource_gugs2"]
+script = ExtResource("6_fyxkc")
+name = &"left0005"
+region = Rect2(797, 772, 131, 176)
+offset = Rect2(-34, -34, 132, 219)
+
+[sub_resource type="Resource" id="Resource_avss6"]
+script = ExtResource("6_fyxkc")
+name = &"left0006"
+region = Rect2(797, 772, 131, 176)
+offset = Rect2(-34, -34, 132, 219)
+
+[sub_resource type="Resource" id="Resource_l0xeg"]
+script = ExtResource("6_fyxkc")
+name = &"left0007"
+region = Rect2(797, 772, 131, 176)
+offset = Rect2(-34, -34, 132, 219)
+
+[sub_resource type="Resource" id="Resource_gth5q"]
+script = ExtResource("6_fyxkc")
+name = &"n0000"
+region = Rect2(699, 1072, 1, 1)
+offset = Rect2(186, -62, 175, 212)
+
+[sub_resource type="Resource" id="Resource_5j6xa"]
+script = ExtResource("6_fyxkc")
+name = &"n0001"
+region = Rect2(699, 1072, 1, 1)
+offset = Rect2(186, -62, 175, 212)
+
+[sub_resource type="Resource" id="Resource_fqmr2"]
+script = ExtResource("6_fyxkc")
+name = &"n0002"
+region = Rect2(280, 1634, 86, 125)
+offset = Rect2(-39, -83, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_qf4us"]
+script = ExtResource("6_fyxkc")
+name = &"n0003"
+region = Rect2(280, 1634, 86, 125)
+offset = Rect2(-39, -83, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_7fre4"]
+script = ExtResource("6_fyxkc")
+name = &"n0004"
+region = Rect2(280, 1634, 86, 125)
+offset = Rect2(-39, -83, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_uj5fc"]
+script = ExtResource("6_fyxkc")
+name = &"n0005"
+region = Rect2(1420, 1494, 122, 128)
+offset = Rect2(-41, -78, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_adto3"]
+script = ExtResource("6_fyxkc")
+name = &"n0006"
+region = Rect2(1420, 1494, 122, 128)
+offset = Rect2(-41, -78, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_n0mhp"]
+script = ExtResource("6_fyxkc")
+name = &"n0007"
+region = Rect2(807, 1634, 123, 125)
+offset = Rect2(-41, -76, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_6dic2"]
+script = ExtResource("6_fyxkc")
+name = &"n0008"
+region = Rect2(807, 1634, 123, 125)
+offset = Rect2(-41, -76, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_y8sra"]
+script = ExtResource("6_fyxkc")
+name = &"n0009"
+region = Rect2(807, 1634, 123, 125)
+offset = Rect2(-41, -76, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_xq4d4"]
+script = ExtResource("6_fyxkc")
+name = &"n0010"
+region = Rect2(1487, 1625, 125, 125)
+offset = Rect2(-43, -75, 175, 212)
+
+[sub_resource type="Resource" id="Resource_ebpja"]
+script = ExtResource("6_fyxkc")
+name = &"n0011"
+region = Rect2(1487, 1625, 125, 125)
+offset = Rect2(-43, -75, 175, 212)
+
+[sub_resource type="Resource" id="Resource_eunjr"]
+script = ExtResource("6_fyxkc")
+name = &"n0012"
+region = Rect2(1487, 1625, 125, 125)
+offset = Rect2(-43, -75, 175, 212)
+
+[sub_resource type="Resource" id="Resource_ji2d2"]
+script = ExtResource("6_fyxkc")
+name = &"n0013"
+region = Rect2(1665, 831, 124, 124)
+offset = Rect2(-43, -74, 175, 212)
+
+[sub_resource type="Resource" id="Resource_1lohu"]
+script = ExtResource("6_fyxkc")
+name = &"n0014"
+region = Rect2(1665, 831, 124, 124)
+offset = Rect2(-43, -74, 175, 212)
+
+[sub_resource type="Resource" id="Resource_5503x"]
+script = ExtResource("6_fyxkc")
+name = &"n0015"
+region = Rect2(1665, 831, 124, 124)
+offset = Rect2(-43, -74, 175, 212)
+
+[sub_resource type="Resource" id="Resource_tt1ri"]
+script = ExtResource("6_fyxkc")
+name = &"n0016"
+region = Rect2(1545, 1487, 119, 127)
+offset = Rect2(-44, -71, 175, 212)
+
+[sub_resource type="Resource" id="Resource_epa3t"]
+script = ExtResource("6_fyxkc")
+name = &"n0017"
+region = Rect2(1545, 1487, 119, 127)
+offset = Rect2(-44, -71, 175, 212)
+
+[sub_resource type="Resource" id="Resource_c6q3q"]
+script = ExtResource("6_fyxkc")
+name = &"n0018"
+region = Rect2(1545, 1487, 119, 127)
+offset = Rect2(-44, -71, 175, 212)
+
+[sub_resource type="Resource" id="Resource_yeikt"]
+script = ExtResource("6_fyxkc")
+name = &"n0019"
+region = Rect2(549, 1636, 126, 123)
+offset = Rect2(-43, -70, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_f8acp"]
+script = ExtResource("6_fyxkc")
+name = &"n0020"
+region = Rect2(549, 1636, 126, 123)
+offset = Rect2(-43, -70, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_u7qdl"]
+script = ExtResource("6_fyxkc")
+name = &"n0021"
+region = Rect2(1428, 1356, 123, 128)
+offset = Rect2(-43, -70, 175, 212)
+
+[sub_resource type="Resource" id="Resource_jutob"]
+script = ExtResource("6_fyxkc")
+name = &"n0022"
+region = Rect2(1239, 1632, 120, 127)
+offset = Rect2(-43, -71, 175, 212)
+
+[sub_resource type="Resource" id="Resource_5y8ao"]
+script = ExtResource("6_fyxkc")
+name = &"n0023"
+region = Rect2(1533, 831, 129, 120)
+offset = Rect2(-43, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_4a7sx"]
+script = ExtResource("6_fyxkc")
+name = &"n0024"
+region = Rect2(1533, 831, 129, 120)
+offset = Rect2(-43, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_ixigq"]
+script = ExtResource("6_fyxkc")
+name = &"n0025"
+region = Rect2(141, 1635, 125, 121)
+offset = Rect2(-43, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_ovd8t"]
+script = ExtResource("6_fyxkc")
+name = &"n0026"
+region = Rect2(141, 1635, 125, 121)
+offset = Rect2(-43, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_lu4ki"]
+script = ExtResource("6_fyxkc")
+name = &"n0027"
+region = Rect2(1668, 1, 121, 125)
+offset = Rect2(-43, -71, 175, 212)
+
+[sub_resource type="Resource" id="Resource_l7nvm"]
+script = ExtResource("6_fyxkc")
+name = &"n0028"
+region = Rect2(678, 1636, 126, 123)
+offset = Rect2(-43, -70, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_j1783"]
+script = ExtResource("6_fyxkc")
+name = &"n0029"
+region = Rect2(1428, 1356, 123, 128)
+offset = Rect2(-43, -70, 175, 212)
+
+[sub_resource type="Resource" id="Resource_5kh6o"]
+script = ExtResource("6_fyxkc")
+name = &"n0030"
+region = Rect2(1428, 1356, 123, 128)
+offset = Rect2(-43, -70, 175, 212)
+
+[sub_resource type="Resource" id="Resource_gsyq4"]
+script = ExtResource("6_fyxkc")
+name = &"n0031"
+region = Rect2(1533, 954, 129, 120)
+offset = Rect2(-43, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_ihx37"]
+script = ExtResource("6_fyxkc")
+name = &"n0032"
+region = Rect2(1533, 954, 129, 120)
+offset = Rect2(-43, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_6louc"]
+script = ExtResource("6_fyxkc")
+name = &"n0033"
+region = Rect2(933, 1639, 125, 120)
+offset = Rect2(-43, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_xdiw2"]
+script = ExtResource("6_fyxkc")
+name = &"n0034"
+region = Rect2(141, 1635, 125, 121)
+offset = Rect2(-43, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_e37fg"]
+script = ExtResource("6_fyxkc")
+name = &"n0035"
+region = Rect2(1668, 129, 121, 125)
+offset = Rect2(-43, -71, 175, 212)
+
+[sub_resource type="Resource" id="Resource_ini45"]
+script = ExtResource("6_fyxkc")
+name = &"n0036"
+region = Rect2(1668, 129, 121, 125)
+offset = Rect2(-43, -71, 175, 212)
+
+[sub_resource type="Resource" id="Resource_smhh5"]
+script = ExtResource("6_fyxkc")
+name = &"n0037"
+region = Rect2(1, 1639, 125, 118)
+offset = Rect2(-44, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_4nxxs"]
+script = ExtResource("6_fyxkc")
+name = &"n0038"
+region = Rect2(1, 1639, 125, 118)
+offset = Rect2(-44, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_03x76"]
+script = ExtResource("6_fyxkc")
+name = &"n0039"
+region = Rect2(1061, 1639, 121, 120)
+offset = Rect2(-44, -75, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_tjvpb"]
+script = ExtResource("6_fyxkc")
+name = &"n0040"
+region = Rect2(1061, 1639, 121, 120)
+offset = Rect2(-44, -75, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_iy7pd"]
+script = ExtResource("6_fyxkc")
+name = &"n0041"
+region = Rect2(1061, 1639, 121, 120)
+offset = Rect2(-44, -75, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_2x58s"]
+script = ExtResource("6_fyxkc")
+name = &"n0042"
+region = Rect2(1061, 1639, 121, 120)
+offset = Rect2(-44, -75, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_vbttt"]
+script = ExtResource("6_fyxkc")
+name = &"n0043"
+region = Rect2(1668, 379, 117, 116)
+offset = Rect2(-45, -76, 175, 212)
+
+[sub_resource type="Resource" id="Resource_36y7d"]
+script = ExtResource("6_fyxkc")
+name = &"n0044"
+region = Rect2(1668, 379, 117, 116)
+offset = Rect2(-45, -76, 175, 212)
+
+[sub_resource type="Resource" id="Resource_ab065"]
+script = ExtResource("6_fyxkc")
+name = &"n0045"
+region = Rect2(1668, 379, 117, 116)
+offset = Rect2(-45, -76, 175, 212)
+
+[sub_resource type="Resource" id="Resource_jdgyg"]
+script = ExtResource("6_fyxkc")
+name = &"n0046"
+region = Rect2(1668, 379, 117, 116)
+offset = Rect2(-45, -76, 175, 212)
+
+[sub_resource type="Resource" id="Resource_6bgy8"]
+script = ExtResource("6_fyxkc")
+name = &"n0047"
+region = Rect2(1665, 958, 124, 108)
+offset = Rect2(-44, -80, 175, 212)
+
+[sub_resource type="Resource" id="Resource_yrwne"]
+script = ExtResource("6_fyxkc")
+name = &"n0048"
+region = Rect2(1665, 958, 124, 108)
+offset = Rect2(-44, -80, 175, 212)
+
+[sub_resource type="Resource" id="Resource_ii2eg"]
+script = ExtResource("6_fyxkc")
+name = &"n0049"
+region = Rect2(597, 1357, 93, 150)
+offset = Rect2(-29, -101, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_s7u8r"]
+script = ExtResource("6_fyxkc")
+name = &"n0050"
+region = Rect2(1362, 1632, 122, 127)
+offset = Rect2(-41, -73, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_g6twk"]
+script = ExtResource("6_fyxkc")
+name = &"n0051"
+region = Rect2(1317, 1214, 118, 139)
+offset = Rect2(-46, -56, 175, 212)
+
+[sub_resource type="Resource" id="Resource_mlc3x"]
+script = ExtResource("6_fyxkc")
+name = &"n0052"
+region = Rect2(1317, 1214, 118, 139)
+offset = Rect2(-46, -56, 175, 212)
+
+[sub_resource type="Resource" id="Resource_2uyc1"]
+script = ExtResource("6_fyxkc")
+name = &"n0053"
+region = Rect2(324, 1218, 157, 117)
+offset = Rect2(-47, -44, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_ag13g"]
+script = ExtResource("6_fyxkc")
+name = &"n0054"
+region = Rect2(324, 1218, 157, 117)
+offset = Rect2(-47, -44, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_3tv7k"]
+script = ExtResource("6_fyxkc")
+name = &"n0055"
+region = Rect2(1273, 1, 123, 153)
+offset = Rect2(-45, -46, 175, 212)
+
+[sub_resource type="Resource" id="Resource_v8bes"]
+script = ExtResource("6_fyxkc")
+name = &"n0056"
+region = Rect2(1273, 1, 123, 153)
+offset = Rect2(-45, -46, 175, 212)
+
+[sub_resource type="Resource" id="Resource_6jrsk"]
+script = ExtResource("6_fyxkc")
+name = &"n0057"
+region = Rect2(1273, 1, 123, 153)
+offset = Rect2(-45, -46, 175, 212)
+
+[sub_resource type="Resource" id="Resource_20pkb"]
+script = ExtResource("6_fyxkc")
+name = &"n0058"
+region = Rect2(1120, 654, 121, 156)
+offset = Rect2(-48, -41, 175, 212)
+
+[sub_resource type="Resource" id="Resource_kfy3o"]
+script = ExtResource("6_fyxkc")
+name = &"n0059"
+region = Rect2(1120, 654, 121, 156)
+offset = Rect2(-48, -41, 175, 212)
+
+[sub_resource type="Resource" id="Resource_wpd24"]
+script = ExtResource("6_fyxkc")
+name = &"n0060"
+region = Rect2(1120, 654, 121, 156)
+offset = Rect2(-48, -41, 175, 212)
+
+[sub_resource type="Resource" id="Resource_c8qbw"]
+script = ExtResource("6_fyxkc")
+name = &"n0061"
+region = Rect2(179, 1082, 164, 133)
+offset = Rect2(-51, -43, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_hjflg"]
+script = ExtResource("6_fyxkc")
+name = &"n0062"
+region = Rect2(181, 821, 176, 119)
+offset = Rect2(-94, -30, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_uww0u"]
+script = ExtResource("6_fyxkc")
+name = &"n0063"
+region = Rect2(181, 821, 176, 119)
+offset = Rect2(-94, -30, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_ogbcl"]
+script = ExtResource("6_fyxkc")
+name = &"n0064"
+region = Rect2(1, 1084, 165, 131)
+offset = Rect2(-88, -31, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_vtg22"]
+script = ExtResource("6_fyxkc")
+name = &"n0065"
+region = Rect2(1, 1084, 165, 131)
+offset = Rect2(-88, -31, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_y0pif"]
+script = ExtResource("6_fyxkc")
+name = &"n0066"
+region = Rect2(1100, 926, 161, 127)
+offset = Rect2(-88, -31, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_msmpr"]
+script = ExtResource("6_fyxkc")
+name = &"n0067"
+region = Rect2(1, 821, 177, 127)
+offset = Rect2(-88, -31, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_txyi0"]
+script = ExtResource("6_fyxkc")
+name = &"n0068"
+region = Rect2(1, 821, 177, 127)
+offset = Rect2(-88, -31, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_ptogc"]
+script = ExtResource("6_fyxkc")
+name = &"n0069"
+region = Rect2(985, 644, 132, 166)
+offset = Rect2(-88, -31, 175, 212)
+
+[sub_resource type="Resource" id="Resource_lljsj"]
+script = ExtResource("6_fyxkc")
+name = &"n0070"
+region = Rect2(1031, 1076, 161, 138)
+offset = Rect2(-88, -37, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_gtel2"]
+script = ExtResource("6_fyxkc")
+name = &"n0071"
+region = Rect2(931, 813, 166, 122)
+offset = Rect2(-88, -37, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_efw0c"]
+script = ExtResource("6_fyxkc")
+name = &"n0072"
+region = Rect2(949, 183, 167, 122)
+offset = Rect2(-88, -37, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_mvpj7"]
+script = ExtResource("6_fyxkc")
+name = &"n0073"
+region = Rect2(949, 183, 167, 122)
+offset = Rect2(-88, -37, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_w5wkg"]
+script = ExtResource("6_fyxkc")
+name = &"n0074"
+region = Rect2(557, 1510, 129, 123)
+offset = Rect2(-88, -61, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_17oq0"]
+script = ExtResource("6_fyxkc")
+name = &"n0075"
+region = Rect2(557, 1510, 129, 123)
+offset = Rect2(-88, -61, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_gcalv"]
+script = ExtResource("6_fyxkc")
+name = &"n0076"
+region = Rect2(832, 1509, 134, 122)
+offset = Rect2(-88, -61, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_nu1ud"]
+script = ExtResource("6_fyxkc")
+name = &"n0077"
+region = Rect2(1668, 257, 121, 119)
+offset = Rect2(-90, -79, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_u10j8"]
+script = ExtResource("6_fyxkc")
+name = &"n0078"
+region = Rect2(1401, 784, 119, 142)
+offset = Rect2(-90, -79, 175, 212)
+
+[sub_resource type="Resource" id="Resource_5ugy3"]
+script = ExtResource("6_fyxkc")
+name = &"n0079"
+region = Rect2(1401, 784, 119, 142)
+offset = Rect2(-90, -79, 175, 212)
+
+[sub_resource type="Resource" id="Resource_ymdxu"]
+script = ExtResource("6_fyxkc")
+name = &"n0080"
+region = Rect2(1533, 705, 130, 123)
+offset = Rect2(-89, -81, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_cb6jv"]
+script = ExtResource("6_fyxkc")
+name = &"n0081"
+region = Rect2(1533, 705, 130, 123)
+offset = Rect2(-89, -81, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_qfpi3"]
+script = ExtResource("6_fyxkc")
+name = &"n0082"
+region = Rect2(985, 1, 160, 169)
+offset = Rect2(-61, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_hcvvv"]
+script = ExtResource("6_fyxkc")
+name = &"n0083"
+region = Rect2(820, 1, 162, 179)
+offset = Rect2(-44, -62, 175, 212)
+
+[sub_resource type="Resource" id="Resource_ovru8"]
+script = ExtResource("6_fyxkc")
+name = &"n0084"
+region = Rect2(820, 1, 162, 179)
+offset = Rect2(-44, -62, 175, 212)
+
+[sub_resource type="Resource" id="Resource_letgk"]
+script = ExtResource("6_fyxkc")
+name = &"n0085"
+region = Rect2(617, 772, 177, 175)
+offset = Rect2(-44, -62, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_aqlpf"]
+script = ExtResource("6_fyxkc")
+name = &"n0086"
+region = Rect2(949, 308, 167, 163)
+offset = Rect2(-44, -63, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_oa17t"]
+script = ExtResource("6_fyxkc")
+name = &"n0087"
+region = Rect2(1, 1218, 159, 155)
+offset = Rect2(-44, -63, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_amgtj"]
+script = ExtResource("6_fyxkc")
+name = &"n0088"
+region = Rect2(804, 571, 178, 162)
+offset = Rect2(-44, -63, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_qo84y"]
+script = ExtResource("6_fyxkc")
+name = &"n0089"
+region = Rect2(804, 571, 178, 162)
+offset = Rect2(-44, -63, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_af8xt"]
+script = ExtResource("6_fyxkc")
+name = &"n0090"
+region = Rect2(804, 571, 178, 162)
+offset = Rect2(-44, -63, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_mxidb"]
+script = ExtResource("6_fyxkc")
+name = &"n0091"
+region = Rect2(1027, 1217, 157, 152)
+offset = Rect2(-43, -66, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_r3t43"]
+script = ExtResource("6_fyxkc")
+name = &"n0092"
+region = Rect2(1027, 1217, 157, 152)
+offset = Rect2(-43, -66, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_xtybm"]
+script = ExtResource("6_fyxkc")
+name = &"n0093"
+region = Rect2(1195, 1056, 151, 155)
+offset = Rect2(-43, -66, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_nyquh"]
+script = ExtResource("6_fyxkc")
+name = &"n0094"
+region = Rect2(1233, 330, 153, 155)
+offset = Rect2(-43, -66, 175, 212)
+
+[sub_resource type="Resource" id="Resource_n2aag"]
+script = ExtResource("6_fyxkc")
+name = &"n0095"
+region = Rect2(1233, 330, 153, 155)
+offset = Rect2(-43, -66, 175, 212)
+
+[sub_resource type="Resource" id="Resource_efl8m"]
+script = ExtResource("6_fyxkc")
+name = &"n0096"
+region = Rect2(1, 1376, 152, 131)
+offset = Rect2(-39, -62, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_eklti"]
+script = ExtResource("6_fyxkc")
+name = &"n0097"
+region = Rect2(1, 1376, 152, 131)
+offset = Rect2(-39, -62, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_aj01d"]
+script = ExtResource("6_fyxkc")
+name = &"n0098"
+region = Rect2(1375, 644, 144, 137)
+offset = Rect2(-11, -60, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_yngw7"]
+script = ExtResource("6_fyxkc")
+name = &"n0099"
+region = Rect2(512, 1196, 104, 158)
+offset = Rect2(-9, -22, 175, 212)
+
+[sub_resource type="Resource" id="Resource_qitr0"]
+script = ExtResource("6_fyxkc")
+name = &"n0100"
+region = Rect2(207, 634, 125, 184)
+offset = Rect2(-4, -7, 175, 212)
+
+[sub_resource type="Resource" id="Resource_6qcaf"]
+script = ExtResource("6_fyxkc")
+name = &"n0101"
+region = Rect2(207, 634, 125, 184)
+offset = Rect2(-4, -7, 175, 212)
+
+[sub_resource type="Resource" id="Resource_pghic"]
+script = ExtResource("6_fyxkc")
+name = &"n0102"
+region = Rect2(533, 1072, 163, 121)
+offset = Rect2(-8, -7, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_yrfg3"]
+script = ExtResource("6_fyxkc")
+name = &"n0103"
+region = Rect2(179, 951, 174, 128)
+offset = Rect2(-1, -15, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_y8s1f"]
+script = ExtResource("6_fyxkc")
+name = &"n0104"
+region = Rect2(179, 951, 174, 128)
+offset = Rect2(-1, -15, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_o3cjq"]
+script = ExtResource("6_fyxkc")
+name = &"n0105"
+region = Rect2(1261, 166, 128, 155)
+offset = Rect2(-1, -15, 175, 212)
+
+[sub_resource type="Resource" id="Resource_sxb4j"]
+script = ExtResource("6_fyxkc")
+name = &"n0106"
+region = Rect2(690, 1, 127, 185)
+offset = Rect2(0, -14, 175, 212)
+
+[sub_resource type="Resource" id="Resource_50p3l"]
+script = ExtResource("6_fyxkc")
+name = &"n0107"
+region = Rect2(690, 1, 127, 185)
+offset = Rect2(0, -14, 175, 212)
+
+[sub_resource type="Resource" id="Resource_6yety"]
+script = ExtResource("6_fyxkc")
+name = &"n0108"
+region = Rect2(806, 385, 127, 178)
+offset = Rect2(0, -14, 175, 212)
+
+[sub_resource type="Resource" id="Resource_2tpxo"]
+script = ExtResource("6_fyxkc")
+name = &"n0109"
+region = Rect2(806, 385, 127, 178)
+offset = Rect2(0, -14, 175, 212)
+
+[sub_resource type="Resource" id="Resource_payov"]
+script = ExtResource("6_fyxkc")
+name = &"n0110"
+region = Rect2(533, 951, 168, 118)
+offset = Rect2(-15, -14, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_ujna7"]
+script = ExtResource("6_fyxkc")
+name = &"n0111"
+region = Rect2(419, 1633, 127, 126)
+offset = Rect2(-32, -31, 175, 212)
+
+[sub_resource type="Resource" id="Resource_jx48k"]
+script = ExtResource("6_fyxkc")
+name = &"n0112"
+region = Rect2(1533, 452, 132, 127)
+offset = Rect2(-39, 0, 175, 212)
+
+[sub_resource type="Resource" id="Resource_eta3d"]
+script = ExtResource("6_fyxkc")
+name = &"n0113"
+region = Rect2(1533, 452, 132, 127)
+offset = Rect2(-39, 0, 175, 212)
+
+[sub_resource type="Resource" id="Resource_1goit"]
+script = ExtResource("6_fyxkc")
+name = &"n0114"
+region = Rect2(1401, 929, 129, 141)
+offset = Rect2(-39, -2, 175, 212)
+
+[sub_resource type="Resource" id="Resource_m1dtl"]
+script = ExtResource("6_fyxkc")
+name = &"n0115"
+region = Rect2(443, 1376, 151, 129)
+offset = Rect2(-39, -2, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_o0qty"]
+script = ExtResource("6_fyxkc")
+name = &"n0116"
+region = Rect2(443, 1376, 151, 129)
+offset = Rect2(-39, -2, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_ph10w"]
+script = ExtResource("6_fyxkc")
+name = &"n0117"
+region = Rect2(163, 1352, 127, 152)
+offset = Rect2(-38, -4, 175, 212)
+
+[sub_resource type="Resource" id="Resource_ai6lw"]
+script = ExtResource("6_fyxkc")
+name = &"n0118"
+region = Rect2(969, 1509, 134, 127)
+offset = Rect2(-38, -4, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_bpaq5"]
+script = ExtResource("6_fyxkc")
+name = &"n0119"
+region = Rect2(1187, 1217, 127, 156)
+offset = Rect2(-38, -4, 175, 212)
+
+[sub_resource type="Resource" id="Resource_yqb1u"]
+script = ExtResource("6_fyxkc")
+name = &"n0120"
+region = Rect2(1120, 493, 129, 158)
+offset = Rect2(-39, -2, 175, 212)
+
+[sub_resource type="Resource" id="Resource_ow2w1"]
+script = ExtResource("6_fyxkc")
+name = &"n0121"
+region = Rect2(1285, 1494, 132, 135)
+offset = Rect2(-39, -2, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_trwuc"]
+script = ExtResource("6_fyxkc")
+name = &"n0122"
+region = Rect2(865, 1189, 159, 129)
+offset = Rect2(-39, -2, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_hvn0m"]
+script = ExtResource("6_fyxkc")
+name = &"n0123"
+region = Rect2(1533, 582, 132, 120)
+offset = Rect2(-41, -10, 175, 212)
+
+[sub_resource type="Resource" id="Resource_8iy27"]
+script = ExtResource("6_fyxkc")
+name = &"n0124"
+region = Rect2(419, 1510, 135, 120)
+offset = Rect2(-41, -10, 175, 212)
+
+[sub_resource type="Resource" id="Resource_xvd1g"]
+script = ExtResource("6_fyxkc")
+name = &"n0125"
+region = Rect2(1285, 1376, 140, 115)
+offset = Rect2(-48, -27, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_acuwg"]
+script = ExtResource("6_fyxkc")
+name = &"n0126"
+region = Rect2(141, 1510, 136, 122)
+offset = Rect2(-36, -76, 175, 212)
+
+[sub_resource type="Resource" id="Resource_iuhdv"]
+script = ExtResource("6_fyxkc")
+name = &"n0127"
+region = Rect2(141, 1510, 136, 122)
+offset = Rect2(-36, -76, 175, 212)
+
+[sub_resource type="Resource" id="Resource_whttf"]
+script = ExtResource("6_fyxkc")
+name = &"n0128"
+region = Rect2(280, 1510, 136, 121)
+offset = Rect2(-36, -76, 175, 212)
+
+[sub_resource type="Resource" id="Resource_0tc1d"]
+script = ExtResource("6_fyxkc")
+name = &"n0129"
+region = Rect2(1, 1510, 137, 126)
+offset = Rect2(-41, -69, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_kid0c"]
+script = ExtResource("6_fyxkc")
+name = &"n0130"
+region = Rect2(1, 1510, 137, 126)
+offset = Rect2(-41, -69, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_4ukha"]
+script = ExtResource("6_fyxkc")
+name = &"n0131"
+region = Rect2(834, 1376, 148, 127)
+offset = Rect2(-41, -69, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_sslv7"]
+script = ExtResource("6_fyxkc")
+name = &"n0132"
+region = Rect2(1532, 1, 133, 131)
+offset = Rect2(-39, -69, 175, 212)
+
+[sub_resource type="Resource" id="Resource_8rkbw"]
+script = ExtResource("6_fyxkc")
+name = &"n0133"
+region = Rect2(1532, 1, 133, 131)
+offset = Rect2(-39, -69, 175, 212)
+
+[sub_resource type="Resource" id="Resource_sjeds"]
+script = ExtResource("6_fyxkc")
+name = &"n0134"
+region = Rect2(1401, 1, 128, 146)
+offset = Rect2(-40, -69, 175, 212)
+
+[sub_resource type="Resource" id="Resource_gs1c0"]
+script = ExtResource("6_fyxkc")
+name = &"n0135"
+region = Rect2(1401, 1, 128, 146)
+offset = Rect2(-40, -69, 175, 212)
+
+[sub_resource type="Resource" id="Resource_elpcx"]
+script = ExtResource("6_fyxkc")
+name = &"n0136"
+region = Rect2(163, 1218, 158, 131)
+offset = Rect2(-38, -69, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_kibrf"]
+script = ExtResource("6_fyxkc")
+name = &"n0137"
+region = Rect2(163, 1218, 158, 131)
+offset = Rect2(-38, -69, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_xk3iw"]
+script = ExtResource("6_fyxkc")
+name = &"n0138"
+region = Rect2(1534, 135, 131, 132)
+offset = Rect2(-38, -69, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_ueqqb"]
+script = ExtResource("6_fyxkc")
+name = &"n0139"
+region = Rect2(985, 474, 131, 167)
+offset = Rect2(-38, -69, 175, 212)
+
+[sub_resource type="Resource" id="Resource_krcqs"]
+script = ExtResource("6_fyxkc")
+name = &"n0140"
+region = Rect2(1438, 1214, 123, 128)
+offset = Rect2(-40, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_i8x47"]
+script = ExtResource("6_fyxkc")
+name = &"n0141"
+region = Rect2(1438, 1214, 123, 128)
+offset = Rect2(-40, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_xal0q"]
+script = ExtResource("6_fyxkc")
+name = &"n0142"
+region = Rect2(1488, 1077, 127, 128)
+offset = Rect2(-40, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_i2s4i"]
+script = ExtResource("6_fyxkc")
+name = &"n0143"
+region = Rect2(1488, 1077, 127, 128)
+offset = Rect2(-40, -71, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_wp0mq"]
+script = ExtResource("6_fyxkc")
+name = &"n0144"
+region = Rect2(1534, 270, 131, 128)
+offset = Rect2(-38, -69, 175, 212)
+
+[sub_resource type="Resource" id="Resource_m05rc"]
+script = ExtResource("6_fyxkc")
+name = &"n0145"
+region = Rect2(1534, 270, 131, 128)
+offset = Rect2(-38, -69, 175, 212)
+
+[sub_resource type="Resource" id="Resource_xv4lh"]
+script = ExtResource("6_fyxkc")
+name = &"n0146"
+region = Rect2(1534, 270, 131, 128)
+offset = Rect2(-38, -69, 175, 212)
+
+[sub_resource type="Resource" id="Resource_ov6ia"]
+script = ExtResource("6_fyxkc")
+name = &"n0147"
+region = Rect2(1106, 1509, 130, 127)
+offset = Rect2(-40, -69, 175, 212)
+
+[sub_resource type="Resource" id="Resource_dyk4i"]
+script = ExtResource("6_fyxkc")
+name = &"n0148"
+region = Rect2(1106, 1509, 130, 127)
+offset = Rect2(-40, -69, 175, 212)
+
+[sub_resource type="Resource" id="Resource_mxn1x"]
+script = ExtResource("6_fyxkc")
+name = &"n0149"
+region = Rect2(1106, 1509, 130, 127)
+offset = Rect2(-40, -69, 175, 212)
+
+[sub_resource type="Resource" id="Resource_nvmaw"]
+script = ExtResource("6_fyxkc")
+name = &"n0150"
+region = Rect2(293, 1352, 147, 152)
+offset = Rect2(-20, -65, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_yf12t"]
+script = ExtResource("6_fyxkc")
+name = &"n0151"
+region = Rect2(393, 219, 151, 203)
+offset = Rect2(-9, -42, 175, 212)
+
+[sub_resource type="Resource" id="Resource_c72wo"]
+script = ExtResource("6_fyxkc")
+name = &"n0152"
+region = Rect2(1, 377, 212, 159)
+offset = Rect2(-9, -42, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_xbsaj"]
+script = ExtResource("6_fyxkc")
+name = &"n0153"
+region = Rect2(1, 666, 193, 152)
+offset = Rect2(-9, -42, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_71hxg"]
+script = ExtResource("6_fyxkc")
+name = &"n0154"
+region = Rect2(820, 183, 126, 179)
+offset = Rect2(-6, -51, 175, 212)
+
+[sub_resource type="Resource" id="Resource_784s4"]
+script = ExtResource("6_fyxkc")
+name = &"n0155"
+region = Rect2(617, 614, 184, 155)
+offset = Rect2(-6, -51, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_6egse"]
+script = ExtResource("6_fyxkc")
+name = &"n0156"
+region = Rect2(393, 425, 144, 199)
+offset = Rect2(-6, -51, 175, 212)
+
+[sub_resource type="Resource" id="Resource_0ul1j"]
+script = ExtResource("6_fyxkc")
+name = &"n0157"
+region = Rect2(699, 1076, 163, 138)
+offset = Rect2(-4, -53, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_mydnw"]
+script = ExtResource("6_fyxkc")
+name = &"n0158"
+region = Rect2(699, 1076, 163, 138)
+offset = Rect2(-4, -53, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_8tx1q"]
+script = ExtResource("6_fyxkc")
+name = &"n0159"
+region = Rect2(346, 1082, 163, 133)
+offset = Rect2(-4, -53, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_reowr"]
+script = ExtResource("6_fyxkc")
+name = &"n0160"
+region = Rect2(346, 1082, 163, 133)
+offset = Rect2(-4, -53, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_0u5kc"]
+script = ExtResource("6_fyxkc")
+name = &"n0161"
+region = Rect2(1148, 1, 122, 162)
+offset = Rect2(-15, -53, 175, 212)
+
+[sub_resource type="Resource" id="Resource_fkj5q"]
+script = ExtResource("6_fyxkc")
+name = &"n0162"
+region = Rect2(682, 199, 133, 183)
+offset = Rect2(-15, -53, 175, 212)
+
+[sub_resource type="Resource" id="Resource_g67sb"]
+script = ExtResource("6_fyxkc")
+name = &"n0163"
+region = Rect2(557, 1, 130, 195)
+offset = Rect2(-15, -53, 175, 212)
+
+[sub_resource type="Resource" id="Resource_xwtxo"]
+script = ExtResource("6_fyxkc")
+name = &"n0164"
+region = Rect2(557, 1, 130, 195)
+offset = Rect2(-15, -53, 175, 212)
+
+[sub_resource type="Resource" id="Resource_o3dby"]
+script = ExtResource("6_fyxkc")
+name = &"n0165"
+region = Rect2(496, 627, 118, 188)
+offset = Rect2(-16, -20, 175, 212)
+
+[sub_resource type="Resource" id="Resource_opo7l"]
+script = ExtResource("6_fyxkc")
+name = &"n0166"
+region = Rect2(272, 219, 118, 210)
+offset = Rect2(-16, -20, 175, 212)
+
+[sub_resource type="Resource" id="Resource_f82y7"]
+script = ExtResource("6_fyxkc")
+name = &"n0167"
+region = Rect2(272, 219, 118, 210)
+offset = Rect2(-16, -20, 175, 212)
+
+[sub_resource type="Resource" id="Resource_nhw58"]
+script = ExtResource("6_fyxkc")
+name = &"n0168"
+region = Rect2(704, 951, 168, 122)
+offset = Rect2(-13, -25, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_ibl1s"]
+script = ExtResource("6_fyxkc")
+name = &"n0169"
+region = Rect2(704, 951, 168, 122)
+offset = Rect2(-13, -25, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_cuxbn"]
+script = ExtResource("6_fyxkc")
+name = &"n0170"
+region = Rect2(875, 951, 168, 122)
+offset = Rect2(-13, -25, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_baoym"]
+script = ExtResource("6_fyxkc")
+name = &"n0171"
+region = Rect2(557, 199, 122, 186)
+offset = Rect2(-13, -25, 175, 212)
+
+[sub_resource type="Resource" id="Resource_6kafm"]
+script = ExtResource("6_fyxkc")
+name = &"n0172"
+region = Rect2(557, 199, 122, 186)
+offset = Rect2(-13, -25, 175, 212)
+
+[sub_resource type="Resource" id="Resource_frog0"]
+script = ExtResource("6_fyxkc")
+name = &"n0173"
+region = Rect2(1, 539, 203, 124)
+offset = Rect2(-9, -27, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_ycnj3"]
+script = ExtResource("6_fyxkc")
+name = &"n0174"
+region = Rect2(540, 425, 124, 186)
+offset = Rect2(-9, -27, 175, 212)
+
+[sub_resource type="Resource" id="Resource_dw63l"]
+script = ExtResource("6_fyxkc")
+name = &"n0175"
+region = Rect2(369, 627, 124, 190)
+offset = Rect2(-9, -27, 175, 212)
+
+[sub_resource type="Resource" id="Resource_v73r8"]
+script = ExtResource("6_fyxkc")
+name = &"n0176"
+region = Rect2(369, 627, 124, 190)
+offset = Rect2(-9, -27, 175, 212)
+
+[sub_resource type="Resource" id="Resource_wmsuk"]
+script = ExtResource("6_fyxkc")
+name = &"n0177"
+region = Rect2(360, 820, 175, 120)
+offset = Rect2(-10, -29, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_1rm87"]
+script = ExtResource("6_fyxkc")
+name = &"n0178"
+region = Rect2(356, 951, 174, 120)
+offset = Rect2(-10, -29, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_x5cyj"]
+script = ExtResource("6_fyxkc")
+name = &"n0179"
+region = Rect2(356, 951, 174, 120)
+offset = Rect2(-10, -29, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_t2lmm"]
+script = ExtResource("6_fyxkc")
+name = &"n0180"
+region = Rect2(865, 1076, 163, 110)
+offset = Rect2(-9, -31, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_qtfdh"]
+script = ExtResource("6_fyxkc")
+name = &"n0181"
+region = Rect2(865, 1076, 163, 110)
+offset = Rect2(-9, -31, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_mgesb"]
+script = ExtResource("6_fyxkc")
+name = &"n0182"
+region = Rect2(1100, 813, 162, 110)
+offset = Rect2(-9, -31, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_ejdn6"]
+script = ExtResource("6_fyxkc")
+name = &"n0183"
+region = Rect2(1148, 166, 110, 161)
+offset = Rect2(-9, -32, 175, 212)
+
+[sub_resource type="Resource" id="Resource_btnr1"]
+script = ExtResource("6_fyxkc")
+name = &"n0184"
+region = Rect2(1148, 166, 110, 161)
+offset = Rect2(-9, -32, 175, 212)
+
+[sub_resource type="Resource" id="Resource_rtsg2"]
+script = ExtResource("6_fyxkc")
+name = &"n0185"
+region = Rect2(1120, 330, 110, 160)
+offset = Rect2(-9, -32, 175, 212)
+
+[sub_resource type="Resource" id="Resource_8innf"]
+script = ExtResource("6_fyxkc")
+name = &"n0186"
+region = Rect2(1120, 330, 110, 160)
+offset = Rect2(-9, -32, 175, 212)
+
+[sub_resource type="Resource" id="Resource_hqa4s"]
+script = ExtResource("6_fyxkc")
+name = &"n0187"
+region = Rect2(619, 1217, 157, 110)
+offset = Rect2(-9, -32, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_wxtu6"]
+script = ExtResource("6_fyxkc")
+name = &"n0188"
+region = Rect2(619, 1217, 157, 110)
+offset = Rect2(-9, -32, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_c25so"]
+script = ExtResource("6_fyxkc")
+name = &"n0189"
+region = Rect2(619, 1217, 157, 110)
+offset = Rect2(-9, -32, 175, 212)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_lo0pn"]
+script = ExtResource("6_fyxkc")
+name = &"n0190"
+region = Rect2(693, 1330, 138, 148)
+offset = Rect2(-3, -7, 175, 212)
+
+[sub_resource type="Resource" id="Resource_wffpy"]
+script = ExtResource("6_fyxkc")
+name = &"n0191"
+region = Rect2(699, 1072, 1, 1)
+offset = Rect2(186, -62, 175, 212)
+
+[sub_resource type="Resource" id="Resource_bku4s"]
+script = ExtResource("6_fyxkc")
+name = &"r0000"
+region = Rect2(407, 1, 147, 207)
+offset = Rect2(-15, 0, 151, 207)
+
+[sub_resource type="Resource" id="Resource_d1vuo"]
+script = ExtResource("6_fyxkc")
+name = &"r0001"
+region = Rect2(407, 1, 147, 207)
+offset = Rect2(-15, 0, 151, 207)
+
+[sub_resource type="Resource" id="Resource_3kt8q"]
+script = ExtResource("6_fyxkc")
+name = &"r0002"
+region = Rect2(216, 432, 150, 199)
+offset = Rect2(-8, -6, 151, 207)
+
+[sub_resource type="Resource" id="Resource_of2hy"]
+script = ExtResource("6_fyxkc")
+name = &"r0003"
+region = Rect2(216, 432, 150, 199)
+offset = Rect2(-8, -6, 151, 207)
+
+[sub_resource type="Resource" id="Resource_heu28"]
+script = ExtResource("6_fyxkc")
+name = &"r0004"
+region = Rect2(216, 432, 150, 199)
+offset = Rect2(-8, -6, 151, 207)
+
+[sub_resource type="Resource" id="Resource_vgfno"]
+script = ExtResource("6_fyxkc")
+name = &"r0005"
+region = Rect2(667, 388, 136, 180)
+offset = Rect2(0, -15, 151, 207)
+
+[sub_resource type="Resource" id="Resource_qbn6n"]
+script = ExtResource("6_fyxkc")
+name = &"r0006"
+region = Rect2(667, 388, 136, 180)
+offset = Rect2(0, -15, 151, 207)
+
+[sub_resource type="Resource" id="Resource_thora"]
+script = ExtResource("6_fyxkc")
+name = &"r0007"
+region = Rect2(667, 388, 136, 180)
+offset = Rect2(0, -15, 151, 207)
+
+[sub_resource type="Resource" id="Resource_nkjsk"]
+script = ExtResource("6_fyxkc")
+name = &"u0000"
+region = Rect2(1, 1, 134, 238)
+offset = Rect2(0, 0, 134, 238)
+
+[sub_resource type="Resource" id="Resource_fai6i"]
+script = ExtResource("6_fyxkc")
+name = &"u0001"
+region = Rect2(1, 1, 134, 238)
+offset = Rect2(0, 0, 134, 238)
+
+[sub_resource type="Resource" id="Resource_t4ifw"]
+script = ExtResource("6_fyxkc")
+name = &"u0002"
+region = Rect2(138, 1, 131, 232)
+offset = Rect2(-3, -12, 134, 238)
+
+[sub_resource type="Resource" id="Resource_ioxno"]
+script = ExtResource("6_fyxkc")
+name = &"u0003"
+region = Rect2(138, 1, 131, 232)
+offset = Rect2(-3, -12, 134, 238)
+
+[sub_resource type="Resource" id="Resource_4qstx"]
+script = ExtResource("6_fyxkc")
+name = &"u0004"
+region = Rect2(138, 1, 131, 232)
+offset = Rect2(-3, -12, 134, 238)
+
+[sub_resource type="Resource" id="Resource_s66fm"]
+script = ExtResource("6_fyxkc")
+name = &"u0005"
+region = Rect2(1, 951, 175, 130)
+offset = Rect2(-5, -61, 134, 238)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_ymtus"]
+script = ExtResource("6_fyxkc")
+name = &"u0006"
+region = Rect2(1, 951, 175, 130)
+offset = Rect2(-5, -61, 134, 238)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_trgc6"]
+script = ExtResource("6_fyxkc")
+name = &"u0007"
+region = Rect2(1, 951, 175, 130)
+offset = Rect2(-5, -61, 134, 238)
+rotated = true
+
+[sub_resource type="Resource" id="Resource_yga7l"]
+script = ExtResource("7_wjpui")
+source_path = "res://mods/irida/characters/shucks/marvin/char/shadow/atlas/marvin-shucks-shadow.xml"
+texture = ExtResource("8_kfyoa")
+frames = Array[ExtResource("6_fyxkc")]([SubResource("Resource_034ih"), SubResource("Resource_jmnb0"), SubResource("Resource_f5eee"), SubResource("Resource_whcjv"), SubResource("Resource_87g7o"), SubResource("Resource_bo70x"), SubResource("Resource_vh7qy"), SubResource("Resource_y24qs"), SubResource("Resource_k80nw"), SubResource("Resource_cmj0s"), SubResource("Resource_e5vul"), SubResource("Resource_on3i5"), SubResource("Resource_k6wwl"), SubResource("Resource_bc1nn"), SubResource("Resource_ymxdg"), SubResource("Resource_qj86t"), SubResource("Resource_auug3"), SubResource("Resource_dmvha"), SubResource("Resource_k73m2"), SubResource("Resource_tqo2y"), SubResource("Resource_ecp6b"), SubResource("Resource_frsq1"), SubResource("Resource_3ov6e"), SubResource("Resource_vba16"), SubResource("Resource_vstgh"), SubResource("Resource_pt157"), SubResource("Resource_4t3mx"), SubResource("Resource_q71ol"), SubResource("Resource_6t1ay"), SubResource("Resource_1mxef"), SubResource("Resource_io7ow"), SubResource("Resource_p315c"), SubResource("Resource_f6qwk"), SubResource("Resource_14d8b"), SubResource("Resource_ix4ba"), SubResource("Resource_m6nd0"), SubResource("Resource_okwcf"), SubResource("Resource_gugs2"), SubResource("Resource_avss6"), SubResource("Resource_l0xeg"), SubResource("Resource_gth5q"), SubResource("Resource_5j6xa"), SubResource("Resource_fqmr2"), SubResource("Resource_qf4us"), SubResource("Resource_7fre4"), SubResource("Resource_uj5fc"), SubResource("Resource_adto3"), SubResource("Resource_n0mhp"), SubResource("Resource_6dic2"), SubResource("Resource_y8sra"), SubResource("Resource_xq4d4"), SubResource("Resource_ebpja"), SubResource("Resource_eunjr"), SubResource("Resource_ji2d2"), SubResource("Resource_1lohu"), SubResource("Resource_5503x"), SubResource("Resource_tt1ri"), SubResource("Resource_epa3t"), SubResource("Resource_c6q3q"), SubResource("Resource_yeikt"), SubResource("Resource_f8acp"), SubResource("Resource_u7qdl"), SubResource("Resource_jutob"), SubResource("Resource_5y8ao"), SubResource("Resource_4a7sx"), SubResource("Resource_ixigq"), SubResource("Resource_ovd8t"), SubResource("Resource_lu4ki"), SubResource("Resource_l7nvm"), SubResource("Resource_j1783"), SubResource("Resource_5kh6o"), SubResource("Resource_gsyq4"), SubResource("Resource_ihx37"), SubResource("Resource_6louc"), SubResource("Resource_xdiw2"), SubResource("Resource_e37fg"), SubResource("Resource_ini45"), SubResource("Resource_smhh5"), SubResource("Resource_4nxxs"), SubResource("Resource_03x76"), SubResource("Resource_tjvpb"), SubResource("Resource_iy7pd"), SubResource("Resource_2x58s"), SubResource("Resource_vbttt"), SubResource("Resource_36y7d"), SubResource("Resource_ab065"), SubResource("Resource_jdgyg"), SubResource("Resource_6bgy8"), SubResource("Resource_yrwne"), SubResource("Resource_ii2eg"), SubResource("Resource_s7u8r"), SubResource("Resource_g6twk"), SubResource("Resource_mlc3x"), SubResource("Resource_2uyc1"), SubResource("Resource_ag13g"), SubResource("Resource_3tv7k"), SubResource("Resource_v8bes"), SubResource("Resource_6jrsk"), SubResource("Resource_20pkb"), SubResource("Resource_kfy3o"), SubResource("Resource_wpd24"), SubResource("Resource_c8qbw"), SubResource("Resource_hjflg"), SubResource("Resource_uww0u"), SubResource("Resource_ogbcl"), SubResource("Resource_vtg22"), SubResource("Resource_y0pif"), SubResource("Resource_msmpr"), SubResource("Resource_txyi0"), SubResource("Resource_ptogc"), SubResource("Resource_lljsj"), SubResource("Resource_gtel2"), SubResource("Resource_efw0c"), SubResource("Resource_mvpj7"), SubResource("Resource_w5wkg"), SubResource("Resource_17oq0"), SubResource("Resource_gcalv"), SubResource("Resource_nu1ud"), SubResource("Resource_u10j8"), SubResource("Resource_5ugy3"), SubResource("Resource_ymdxu"), SubResource("Resource_cb6jv"), SubResource("Resource_qfpi3"), SubResource("Resource_hcvvv"), SubResource("Resource_ovru8"), SubResource("Resource_letgk"), SubResource("Resource_aqlpf"), SubResource("Resource_oa17t"), SubResource("Resource_amgtj"), SubResource("Resource_qo84y"), SubResource("Resource_af8xt"), SubResource("Resource_mxidb"), SubResource("Resource_r3t43"), SubResource("Resource_xtybm"), SubResource("Resource_nyquh"), SubResource("Resource_n2aag"), SubResource("Resource_efl8m"), SubResource("Resource_eklti"), SubResource("Resource_aj01d"), SubResource("Resource_yngw7"), SubResource("Resource_qitr0"), SubResource("Resource_6qcaf"), SubResource("Resource_pghic"), SubResource("Resource_yrfg3"), SubResource("Resource_y8s1f"), SubResource("Resource_o3cjq"), SubResource("Resource_sxb4j"), SubResource("Resource_50p3l"), SubResource("Resource_6yety"), SubResource("Resource_2tpxo"), SubResource("Resource_payov"), SubResource("Resource_ujna7"), SubResource("Resource_jx48k"), SubResource("Resource_eta3d"), SubResource("Resource_1goit"), SubResource("Resource_m1dtl"), SubResource("Resource_o0qty"), SubResource("Resource_ph10w"), SubResource("Resource_ai6lw"), SubResource("Resource_bpaq5"), SubResource("Resource_yqb1u"), SubResource("Resource_ow2w1"), SubResource("Resource_trwuc"), SubResource("Resource_hvn0m"), SubResource("Resource_8iy27"), SubResource("Resource_xvd1g"), SubResource("Resource_acuwg"), SubResource("Resource_iuhdv"), SubResource("Resource_whttf"), SubResource("Resource_0tc1d"), SubResource("Resource_kid0c"), SubResource("Resource_4ukha"), SubResource("Resource_sslv7"), SubResource("Resource_8rkbw"), SubResource("Resource_sjeds"), SubResource("Resource_gs1c0"), SubResource("Resource_elpcx"), SubResource("Resource_kibrf"), SubResource("Resource_xk3iw"), SubResource("Resource_ueqqb"), SubResource("Resource_krcqs"), SubResource("Resource_i8x47"), SubResource("Resource_xal0q"), SubResource("Resource_i2s4i"), SubResource("Resource_wp0mq"), SubResource("Resource_m05rc"), SubResource("Resource_xv4lh"), SubResource("Resource_ov6ia"), SubResource("Resource_dyk4i"), SubResource("Resource_mxn1x"), SubResource("Resource_nvmaw"), SubResource("Resource_yf12t"), SubResource("Resource_c72wo"), SubResource("Resource_xbsaj"), SubResource("Resource_71hxg"), SubResource("Resource_784s4"), SubResource("Resource_6egse"), SubResource("Resource_0ul1j"), SubResource("Resource_mydnw"), SubResource("Resource_8tx1q"), SubResource("Resource_reowr"), SubResource("Resource_0u5kc"), SubResource("Resource_fkj5q"), SubResource("Resource_g67sb"), SubResource("Resource_xwtxo"), SubResource("Resource_o3dby"), SubResource("Resource_opo7l"), SubResource("Resource_f82y7"), SubResource("Resource_nhw58"), SubResource("Resource_ibl1s"), SubResource("Resource_cuxbn"), SubResource("Resource_baoym"), SubResource("Resource_6kafm"), SubResource("Resource_frog0"), SubResource("Resource_ycnj3"), SubResource("Resource_dw63l"), SubResource("Resource_v73r8"), SubResource("Resource_wmsuk"), SubResource("Resource_1rm87"), SubResource("Resource_x5cyj"), SubResource("Resource_t2lmm"), SubResource("Resource_qtfdh"), SubResource("Resource_mgesb"), SubResource("Resource_ejdn6"), SubResource("Resource_btnr1"), SubResource("Resource_rtsg2"), SubResource("Resource_8innf"), SubResource("Resource_hqa4s"), SubResource("Resource_wxtu6"), SubResource("Resource_c25so"), SubResource("Resource_lo0pn"), SubResource("Resource_wffpy"), SubResource("Resource_bku4s"), SubResource("Resource_d1vuo"), SubResource("Resource_3kt8q"), SubResource("Resource_of2hy"), SubResource("Resource_heu28"), SubResource("Resource_vgfno"), SubResource("Resource_qbn6n"), SubResource("Resource_thora"), SubResource("Resource_nkjsk"), SubResource("Resource_fai6i"), SubResource("Resource_t4ifw"), SubResource("Resource_ioxno"), SubResource("Resource_4qstx"), SubResource("Resource_s66fm"), SubResource("Resource_ymtus"), SubResource("Resource_trgc6")])
+symbols = PackedStringArray("d", "i", "left", "n", "r", "u")
+metadata/_custom_type_script = "uid://nqbs7y41i566"
+
+[sub_resource type="Animation" id="Animation_bgpi6"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"i"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-218, -341)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("sprite:loop_mode")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["Play Once"]
+}
+
+[sub_resource type="Animation" id="Animation_4o0t4"]
+resource_name = "cheer"
+length = 0.5416712853386998
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"i"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-218, -341)]
+}
+
+[sub_resource type="Animation" id="Animation_fyxkc"]
+resource_name = "intro"
+length = 7.916677439518273
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"n"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-125.975, -335.61)]
+}
+
+[sub_resource type="Animation" id="Animation_4j6uk"]
+resource_name = "sing_down"
+length = 0.583338
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"d"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-224.29, -322.705)]
+}
+
+[sub_resource type="Animation" id="Animation_nbymw"]
+resource_name = "sing_left"
+length = 0.583338
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"l"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-240.655, -341.36)]
+}
+
+[sub_resource type="Animation" id="Animation_dygxm"]
+resource_name = "sing_right"
+length = 0.583338
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"r"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-213.8, -342.69)]
+}
+
+[sub_resource type="Animation" id="Animation_rvqok"]
+resource_name = "sing_up"
+length = 0.583338
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:symbol")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"u"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sprite:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-231.03, -373.805)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_mki60"]
+_data = {
+&"RESET": SubResource("Animation_bgpi6"),
+&"idle": SubResource("Animation_4o0t4"),
+&"intro": SubResource("Animation_fyxkc"),
+&"sing_down": SubResource("Animation_4j6uk"),
+&"sing_left": SubResource("Animation_nbymw"),
+&"sing_right": SubResource("Animation_dygxm"),
+&"sing_up": SubResource("Animation_rvqok")
+}
+
+[node name="marvin" type="Node2D" unique_id=1784103068 node_paths=PackedStringArray("sprite", "animation_player", "camera_offset")]
+position = Vector2(211, 262)
+script = ExtResource("1_eyf5n")
+sprite = NodePath("sprite")
+animation_player = NodePath("animation_player")
+camera_offset = NodePath("camera_offset")
+icon = SubResource("Resource_1qgms")
+starts_as_player = true
+
+[node name="sprite" type="Node2D" parent="." unique_id=1966871797]
+position = Vector2(-218, -341)
+script = ExtResource("4_wjpui")
+symbol_libraries = Array[ExtResource("5_kfyoa")]([SubResource("Resource_yga7l")])
+symbol = &"i"
+metadata/_custom_type_script = "uid://c5ju3u657fyae"
+
+[node name="animation_player" type="AnimationPlayer" parent="." unique_id=1081631293]
+libraries/ = SubResource("AnimationLibrary_mki60")
+
+[node name="camera_offset" type="Marker2D" parent="." unique_id=1605101436]
+position = Vector2(-288, -383)

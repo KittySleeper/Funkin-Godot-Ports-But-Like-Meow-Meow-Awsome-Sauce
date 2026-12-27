@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cl0cr2pojdham"]
+
+[ext_resource type="Script" uid="uid://17nyktnfdrix" path="res://engine/gameplay/events/camera_modulo_change.gd" id="1_08hf2"]
+
+[node name="camera_modulo_change" type="Node" unique_id=684763651]
+script = ExtResource("1_08hf2")
+metadata/_custom_type_script = "uid://ccygr6542u5ga"

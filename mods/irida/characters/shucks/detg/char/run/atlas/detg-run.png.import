@@ -2,21 +2,23 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b8ksqt03n66b1"
-path="res://.godot/imported/animate_symbol_2d.png-592de7b33cc8520e7fd37ec89d6a0d68.ctex"
+uid="uid://8odreb355y2t"
+path.bptc="res://.godot/imported/detg-run.png-be8737eaa4b404e1e13bce02ee8fbdfa.bptc.ctex"
+path.astc="res://.godot/imported/detg-run.png-be8737eaa4b404e1e13bce02ee8fbdfa.astc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
-source_file="res://addons/gdanimate/animate_symbol_2d.png"
-dest_files=["res://.godot/imported/animate_symbol_2d.png-592de7b33cc8520e7fd37ec89d6a0d68.ctex"]
+source_file="res://mods/irida/characters/shucks/detg/char/run/atlas/detg-run.png"
+dest_files=["res://.godot/imported/detg-run.png-be8737eaa4b404e1e13bce02ee8fbdfa.bptc.ctex", "res://.godot/imported/detg-run.png-be8737eaa4b404e1e13bce02ee8fbdfa.astc.ctex"]
 
 [params]
 
-compress/mode=0
-compress/high_quality=false
+compress/mode=2
+compress/high_quality=true
 compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -69,8 +69,10 @@ folder_colors={
 "res://addons/": "gray",
 "res://engine/": "blue",
 "res://mods/": "purple",
+"res://mods/irida/": "red",
 "res://plans/": "yellow",
-"res://script_templates/": "orange"
+"res://script_templates/": "orange",
+"res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/": "pink"
 }
 
 [global_group]

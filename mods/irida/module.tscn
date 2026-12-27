@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cbrhx8ypxfvwe"]
+
+[ext_resource type="Script" uid="uid://cof5o20m4ser4" path="res://mods/irida/module.gd" id="1_nucyx"]
+
+[node name="TemplateModule" type="Node" unique_id=1459882528]
+script = ExtResource("1_nucyx")
+target_scene = "uid://det8ldalvlsg2"

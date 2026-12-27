@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="jump.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="diddy JUMP instance 10000" x="0" y="0" width="32" height="46" frameX="-87" frameY="-2364" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10001" x="0" y="0" width="32" height="46" frameX="-87" frameY="-2364" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10002" x="32" y="0" width="167" height="377" frameX="-93" frameY="-1968" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10003" x="199" y="0" width="445" height="410" frameX="-68" frameY="-1738" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10004" x="644" y="0" width="467" height="457" frameX="-207" frameY="-1642" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10005" x="644" y="0" width="467" height="457" frameX="-207" frameY="-1642" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10006" x="644" y="0" width="467" height="457" frameX="-207" frameY="-1642" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10007" x="1111" y="0" width="550" height="503" frameX="-245" frameY="-1630" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10008" x="1111" y="0" width="550" height="503" frameX="-245" frameY="-1630" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10009" x="1111" y="0" width="550" height="503" frameX="-245" frameY="-1630" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10010" x="1661" y="0" width="769" height="965" frameX="-273" frameY="-1607" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10011" x="1661" y="0" width="769" height="965" frameX="-273" frameY="-1607" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10012" x="2430" y="0" width="1226" height="1194" frameX="-394" frameY="-1647" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10013" x="2430" y="0" width="1226" height="1194" frameX="-394" frameY="-1647" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10014" x="2430" y="0" width="1226" height="1194" frameX="-394" frameY="-1647" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10015" x="3656" y="0" width="2542" height="2495" frameX="0" frameY="-1941" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10016" x="6198" y="0" width="1748" height="1784" frameX="-558" frameY="-2390" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10017" x="6198" y="0" width="1748" height="1784" frameX="-558" frameY="-2390" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10018" x="6198" y="0" width="1748" height="1784" frameX="-558" frameY="-2390" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10019" x="0" y="2495" width="1248" height="1144" frameX="-476" frameY="-2354" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10020" x="1248" y="2495" width="998" height="995" frameX="-256" frameY="-2139" frameWidth="2542" frameHeight="4436"/>
+	<SubTexture name="diddy JUMP instance 10021" x="1248" y="2495" width="998" height="995" frameX="-256" frameY="-2139" frameWidth="2542" frameHeight="4436"/>
+</TextureAtlas>

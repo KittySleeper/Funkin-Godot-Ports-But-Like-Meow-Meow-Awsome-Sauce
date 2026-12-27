@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="SongAssets" format=3 uid="uid://cq1i65ytldgm8"]
+
+[ext_resource type="PackedScene" uid="uid://1akjytykkgnl" path="res://mods/irida/hud/hud.tscn" id="1_uyo8p"]
+[ext_resource type="Script" uid="uid://dk2lxfhv5lvf4" path="res://engine/gameplay/songs/assets.gd" id="1_yh0uk"]
+[ext_resource type="PackedScene" uid="uid://cejrgt11ijhx2" path="res://mods/irida/characters/shucks/marvin/char/normal/char.tscn" id="2_7geyh"]
+[ext_resource type="Resource" uid="uid://dlrt7akx732we" path="res://mods/irida/hud/skins/default/note_style.tres" id="3_qtyso"]
+[ext_resource type="PackedScene" uid="uid://dd3uh7hthf3l0" path="res://mods/irida/songs/shucks/script.tscn" id="4_7geyh"]
+[ext_resource type="PackedScene" uid="uid://b2eb6hvla1iv7" path="res://mods/irida/characters/shucks/rose/char/char.tscn" id="4_srnhl"]
+[ext_resource type="PackedScene" uid="uid://cb6h2kkjn858s" path="res://mods/irida/characters/shucks/detg/char/normal/char.tscn" id="5_610jv"]
+[ext_resource type="PackedScene" uid="uid://bejei0pc0yctu" path="res://mods/irida/stages/shucks/shucks.tscn" id="6_dulkp"]
+
+[resource]
+script = ExtResource("1_yh0uk")
+player = ExtResource("2_7geyh")
+spectator = ExtResource("4_srnhl")
+opponent = ExtResource("5_610jv")
+stage = ExtResource("6_dulkp")
+hud = ExtResource("1_uyo8p")
+player_note_skin = ExtResource("3_qtyso")
+opponent_note_skin = ExtResource("3_qtyso")
+scripts = Array[PackedScene]([ExtResource("4_7geyh")])
+metadata/_custom_type_script = "uid://dk2lxfhv5lvf4"
