@@ -5,7 +5,6 @@
 [ext_resource type="PackedScene" uid="uid://bw26xmws3cv1o" path="res://mods/irida/hud/health_bar.tscn" id="3_deru6"]
 [ext_resource type="FontFile" uid="uid://bnwe4jihefasw" path="res://mods/irida/fonts/SuperMario256.ttf" id="4_deru6"]
 [ext_resource type="Script" uid="uid://n1qpj6x0ccr7" path="res://mods/irida/hud/time_label.gd" id="5_r5sme"]
-[ext_resource type="Script" uid="uid://pc372g2dpnb3" path="res://engine/gameplay/hud/default_hud/countdown/countdown_container.gd" id="6_lh2ep"]
 [ext_resource type="PackedScene" uid="uid://cm0cbdr24jebq" path="res://mods/irida/hud/rating_container.tscn" id="6_r5sme"]
 [ext_resource type="PackedScene" uid="uid://br57cux32f3cx" path="res://engine/gameplay/notes/strumline_2d/4k_strumline.tscn" id="7_yb50r"]
 [ext_resource type="Resource" uid="uid://dlrt7akx732we" path="res://mods/irida/hud/skins/default/note_style.tres" id="8_deru6"]
@@ -32,7 +31,7 @@ script = ExtResource("1_deru6")
 player_strumline = NodePath("PlayerStrumline2D")
 opponent_strumline = NodePath("OpponentStrumline2D")
 health_bar = NodePath("HealthBar")
-countdown_container = NodePath("CountdownContainer")
+countdown_container = NodePath("")
 time_label = NodePath("TimeLabel")
 rating_container = NodePath("RatingContainer")
 hud_skin = ExtResource("2_deru6")
@@ -52,11 +51,7 @@ horizontal_alignment = 1
 script = ExtResource("5_r5sme")
 
 [node name="RatingContainer" parent="." unique_id=2140702957 instance=ExtResource("6_r5sme")]
-position = Vector2(1215, 655)
-
-[node name="CountdownContainer" type="Marker2D" parent="." unique_id=1614052304 groups=["CountdownContainer"]]
-position = Vector2(640, 360)
-script = ExtResource("6_lh2ep")
+position = Vector2(1210, 660)
 
 [node name="PlayerStrumline2D" parent="." unique_id=518721407 instance=ExtResource("7_yb50r")]
 position = Vector2(960, 100)
@@ -68,4 +63,3 @@ skin = ExtResource("8_deru6")
 
 [connection signal="downscroll_changed" from="." to="HealthBar" method="_on_hud_downscroll_changed"]
 [connection signal="setup" from="." to="HealthBar" method="_on_hud_setup"]
-[connection signal="setup" from="." to="CountdownContainer" method="_on_hud_setup"]

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SongMetadata" format=3 uid="uid://bk7r2dm0l5gva"]
+
+[ext_resource type="Script" uid="uid://3bi6wwv6us1w" path="res://engine/gameplay/songs/song_metadata.gd" id="1_fqxv4"]
+
+[resource]
+script = ExtResource("1_fqxv4")
+display_name = &"The Shucks To End Em All!"
+difficulties = Array[String](["normal"])
+skip_countdown = true
+metadata/_custom_type_script = "uid://3bi6wwv6us1w"

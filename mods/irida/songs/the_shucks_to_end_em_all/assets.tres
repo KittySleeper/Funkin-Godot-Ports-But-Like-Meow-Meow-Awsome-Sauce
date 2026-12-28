@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="SongAssets" format=3 uid="uid://bexhpn1ut4e22"]
+
+[ext_resource type="PackedScene" uid="uid://1akjytykkgnl" path="res://mods/irida/hud/hud.tscn" id="1_5ujar"]
+[ext_resource type="Resource" uid="uid://bt2r7cy3nd3vi" path="res://mods/irida/hud/skins/default/hud_skin.tres" id="2_fpa2a"]
+[ext_resource type="PackedScene" uid="uid://cb6h2kkjn858s" path="res://mods/irida/characters/shucks/detg/char/normal/char.tscn" id="3_lne0y"]
+[ext_resource type="Resource" uid="uid://dlrt7akx732we" path="res://mods/irida/hud/skins/default/note_style.tres" id="4_b80jt"]
+[ext_resource type="PackedScene" uid="uid://cejrgt11ijhx2" path="res://mods/irida/characters/shucks/marvin/char/normal/char.tscn" id="5_3xm4d"]
+[ext_resource type="Script" uid="uid://dk2lxfhv5lvf4" path="res://engine/gameplay/songs/song_assets.gd" id="6_4udyc"]
+[ext_resource type="PackedScene" uid="uid://cfb11pkops63x" path="res://mods/irida/songs/the_shucks_to_end_em_all/script.tscn" id="7_tntdd"]
+[ext_resource type="PackedScene" uid="uid://b2eb6hvla1iv7" path="res://mods/irida/characters/shucks/rose/char/char.tscn" id="8_sk126"]
+[ext_resource type="PackedScene" uid="uid://bejei0pc0yctu" path="res://mods/irida/stages/shucks/shucks.tscn" id="9_bhk4y"]
+
+[resource]
+script = ExtResource("6_4udyc")
+player = ExtResource("5_3xm4d")
+spectator = ExtResource("8_sk126")
+opponent = ExtResource("3_lne0y")
+stage = ExtResource("9_bhk4y")
+hud = ExtResource("1_5ujar")
+hud_skin = ExtResource("2_fpa2a")
+player_note_skin = ExtResource("4_b80jt")
+opponent_note_skin = ExtResource("4_b80jt")
+scripts = Array[PackedScene]([ExtResource("7_tntdd")])
+metadata/_custom_type_script = "uid://dk2lxfhv5lvf4"

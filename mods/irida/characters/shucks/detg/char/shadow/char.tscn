@@ -730,4 +730,4 @@ metadata/_custom_type_script = "uid://c5ju3u657fyae"
 libraries/ = SubResource("AnimationLibrary_mki60")
 
 [node name="camera_offset" type="Marker2D" parent="." unique_id=1605101436]
-position = Vector2(76, -264)
+position = Vector2(125, -179)

@@ -204,7 +204,25 @@ func _on_step_hit(step: int) -> void:
 		
 		4388:
 			$videos/bitch.play()
-		
+			
+		4396:
+			var epic_tween:Tween = create_tween().set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_CIRC).set_parallel()
+			
+			for strum: Strumline2D in [game.hud.opponent_strumline, game.hud.player_strumline]:
+				epic_tween.tween_property(strum, "modulate:a", 0.0, 4 * (Conductor.instance.step_delta / 1))
+			
+			epic_tween.tween_property(game.hud.health_bar, "position:y", game.hud.health_bar.position.y + 720, 4 * (Conductor.instance.step_delta / 1))
+			epic_tween.tween_property(game.hud.time_label, "position:y", game.hud.time_label .position.y - 720, 4 * (Conductor.instance.step_delta / 1))
+
+		4412:			
+			var epic_tween:Tween = create_tween().set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_CIRC).set_parallel()
+			
+			for strum: Strumline2D in [game.hud.opponent_strumline, game.hud.player_strumline]:
+				epic_tween.tween_property(strum, "modulate:a", 1.0, 4 * (Conductor.instance.step_delta / 1))
+			
+			epic_tween.tween_property(game.hud.health_bar, "position:y", game.hud.health_bar.position.y - 720, 4 * (Conductor.instance.step_delta / 1))
+			epic_tween.tween_property(game.hud.time_label, "position:y", game.hud.time_label.position.y + 720, 4 * (Conductor.instance.step_delta / 1))
+
 		4416:
 			game.stage.changePhase("p3")
 			$videos/bitch.queue_free()
@@ -225,13 +243,14 @@ func _on_step_hit(step: int) -> void:
 			game.stage.get_node("p3/run").animation_finished.connect(
 				func whenweusedtoplay() -> void:
 					game.stage.get_node("p3/run").play("hallway")
-			)
+			, CONNECT_ONE_SHOT)
 			
 			game.opponent.play_anim("intro", true, true)
+
+			game.player.position += Vector2(500, 500)
 			
-			game.opponent.animation_finished.connect(
-				thing
-			)
+			await get_tree().create_timer(0.62).timeout
+			create_tween().tween_property(game.player, "position", Vector2(game.player.position.x - 500, game.player.position.y - 500), 4 * (Conductor.instance.step_delta / 1)).set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_CIRC)
 		4672:
 			camera.zoom_target = Vector2(0.85, 0.85)
 			create_tween().tween_property(camera, "zoom", Vector2(0.85, 0.85), 16 * (Conductor.instance.step_delta / 1)).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
@@ -246,7 +265,27 @@ func _on_step_hit(step: int) -> void:
 			create_tween().tween_property(camera, "position", Vector2(350, 200), 8 * (Conductor.instance.step_delta / 1)).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
 			
 			stage.get_node("p3/run").play("bodies")
-
-func thing(_anim_name: String) -> void:
-	game.opponent.dance(true)
-	game.opponent.animation_finished.disconnect(thing)
+			
+		4972:
+			var epic_tween: Tween = create_tween().set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_CIRC).set_parallel()
+			epic_tween.tween_property(game.player, "position", Vector2(game.player.position.x * 5, game.player.position.y * 5), 12 * (Conductor.instance.step_delta / 1))
+			epic_tween.tween_property(game.player, "scale", Vector2(3.12, 3.12), 12 * (Conductor.instance.step_delta / 1))
+		
+		4976:
+			create_tween().tween_property(game.hud, "modulate:a", 0.0, 24 * (Conductor.instance.step_delta / 1))
+		
+			game.opponent.play_anim("end", true, true)
+			game.opponent.dances = false
+			
+			game.opponent.scale = Vector2(1.5, 1.5)
+			game.opponent.position += Vector2(0, 1050)
+			
+			game.opponent.animation_finished.connect(
+				func hes_dead(_anim_name: String) -> void:
+					game.opponent.hide()
+					
+					$whateverthefuck/red_when_needed.color = Color.BLACK
+					create_tween().tween_property($whateverthefuck/red_when_needed, "modulate:a", 1.0, 24 * (Conductor.instance.step_delta / 1))
+			)
+			
+			stage.get_node("p3/run").play("end")

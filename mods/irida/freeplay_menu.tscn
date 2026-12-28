@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://det8ldalvlsg2"]
 
-[ext_resource type="PackedScene" uid="uid://bebcbfnwxaib7" path="res://mods/template/freeplay_menu.tscn" id="1_62h7e"]
+[ext_resource type="PackedScene" uid="uid://bebcbfnwxaib7" path="res://mods/template/freeplay_menu_test.tscn" id="1_62h7e"]
 
 [node name="FreeplayMenu" unique_id=1733449955 instance=ExtResource("1_62h7e")]
 songs_folder = "res://mods/irida/songs/"
-songs = Array[StringName]([&"shucks"])
+songs = Array[StringName]([&"shucks", &"the_shucks_to_end_em_all"])

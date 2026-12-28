@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://dvnwbtnvi747m" path="res://engine/gameplay/stages/character_preview.gd" id="2_wssmt"]
 [ext_resource type="SpriteFrames" uid="uid://bvyn6qxjqac2a" path="res://mods/irida/stages/shucks/assets/bg.res" id="3_fxiu1"]
 [ext_resource type="Script" uid="uid://xcwf8fppek0h" path="res://engine/common/animated_sprite.gd" id="4_3rqir"]
+[ext_resource type="Texture2D" uid="uid://dofflpwo3gwd4" path="res://mods/irida/stages/shucks/assets/circle.png" id="5_5txd1"]
 [ext_resource type="Shader" uid="uid://xxnveoqp5nm1" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/adjust_hsv_screen.gdshader" id="5_8e5wd"]
 [ext_resource type="Shader" uid="uid://boal0d6xvnwul" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/flixel_multiply.gdshader" id="5_iruf3"]
 [ext_resource type="Texture2D" uid="uid://dfbkmo748yfqn" path="res://mods/irida/stages/shucks/assets/glow.png" id="6_bh78q"]
@@ -114,8 +115,9 @@ shader_parameter/brightness = -14.99998741249999
 shader_parameter/contrast = 0.0
 shader_parameter/alpha = 1.0
 
-[node name="shucks" type="Node2D" unique_id=741115307 node_paths=PackedStringArray("spawn_spectator", "spawn_player", "spawn_opponent")]
+[node name="shucks" type="Node2D" unique_id=741115307 node_paths=PackedStringArray("light", "spawn_spectator", "spawn_player", "spawn_opponent")]
 script = ExtResource("1_v0mmg")
+light = NodePath("p1/light/light")
 default_zoom = 0.4
 spawn_spectator = NodePath("spectator")
 spawn_player = NodePath("player")
@@ -160,11 +162,37 @@ script = ExtResource("4_3rqir")
 metadata/_custom_type_script = "uid://xcwf8fppek0h"
 
 [node name="light" type="AnimatedSprite2D" parent="p1/light" unique_id=697988280]
-position = Vector2(485, 200)
+position = Vector2(519.585, -889.215)
 sprite_frames = ExtResource("3_fxiu1")
 animation = &"light"
+offset = Vector2(-34.585, 1089.215)
 script = ExtResource("4_3rqir")
 metadata/_custom_type_script = "uid://xcwf8fppek0h"
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="p1/light/light" unique_id=2035836647]
+modulate = Color(1, 1, 1, 0.47058824)
+position = Vector2(0, 503.415)
+amount = 150
+texture = ExtResource("5_5txd1")
+lifetime = 2.5
+preprocess = 1.05
+speed_scale = 0.5
+randomness = 0.12
+lifetime_randomness = 0.15
+emission_shape = 3
+emission_rect_extents = Vector2(96.515, 50)
+direction = Vector2(0, 0)
+gravity = Vector2(-50, 500)
+initial_velocity_min = 12.0
+initial_velocity_max = 175.0
+angular_velocity_min = -35.0
+angular_velocity_max = 43.99
+orbit_velocity_min = 0.01
+orbit_velocity_max = 0.1
+damping_min = 12.0
+damping_max = 12.0
+scale_amount_min = 0.12
+scale_amount_max = 0.25
 
 [node name="light_2" type="AnimatedSprite2D" parent="p1/light" unique_id=2121600903]
 position = Vector2(543.37415, 200)
@@ -269,7 +297,7 @@ visible = false
 position = Vector2(689.0001, 261.00003)
 scale = Vector2(3.3796012, 3.3796036)
 sprite_frames = ExtResource("16_eqo3a")
-animation = &"intro"
+animation = &"end"
 script = ExtResource("4_3rqir")
 metadata/_custom_type_script = "uid://xcwf8fppek0h"
 

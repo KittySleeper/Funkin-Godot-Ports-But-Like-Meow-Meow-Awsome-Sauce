@@ -1,5 +1,7 @@
 extends Stage
 
+@export var light:Node2D
+
 var curPhase: String = ""
 var rose_looking_dir:String = "left"
 	
@@ -14,8 +16,15 @@ func _on_event_hit(event: EventData) -> void:
 			spectator.dance_steps = ["idle_" + rose_looking_dir]
 			spectator.play_anim("look_" + rose_looking_dir, true, true)
 			
-#func _process(delta: float) -> void:
-#	$p1/colorcorrection/color_correction.material.set_shader_parameter("hue", $p1/colorcorrection/color_correction.material.get_shader_parameter("hue") + (0.85 * (delta * 60)))
+func _process(delta: float) -> void:	
+	if light and light.get_parent().visible:
+		light.rotation_degrees = sin(Conductor.instance.beat / 2) * 7.5;
+		
+	if $p3.visible:
+		game.hud.rotation_degrees = sin(Conductor.instance.beat / 2) * 2;
+		game.hud.position.x = sin(Conductor.instance.beat / 4) * 15;
+		
+	#$p1/colorcorrection/color_correction.material.set_shader_parameter("hue", $p1/colorcorrection/color_correction.material.get_shader_parameter("hue") + (0.85 * (delta * 60)))
 	
 func changePhase(phase: String) -> void:
 	var bullshit:Array = ["p1", "p2", "p3"]
