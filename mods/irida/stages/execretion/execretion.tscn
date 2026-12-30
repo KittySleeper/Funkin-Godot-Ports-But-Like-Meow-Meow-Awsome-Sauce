@@ -33,7 +33,6 @@
 [ext_resource type="Texture2D" uid="uid://dt35dd4geha56" path="res://mods/irida/stages/execretion/assets/poop/pipe.png" id="27_aw5us"]
 [ext_resource type="SpriteFrames" uid="uid://c2d0wy7xtkscp" path="res://mods/irida/stages/execretion/assets/poop/animated.res" id="27_cjtrg"]
 [ext_resource type="Texture2D" uid="uid://dthad5407abtb" path="res://mods/irida/stages/execretion/assets/moses/blend.png" id="29_668kx"]
-[ext_resource type="VideoStream" uid="uid://bc4i37tq6v3x7" path="res://mods/irida/videos/execretion/intro.ogv" id="29_jmoah"]
 [ext_resource type="Texture2D" uid="uid://ibe4wcaq8kpo" path="res://mods/irida/stages/execretion/assets/moses/clouds.png" id="30_aw5us"]
 [ext_resource type="Texture2D" uid="uid://c3pit5qrofn6l" path="res://mods/irida/stages/execretion/assets/moses/sun.png" id="30_cjtrg"]
 [ext_resource type="Texture2D" uid="uid://casf1oylb01d0" path="res://mods/irida/stages/execretion/assets/moses/land.png" id="31_krl6n"]
@@ -57,9 +56,6 @@
 [ext_resource type="SpriteFrames" uid="uid://bk7lgpiland43" path="res://mods/irida/stages/execretion/assets/castle/flag.res" id="45_k7as6"]
 [ext_resource type="Texture2D" uid="uid://c8xqlbi4d474t" path="res://mods/irida/stages/execretion/assets/castle/base.png" id="46_rm56h"]
 [ext_resource type="Texture2D" uid="uid://bp20jt20arxn0" path="res://mods/irida/stages/execretion/assets/castle/fence.png" id="47_hkygu"]
-[ext_resource type="VideoStream" uid="uid://bfbul6dapgxiw" path="res://mods/irida/videos/execretion/(Scrapped & Outdated) EXECRETION full fanmade cutscene- Jeffy’s Infinite Irida (read description).ogv" id="51_cjtrg"]
-[ext_resource type="VideoStream" uid="uid://mxfykqr8srrc" path="res://mods/irida/videos/execretion/trans.ogv" id="52_wy2im"]
-[ext_resource type="Texture2D" uid="uid://bp7kvdrtsfsk1" path="res://mods/irida/title_cards/execretion.png" id="53_wgky8"]
 [ext_resource type="Shader" uid="uid://xxnveoqp5nm1" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/adjust_hsv_screen.gdshader" id="64_iiw1f"]
 [ext_resource type="Shader" uid="uid://dmrss7jh2ofd0" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/simple_bloom.gdshader" id="70_6qv0q"]
 
@@ -241,13 +237,6 @@ shader_parameter/color = Color(0.96719956, 0.7159233, 0, 0.187)
 shader_parameter/hdr = false
 shader_parameter/seed = 3333.0
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_mc6fr"]
-shader = ExtResource("64_iiw1f")
-shader_parameter/hue = 0.0
-shader_parameter/saturation = 0.0
-shader_parameter/contrast = 0.0
-shader_parameter/brightness = 0.0
-
 [sub_resource type="Shader" id="Shader_iiw1f"]
 code = "shader_type canvas_item;
 
@@ -286,7 +275,8 @@ void fragment()
 	
 	color.rgb = mix(refraction.rgb, water_tint.rgb, water_tint.a);
 	COLOR = color;
-}"
+}
+"
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_iiw1f"]
 offset = Vector3(-1.25, 253.97, 0)
@@ -307,10 +297,17 @@ shader_parameter/refraction_strength = 0.0150000007125
 shader_parameter/water_tint = Color(0.5802685, 0.27395758, 0.025840001, 0.1)
 shader_parameter/speed = 0.1
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mc6fr"]
+shader = ExtResource("64_iiw1f")
+shader_parameter/hue = 0.0
+shader_parameter/saturation = -95.0
+shader_parameter/contrast = 150.0
+shader_parameter/brightness = -75.0
+
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_7g5ce"]
 shader = ExtResource("70_6qv0q")
 shader_parameter/Threshold = 0.1
-shader_parameter/Intensity = 1.0
+shader_parameter/Intensity = -0.5
 
 [node name="execretion" type="Node2D" unique_id=950191400 node_paths=PackedStringArray("spawn_spectator", "spawn_player", "spawn_opponent")]
 material = SubResource("ShaderMaterial_hkygu")
@@ -320,14 +317,6 @@ spawn_spectator = NodePath("spectator")
 spawn_player = NodePath("player")
 spawn_opponent = NodePath("opponent")
 
-[node name="ba_rect" type="ColorRect" parent="." unique_id=1437699911]
-visible = false
-modulate = Color(1, 1, 1, 0)
-offset_left = -1979.0
-offset_top = -1860.0
-offset_right = 3465.0
-offset_bottom = 748.0
-
 [node name="normal" type="Node2D" parent="." unique_id=752890803]
 
 [node name="nbg" type="Parallax2D" parent="normal" unique_id=1990605477]
@@ -335,6 +324,7 @@ scroll_scale = Vector2(0.1, 0.1)
 repeat_times = 4
 
 [node name="Bg" type="Sprite2D" parent="normal/nbg" unique_id=899871362]
+modulate = Color(0.556953, 0.556953, 0.556953, 1)
 position = Vector2(-1350, -631)
 scale = Vector2(1.2, 1.2)
 texture = ExtResource("2_0vg25")
@@ -360,7 +350,7 @@ centered = false
 
 [node name="sun" type="Parallax2D" parent="normal" unique_id=433973689]
 scroll_scale = Vector2(0.5, 0.2)
-scroll_offset = Vector2(-388.2461, -726.1986)
+scroll_offset = Vector2(-388.246, -2500.199)
 
 [node name="sun" type="Sprite2D" parent="normal/sun" unique_id=1324553891]
 position = Vector2(1066.782, 2500)
@@ -465,9 +455,6 @@ scroll_offset = Vector2(123, -58)
 z_index = 4
 texture = ExtResource("14_tbfik")
 centered = false
-
-[node name="shaketimer" type="Timer" parent="normal" unique_id=787480940]
-wait_time = 0.1
 
 [node name="poop" type="Node2D" parent="." unique_id=1516508422]
 visible = false
@@ -807,28 +794,20 @@ centered = false
 [node name="player" type="Marker2D" parent="." unique_id=411551278]
 position = Vector2(1232, 140)
 script = ExtResource("2_sohj3")
+character_path = "uid://bciyo35w1xymx"
 
 [node name="opponent" type="Marker2D" parent="." unique_id=48928527]
 position = Vector2(-108, 140)
 script = ExtResource("2_sohj3")
+character_path = "uid://x2fduvbv8uug"
 
 [node name="spectator" type="Marker2D" parent="." unique_id=534075029]
 position = Vector2(18552, -7905)
 script = ExtResource("2_sohj3")
 
-[node name="videos" type="CanvasLayer" parent="." unique_id=1490682991]
-layer = 0
+[node name="post_processing" type="CanvasLayer" parent="." unique_id=1490682991]
 
-[node name="hsv_shader" type="ColorRect" parent="videos" unique_id=1832118101]
-visible = false
-material = SubResource("ShaderMaterial_mc6fr")
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="water_distort" type="ColorRect" parent="videos" unique_id=1044276959]
+[node name="water_distort" type="ColorRect" parent="post_processing" unique_id=1044276959]
 visible = false
 material = SubResource("ShaderMaterial_6qv0q")
 anchors_preset = 15
@@ -837,49 +816,25 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="intro" type="VideoStreamPlayer" parent="videos" unique_id=145948133]
-visible = false
-offset_right = 40.0
-offset_bottom = 40.0
-stream = ExtResource("29_jmoah")
-metadata/_edit_lock_ = true
+[node name="hsv_shader" type="ColorRect" parent="post_processing" unique_id=1832118101]
+material = SubResource("ShaderMaterial_mc6fr")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="grow_up" type="VideoStreamPlayer" parent="videos" unique_id=1521584219]
-visible = false
-offset_right = 40.0
-offset_bottom = 40.0
-stream = ExtResource("52_wy2im")
-volume_db = -80.0
-metadata/_edit_lock_ = true
-
-[node name="cutscene_of_all_time" type="VideoStreamPlayer" parent="videos" unique_id=1178919854]
-visible = false
-offset_right = 40.0
-offset_bottom = 40.0
-stream = ExtResource("51_cjtrg")
-volume_db = -80.0
-metadata/_edit_use_anchors_ = true
-metadata/_edit_lock_ = true
-
-[node name="back_buffer_copy" type="BackBufferCopy" parent="videos" unique_id=1803730707]
+[node name="back_buffer_copy" type="BackBufferCopy" parent="post_processing" unique_id=1803730707]
 copy_mode = 2
 
-[node name="poopy" type="AnimatedSprite2D" parent="videos" unique_id=1472036644]
+[node name="poopy" type="AnimatedSprite2D" parent="post_processing" unique_id=1472036644]
 unique_name_in_owner = true
 visible = false
 position = Vector2(640, 360)
 sprite_frames = ExtResource("39_wy2im")
 animation = &"poop_wave"
 
-[node name="title_card" type="CanvasLayer" parent="." unique_id=23168053]
-
-[node name="card" type="Sprite2D" parent="title_card" unique_id=1676929382]
-visible = false
-position = Vector2(640, 360)
-scale = Vector2(0.7, 0.7)
-texture = ExtResource("53_wgky8")
-
-[node name="bloom" type="ColorRect" parent="title_card" unique_id=1956919877]
+[node name="bloom" type="ColorRect" parent="post_processing" unique_id=1956919877]
 material = SubResource("ShaderMaterial_7g5ce")
 anchors_preset = 15
 anchor_right = 1.0

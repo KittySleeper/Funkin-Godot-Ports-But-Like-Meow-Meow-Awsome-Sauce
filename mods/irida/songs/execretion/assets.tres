@@ -2,15 +2,21 @@
 
 [ext_resource type="PackedScene" uid="uid://1akjytykkgnl" path="res://mods/irida/hud/hud.tscn" id="1_rd7qu"]
 [ext_resource type="Resource" uid="uid://bt2r7cy3nd3vi" path="res://mods/irida/hud/skins/default/hud_skin.tres" id="2_iq3su"]
+[ext_resource type="PackedScene" uid="uid://x2fduvbv8uug" path="res://mods/irida/characters/execretion/poop_warrior/normal/char.tscn" id="3_8wxr3"]
 [ext_resource type="Resource" uid="uid://dlrt7akx732we" path="res://mods/irida/hud/skins/default/note_style.tres" id="4_deiq2"]
 [ext_resource type="PackedScene" uid="uid://cr0h3ecb7yx5p" path="res://mods/irida/stages/execretion/execretion.tscn" id="5_mvber"]
+[ext_resource type="PackedScene" uid="uid://bciyo35w1xymx" path="res://mods/irida/characters/execretion/rose/normal/char.tscn" id="5_vvps0"]
 [ext_resource type="Script" uid="uid://dk2lxfhv5lvf4" path="res://engine/gameplay/songs/song_assets.gd" id="6_lvqs7"]
+[ext_resource type="PackedScene" uid="uid://c52mm71ef4th4" path="res://mods/irida/songs/execretion/events.tscn" id="7_vvps0"]
 
 [resource]
 script = ExtResource("6_lvqs7")
+player = ExtResource("5_vvps0")
+opponent = ExtResource("3_8wxr3")
 stage = ExtResource("5_mvber")
 hud = ExtResource("1_rd7qu")
 hud_skin = ExtResource("2_iq3su")
 player_note_skin = ExtResource("4_deiq2")
 opponent_note_skin = ExtResource("4_deiq2")
+scripts = Array[PackedScene]([ExtResource("7_vvps0")])
 metadata/_custom_type_script = "uid://dk2lxfhv5lvf4"

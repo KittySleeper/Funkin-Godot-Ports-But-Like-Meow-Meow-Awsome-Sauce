@@ -406,100 +406,6 @@
 		},
 		{
 			"params": [
-				1,
-				"ew",
-				true
-			],
-			"name": "Play Animation",
-			"time": 87631.5789473684
-		},
-		{
-			"params": [
-				"0.7"
-			],
-			"time": 87631.5789473684,
-			"name": "Set Camera Zoom"
-		},
-		{
-			"params": [
-				1,
-				0,
-				100,
-				4,
-				"INSTANT"
-			],
-			"time": 87631.5789473684,
-			"name": "CameraTween"
-		},
-		{
-			"params": [
-				"0.4",
-				12,
-				"cubeInOut"
-			],
-			"time": 88105.2631578947,
-			"name": "CameraZoom"
-		},
-		{
-			"params": [
-				0
-			],
-			"time": 88421.0526315789,
-			"name": "Camera Movement"
-		},
-		{
-			"params": [
-				1
-			],
-			"time": 90947.3684210525,
-			"name": "Camera Movement"
-		},
-		{
-			"params": [
-				0
-			],
-			"time": 93473.6842105262,
-			"name": "Camera Movement"
-		},
-		{
-			"params": [
-				1
-			],
-			"time": 94736.8421052631,
-			"name": "Camera Movement"
-		},
-		{
-			"params": [
-				0
-			],
-			"time": 97263.1578947367,
-			"name": "Camera Movement"
-		},
-		{
-			"params": [
-				0
-			],
-			"name": "Camera Movement",
-			"time": 98526.3157894736
-		},
-		{
-			"params": [
-				0.05,
-				"camGame"
-			],
-			"time": 100421.052631579,
-			"name": "Add Camera Zoom"
-		},
-		{
-			"params": [
-				0.05,
-				"camGame"
-			],
-			"name": "Add Camera Zoom",
-			"time": 100736.842105263
-		},
-		{
-			"params": [
 				1
 			],
 			"time": 101052.631578947,
@@ -944,18 +850,11 @@
 			"name": "Camera Movement"
 		}
 	],
+	"stage": "execretion",
 	"strumLines": [
 		{
 			"keyCount": 4,
-			"strumScale": 1,
-			"position": "dad",
 			"notes": [
-				{
-					"id": 1,
-					"sLen": 236.842105263158,
-					"time": 10105.2631578947,
-					"type": 0
-				},
 				{
 					"id": 0,
 					"sLen": 0,
@@ -6766,7 +6665,7 @@
 				},
 				{
 					"id": 0,
-					"sLen": 236.842105262825,
+					"sLen": 236.842105262796,
 					"time": 241881.781376518,
 					"type": 0
 				},
@@ -7108,7 +7007,7 @@
 				},
 				{
 					"id": 1,
-					"sLen": 236.842105262825,
+					"sLen": 236.842105262796,
 					"time": 253881.781376518,
 					"type": 0
 				},
@@ -9627,22 +9526,22 @@
 					"type": 0
 				}
 			],
+			"position": "dad",
+			"strumScale": 1,
+			"visible": true,
+			"type": 0,
 			"characters": [
 				"poop warrior"
 			],
-			"type": 0,
-			"visible": true,
 			"strumPos": [
 				0,
 				50
 			],
-			"vocalsSuffix": "-opponent",
-			"strumLinePos": 0.25
+			"strumLinePos": 0.25,
+			"vocalsSuffix": "-opponent"
 		},
 		{
 			"keyCount": 4,
-			"strumScale": 1,
-			"position": "boyfriend",
 			"notes": [
 				{
 					"id": 0,
@@ -14224,7 +14123,7 @@
 				},
 				{
 					"id": 0,
-					"sLen": 78.9473684213881,
+					"sLen": 78.9473684214172,
 					"time": 172263.157894737,
 					"type": 0
 				},
@@ -14308,7 +14207,7 @@
 				},
 				{
 					"id": 0,
-					"sLen": 78.9473684207187,
+					"sLen": 78.9473684206896,
 					"time": 174315.789473684,
 					"type": 0
 				},
@@ -14356,7 +14255,7 @@
 				},
 				{
 					"id": 1,
-					"sLen": 78.9473684213881,
+					"sLen": 78.9473684214172,
 					"time": 175263.157894737,
 					"type": 0
 				},
@@ -14626,7 +14525,7 @@
 				},
 				{
 					"id": 0,
-					"sLen": 78.9473684213881,
+					"sLen": 78.9473684214172,
 					"time": 181263.157894737,
 					"type": 0
 				},
@@ -14650,7 +14549,7 @@
 				},
 				{
 					"id": 1,
-					"sLen": 78.9473684207478,
+					"sLen": 78.9473684207187,
 					"time": 181894.736842105,
 					"type": 0
 				},
@@ -15724,7 +15623,7 @@
 				},
 				{
 					"id": 0,
-					"sLen": 236.842105262825,
+					"sLen": 236.842105262796,
 					"time": 235881.781376518,
 					"type": 0
 				},
@@ -19167,20 +19066,21 @@
 					"type": 0
 				}
 			],
+			"position": "boyfriend",
+			"strumScale": 1,
+			"visible": true,
+			"type": 1,
 			"characters": [
 				"rose execretion"
 			],
-			"type": 1,
-			"visible": true,
 			"strumPos": [
 				0,
 				50
 			],
-			"vocalsSuffix": "-bf",
-			"strumLinePos": 0.75
+			"strumLinePos": 0.75,
+			"vocalsSuffix": "-bf"
 		}
 	],
-	"stage": "execretion",
 	"scrollSpeed": 3,
 	"chartVersion": "1.6.0",
 	"codenameChart": true,
