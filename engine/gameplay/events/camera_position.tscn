@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cct0f00pe5ea7"]
+
+[ext_resource type="Script" uid="uid://bimvav81qjwkv" path="res://engine/gameplay/events/camera_position.gd" id="1_rrfun"]
+
+[node name="camera_position" type="Node" unique_id=189225236]
+script = ExtResource("1_rrfun")
+metadata/_custom_type_script = "uid://ccygr6542u5ga"

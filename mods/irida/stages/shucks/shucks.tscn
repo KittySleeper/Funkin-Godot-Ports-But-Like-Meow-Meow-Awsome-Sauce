@@ -1,23 +1,23 @@
 [gd_scene format=3 uid="uid://bejei0pc0yctu"]
 
 [ext_resource type="Script" uid="uid://b3mlrewynwk56" path="res://mods/irida/stages/shucks/shucks.gd" id="1_v0mmg"]
-[ext_resource type="Texture2D" uid="uid://uku1fnn1muin" path="res://mods/irida/stages/shucks/assets/bgshuck.png" id="2_uqin7"]
+[ext_resource type="Texture2D" uid="uid://uku1fnn1muin" path="res://mods/irida/stages/shucks/assets/normal/bgshuck.png" id="2_uqin7"]
 [ext_resource type="Script" uid="uid://dvnwbtnvi747m" path="res://engine/gameplay/stages/character_preview.gd" id="2_wssmt"]
-[ext_resource type="SpriteFrames" uid="uid://bvyn6qxjqac2a" path="res://mods/irida/stages/shucks/assets/bg.res" id="3_fxiu1"]
+[ext_resource type="SpriteFrames" uid="uid://bvyn6qxjqac2a" path="res://mods/irida/stages/shucks/assets/normal/bg.res" id="3_fxiu1"]
 [ext_resource type="Script" uid="uid://xcwf8fppek0h" path="res://engine/common/animated_sprite.gd" id="4_3rqir"]
-[ext_resource type="Texture2D" uid="uid://dofflpwo3gwd4" path="res://mods/irida/stages/shucks/assets/circle.png" id="5_5txd1"]
+[ext_resource type="Texture2D" uid="uid://dofflpwo3gwd4" path="res://mods/irida/stages/shucks/assets/normal/circle.png" id="5_5txd1"]
 [ext_resource type="Shader" uid="uid://xxnveoqp5nm1" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/adjust_hsv_screen.gdshader" id="5_8e5wd"]
 [ext_resource type="Shader" uid="uid://boal0d6xvnwul" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/flixel_multiply.gdshader" id="5_iruf3"]
-[ext_resource type="Texture2D" uid="uid://dfbkmo748yfqn" path="res://mods/irida/stages/shucks/assets/glow.png" id="6_bh78q"]
+[ext_resource type="Texture2D" uid="uid://dfbkmo748yfqn" path="res://mods/irida/stages/shucks/assets/normal/glow.png" id="6_bh78q"]
 [ext_resource type="Shader" uid="uid://y7623peora1t" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/bloom.gdshader" id="6_f1msb"]
-[ext_resource type="Texture2D" uid="uid://crfpkbqf0tywk" path="res://mods/irida/stages/shucks/assets/darknessred.png" id="9_v0mmg"]
-[ext_resource type="Texture2D" uid="uid://5tiip8kk5bt4" path="res://mods/irida/stages/shucks/assets/darkness.png" id="10_enyig"]
-[ext_resource type="Texture2D" uid="uid://bn7qif8ks7frl" path="res://mods/irida/stages/shucks/assets/chairbg.png" id="11_8u4ca"]
-[ext_resource type="Texture2D" uid="uid://n854crew14hp" path="res://mods/irida/stages/shucks/assets/chair.png" id="12_eqo3a"]
+[ext_resource type="Texture2D" uid="uid://crfpkbqf0tywk" path="res://mods/irida/stages/shucks/assets/normal/darknessred.png" id="9_v0mmg"]
+[ext_resource type="Texture2D" uid="uid://5tiip8kk5bt4" path="res://mods/irida/stages/shucks/assets/normal/darkness.png" id="10_enyig"]
+[ext_resource type="Texture2D" uid="uid://bn7qif8ks7frl" path="res://mods/irida/stages/shucks/assets/chair/chairbg.png" id="11_8u4ca"]
+[ext_resource type="Texture2D" uid="uid://n854crew14hp" path="res://mods/irida/stages/shucks/assets/chair/chair.png" id="12_eqo3a"]
 [ext_resource type="Shader" uid="uid://bkrfhlwy1mno6" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/blendmodes.gdshader" id="12_nthhp"]
-[ext_resource type="Texture2D" uid="uid://cqigdhyln7dbh" path="res://mods/irida/stages/shucks/assets/chairdark.png" id="13_eqo3a"]
-[ext_resource type="Texture2D" uid="uid://cln818wsbe6uo" path="res://mods/irida/stages/shucks/assets/chairglow.png" id="14_yhstw"]
-[ext_resource type="SpriteFrames" uid="uid://tql7fjgqp4pp" path="res://mods/irida/stages/shucks/assets/runhallway.res" id="16_eqo3a"]
+[ext_resource type="Texture2D" uid="uid://cqigdhyln7dbh" path="res://mods/irida/stages/shucks/assets/chair/chairdark.png" id="13_eqo3a"]
+[ext_resource type="Texture2D" uid="uid://cln818wsbe6uo" path="res://mods/irida/stages/shucks/assets/chair/chairglow.png" id="14_yhstw"]
+[ext_resource type="SpriteFrames" uid="uid://tql7fjgqp4pp" path="res://mods/irida/stages/shucks/assets/run/runhallway.res" id="16_eqo3a"]
 [ext_resource type="Shader" uid="uid://j1bagil86udl" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/rimjob.gdshader" id="17_yhstw"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_iruf3"]
@@ -297,7 +297,7 @@ visible = false
 position = Vector2(689.0001, 261.00003)
 scale = Vector2(3.3796012, 3.3796036)
 sprite_frames = ExtResource("16_eqo3a")
-animation = &"end"
+animation = &"hallway"
 script = ExtResource("4_3rqir")
 metadata/_custom_type_script = "uid://xcwf8fppek0h"
 

@@ -67,6 +67,7 @@ enabled=PackedStringArray("res://addons/funkin_tools/plugin.cfg", "res://addons/
 
 folder_colors={
 "res://addons/": "gray",
+"res://bin/": "gray",
 "res://engine/": "blue",
 "res://mods/": "purple",
 "res://mods/irida/": "red",
@@ -1699,5 +1700,6 @@ buffering/agile_event_flushing=true
 [rendering]
 
 renderer/rendering_method="mobile"
+driver/threads/thread_model=2
 textures/vram_compression/import_s3tc_bptc=true
 textures/vram_compression/import_etc2_astc=true

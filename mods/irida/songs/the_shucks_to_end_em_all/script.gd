@@ -5,6 +5,8 @@ extends FunkinScript
 @onready var rose: Character
 @onready var marvin: Character
 
+var spectator_icon: CanvasItem
+
 func _ready_post() -> void:
 	for character: Character in [$detg_shadow, $detg_chair, $detg_run]:
 		character.strumline = opponent.strumline
@@ -32,7 +34,14 @@ func _ready_post() -> void:
 
 	for strumline: Strumline2D in [game.hud.opponent_strumline, game.hud.player_strumline]:
 		strumline.position.y -= 5000
-		
+	
+	spectator_icon = HealthIcon.create_sprite(Game.instance.spectator.icon) if Game.instance.spectator else HealthIcon.create_sprite(HealthIcon.new())
+	spectator_icon.position = Vector2(1000, -25)
+	spectator_icon.flip_h = true
+	spectator_icon.z_index = 1
+	spectator_icon.modulate.a = 0.0
+	game.hud.health_bar.icons.add_child(spectator_icon)
+
 	game.hud.health_bar.reload_icons()
 		
 func _on_step_hit(step: int) -> void:
@@ -103,7 +112,12 @@ func _on_step_hit(step: int) -> void:
 			dark_tween.tween_property(game.stage.get_node("p1/colorcorrection/color_correction"), "material:shader_parameter/brightness", 0, 16 * (Conductor.instance.step_delta / 1))
 			dark_tween.tween_property(game.stage.get_node("p1/colorcorrection/color_correction"), "material:shader_parameter/saturation", -10, 16 * (Conductor.instance.step_delta / 1))
 			dark_tween.tween_property(game.stage.get_node("p1/colorcorrection/color_correction"), "material:shader_parameter/contrast", 30, 16 * (Conductor.instance.step_delta / 1))
-			
+		
+		3231:
+			var rose_icon_tween: Tween = create_tween().set_trans(Tween.TRANS_QUART).set_ease(Tween.EASE_OUT).set_parallel()
+			rose_icon_tween.tween_property(spectator_icon, "modulate:a", 1.0, 1.0)
+			rose_icon_tween.tween_property(spectator_icon, "position:x", 465, 0.5)
+
 		3276:
 			detg.play_anim("look", true, true)
 			
@@ -111,11 +125,34 @@ func _on_step_hit(step: int) -> void:
 			detg.play_anim("look_back", true, true)
 			
 		3745:
+			var rose_icon_tween: Tween = create_tween().set_trans(Tween.TRANS_CIRC).set_ease(Tween.EASE_IN_OUT).set_parallel()
+			rose_icon_tween.tween_property(spectator_icon, "modulate:a", 0.0, 8 * (Conductor.instance.step_delta / 1))
+			rose_icon_tween.tween_property(spectator_icon, "position:x", 1175, 8 * (Conductor.instance.step_delta / 1))
+			rose_icon_tween.tween_property(spectator_icon, "rotation_degrees", 90, 8 * (Conductor.instance.step_delta / 1))
+			
+			var epic_tween:Tween = create_tween().set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_CIRC).set_parallel()
+			
+			for obj: Node in [game.hud.opponent_strumline, game.hud.player_strumline, game.hud.time_label]:
+				epic_tween.tween_property(obj, "position:y", obj.position.y - 720, 16 * (Conductor.instance.step_delta / 1))
+				epic_tween.tween_property(obj, "modulate:a", 1.0, 8 * (Conductor.instance.step_delta / 1))
+
+			epic_tween.tween_property(game.hud.health_bar, "position:y", game.hud.health_bar.position.y + 720, 16 * (Conductor.instance.step_delta / 1))
+			epic_tween.tween_property(game.hud.health_bar, "modulate:a", 0.0, 8 * (Conductor.instance.step_delta / 1))
+			
 			for char: Character in [detg, rose, marvin]:
 				char.play_anim("shut", true, true)
 				char.sprite.speed_scale = 0.82 # why is shut your trap too fast you fucking fuckers
 				
 		3999:
+			var epic_tween:Tween = create_tween().set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_CIRC).set_parallel()
+			
+			for obj: Node in [game.hud.opponent_strumline, game.hud.player_strumline, game.hud.time_label]:
+				epic_tween.tween_property(obj, "position:y", obj.position.y + 720, 16 * (Conductor.instance.step_delta / 1))
+				epic_tween.tween_property(obj, "modulate:a", 1.0, 8 * (Conductor.instance.step_delta / 1))
+
+			epic_tween.tween_property(game.hud.health_bar, "position:y", game.hud.health_bar.position.y - 720, 16 * (Conductor.instance.step_delta / 1))
+			epic_tween.tween_property(game.hud.health_bar, "modulate:a", 1.0, 8 * (Conductor.instance.step_delta / 1))
+
 			for char: Character in [detg, rose, marvin]:
 				char.alt_animation = "_alt"
 				char.sprite.speed_scale = 1
@@ -137,10 +174,21 @@ func _on_step_hit(step: int) -> void:
 			$videos/lyrics.play()
 		
 		4345:
+			var epic_tween:Tween = create_tween().set_trans(Tween.TRANS_CIRC).set_ease(Tween.EASE_IN_OUT).set_parallel()
+			
+			for obj: Node in [game.hud.opponent_strumline, game.hud.time_label]:
+				epic_tween.tween_property(obj, "position:y", obj.position.y - 5000, 8 * (Conductor.instance.step_delta / 1))
+				epic_tween.tween_property(obj, "modulate:a", 0.0, 16 * (Conductor.instance.step_delta / 1))
+				
+			epic_tween.tween_property(game.hud.health_bar, "modulate:a", 0.0, 16 * (Conductor.instance.step_delta / 1))
+			epic_tween.tween_property(game.hud.health_bar, "position:y", game.hud.health_bar.position.y + 5000, 8 * (Conductor.instance.step_delta / 1))
+
 			create_tween().tween_property($videos/lyrics, "modulate:a", 1, 8 * (Conductor.instance.step_delta / 1))
 			
 		4385:
-			create_tween().tween_property(game.hud, "modulate:a", 0, 8 * (Conductor.instance.step_delta / 1))
+			var epic_tween:Tween = create_tween().set_trans(Tween.TRANS_CIRC).set_ease(Tween.EASE_IN_OUT).set_parallel()
+			epic_tween.tween_property(game.hud.player_strumline, "modulate:a", 0.0, 16 * (Conductor.instance.step_delta / 1))
+			epic_tween.tween_property(game.hud.player_strumline, "position:x", game.hud.player_strumline.position.x + 1200, 12 * (Conductor.instance.step_delta / 1))
 
 		4628:
 			game.stage.changePhase("p2")
@@ -152,12 +200,14 @@ func _on_step_hit(step: int) -> void:
 				character.show()
 				character.alt_animation = ""
 		
-			create_tween().tween_property(game.hud, "modulate:a", 1, 16 * (Conductor.instance.step_delta / 1))
+			create_tween().tween_property(game.hud.player_strumline, "modulate:a", 1, 16 * (Conductor.instance.step_delta / 1))
 			
 			game.hud.player_strumline.position.x = 320.0
-			game.hud.opponent_strumline.position.x = -320
+			game.hud.opponent_strumline.position = Vector2(-320, game.hud.opponent_strumline.position.y + 5000)
 			game.hud.opponent_strumline.modulate.a = 0.25
-			game.hud.health_bar.position.y += 5000
+			
+			for obj: Node in [game.hud.health_bar, game.hud.time_label]:
+				obj.modulate.a = 1.0
 		
 		4641:
 			$videos/lyrics.queue_free()
@@ -177,11 +227,13 @@ func _on_step_hit(step: int) -> void:
 			
 		4731:
 			var epic_tween: Tween = create_tween().set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_CIRC).set_parallel(true)
+
+			epic_tween.tween_property(game.hud.opponent_strumline, "position:x", 320.0, 16 * Conductor.instance.step_delta)
+			epic_tween.tween_property(game.hud.player_strumline, "position:x", 960.0, 16 * Conductor.instance.step_delta)
+
+			epic_tween.tween_property(game.hud.health_bar, "position:y", game.hud.health_bar.position.y - 5000, 16 * Conductor.instance.step_delta)
+			epic_tween.tween_property(game.hud.time_label, "position:y", game.hud.time_label.position.y + 5000, 16 * Conductor.instance.step_delta)
 			
-			epic_tween.tween_property(game.hud.opponent_strumline, "position:x", 320.0, 16 * (Conductor.instance.step_delta / 1))
-			epic_tween.tween_property(game.hud.player_strumline, "position:x", 960.0, 16 * (Conductor.instance.step_delta / 1))
-			epic_tween.tween_property(game.hud.health_bar, "position:y", game.hud.health_bar.position.y - 5000, 16 * (Conductor.instance.step_delta / 1))
-		
 		4895, 4913, 4929, 4945, 4969, 4985, 5001, 5017:
 			camera.zoom_target = Vector2(0.8, 0.8)
 			create_tween().set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_EXPO).tween_property(camera, "zoom", Vector2(0.8, 0.8), 8 * (Conductor.instance.step_delta / 1))
@@ -235,29 +287,33 @@ func _on_step_hit(step: int) -> void:
 			game.stage.get_node("p3/run").play("intro")
 			
 			game.stage.get_node("p3/run").animation_finished.connect(
-				func whenweusedtoplay() -> void:
+				func () -> void:
 					game.stage.get_node("p3/run").play("hallway")
 			, CONNECT_ONE_SHOT)
 			
 			game.opponent.play_anim("intro", true, true)
+			game.opponent.animation_finished.connect(
+				func (_anim:StringName) -> void:
+					game.opponent.dance(true)
+			, CONNECT_ONE_SHOT)
 
 			game.player.position += Vector2(500, 500)
 			
-			await get_tree().create_timer(0.62).timeout
+			await get_tree().create_timer(0.67).timeout
 			create_tween().tween_property(game.player, "position", Vector2(game.player.position.x - 500, game.player.position.y - 500), 4 * (Conductor.instance.step_delta / 1)).set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_CIRC)
 		
-		5745:
-			camera.zoom_target = Vector2(0.85, 0.85)
-			create_tween().tween_property(camera, "zoom", Vector2(0.85, 0.85), 16 * (Conductor.instance.step_delta / 1)).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
-			create_tween().tween_property(camera, "position", Vector2(850, 350), 16 * (Conductor.instance.step_delta / 1)).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
-			
 		5681:
 			camera.zoom_target = Vector2(0.85, 0.85)
 			create_tween().tween_property(camera, "zoom", Vector2(0.85, 0.85), 16 * (Conductor.instance.step_delta / 1)).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
 			create_tween().tween_property(camera, "position", Vector2(100, 75), 16 * (Conductor.instance.step_delta / 1)).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
-			
+
+		5745:
+			camera.zoom_target = Vector2(0.85, 0.85)
+			create_tween().tween_property(camera, "zoom", Vector2(0.85, 0.85), 16 * (Conductor.instance.step_delta / 1)).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
+			create_tween().tween_property(camera, "position", Vector2(850, 350), 16 * (Conductor.instance.step_delta / 1)).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN_OUT)
+		
 		5793:
-			camera.position = Vector2(850, 350)
+			camera.position = Vector2(100, 75)
 			
 		5809:
 			camera.zoom_target = Vector2(0.4, 0.4)

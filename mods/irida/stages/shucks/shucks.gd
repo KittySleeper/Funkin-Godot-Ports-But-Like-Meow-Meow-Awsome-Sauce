@@ -26,15 +26,12 @@ func _process(delta: float) -> void:
 		
 	#$p1/colorcorrection/color_correction.material.set_shader_parameter("hue", $p1/colorcorrection/color_correction.material.get_shader_parameter("hue") + (0.85 * (delta * 60)))
 	
-func changePhase(phase: String) -> void:
-	var bullshit:Array = ["p1", "p2", "p3"]
-	
-	for bull: String in bullshit:
-		if bull.contains(phase):
-			get_node(bull).show()
-			print("meow")
+func changePhase(phase: String) -> void:	
+	for child: Node2D in get_children():
+		if child.name.contains(phase):
+			child.show()
 		else:
-			get_node(bull).hide()
+			child.hide()
 			
 	match phase:
 		"dark":

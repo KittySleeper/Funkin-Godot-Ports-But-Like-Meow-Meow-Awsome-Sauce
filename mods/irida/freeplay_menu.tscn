@@ -4,4 +4,4 @@
 
 [node name="FreeplayMenu" unique_id=1733449955 instance=ExtResource("1_62h7e")]
 songs_folder = "res://mods/irida/songs/"
-songs = Array[StringName]([&"shucks", &"the_shucks_to_end_em_all"])
+songs = Array[StringName]([&"shucks", &"the_shucks_to_end_em_all", &"execretion"])

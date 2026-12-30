@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="SongMetadata" format=3 uid="uid://duhl5v8s52jjh"]
+
+[ext_resource type="Script" uid="uid://3bi6wwv6us1w" path="res://engine/gameplay/songs/song_metadata.gd" id="1_jkmjt"]
+
+[resource]
+script = ExtResource("1_jkmjt")
+display_name = &"Floccinaucinihilipilificatiophobia"
+difficulties = Array[String](["megalophobia"])
+metadata/_custom_type_script = "uid://3bi6wwv6us1w"

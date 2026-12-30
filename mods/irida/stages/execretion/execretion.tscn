@@ -1,0 +1,890 @@
+[gd_scene format=3 uid="uid://cr0h3ecb7yx5p"]
+
+[ext_resource type="Script" uid="uid://cbn11cibis767" path="res://mods/irida/stages/execretion/execretion.gd" id="1_0vg25"]
+[ext_resource type="Shader" uid="uid://e2yyftvdlnv3" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/adjust_hsv_cg.gdshader" id="1_hkygu"]
+[ext_resource type="Texture2D" uid="uid://c6ptf5i3lkx0k" path="res://mods/irida/stages/execretion/assets/normal/bg.png" id="2_0vg25"]
+[ext_resource type="Script" uid="uid://dvnwbtnvi747m" path="res://engine/gameplay/stages/character_preview.gd" id="2_sohj3"]
+[ext_resource type="Texture2D" uid="uid://dmegf33bk138j" path="res://mods/irida/stages/execretion/assets/normal/cloud1.png" id="3_xwcvw"]
+[ext_resource type="Texture2D" uid="uid://riw17uyvpw7g" path="res://mods/irida/stages/execretion/assets/normal/sun.png" id="4_bfxxn"]
+[ext_resource type="Texture2D" uid="uid://dlan4thl05mo4" path="res://mods/irida/stages/execretion/assets/normal/sea.png" id="4_wi2f3"]
+[ext_resource type="Texture2D" uid="uid://df7svagvq6vl7" path="res://mods/irida/stages/execretion/assets/normal/cloud2.png" id="5_1lxu8"]
+[ext_resource type="Texture2D" uid="uid://f6f45um8lpfn" path="res://mods/irida/stages/execretion/assets/normal/cloud3.png" id="6_madaj"]
+[ext_resource type="Texture2D" uid="uid://chjic1v2x5qq5" path="res://mods/irida/stages/execretion/assets/normal/light.png" id="6_rm56h"]
+[ext_resource type="Texture2D" uid="uid://gas1mnhry18v" path="res://mods/irida/stages/execretion/assets/normal/block4.png" id="7_cu7sh"]
+[ext_resource type="Texture2D" uid="uid://w7y3gr03n78m" path="res://mods/irida/stages/execretion/assets/normal/blocks.png" id="8_5jus5"]
+[ext_resource type="Texture2D" uid="uid://cgwv8nnl4iuni" path="res://mods/irida/stages/execretion/assets/normal/block2.png" id="9_w7pri"]
+[ext_resource type="Texture2D" uid="uid://ei4sybbpsmnd" path="res://mods/irida/stages/execretion/assets/normal/block3.png" id="10_welat"]
+[ext_resource type="Texture2D" uid="uid://bbyv0ckh7xirh" path="res://mods/irida/stages/execretion/assets/normal/block1.png" id="11_07vwm"]
+[ext_resource type="Texture2D" uid="uid://bqbwwydrllyqy" path="res://mods/irida/stages/execretion/assets/normal/floor.png" id="12_00i6m"]
+[ext_resource type="Texture2D" uid="uid://b0dyh3mwjuxyq" path="res://mods/irida/stages/execretion/assets/normal/pipe1.png" id="13_rsrtq"]
+[ext_resource type="Texture2D" uid="uid://do6hpfjkiompw" path="res://mods/irida/stages/execretion/assets/normal/pipe2.png" id="14_tbfik"]
+[ext_resource type="Texture2D" uid="uid://lykfabs1v0h6" path="res://mods/irida/stages/execretion/assets/normal/pipe3.png" id="15_jmoah"]
+[ext_resource type="Texture2D" uid="uid://bg4ajtdjeq5ih" path="res://mods/irida/stages/execretion/assets/poop/bg.png" id="17_rsrtq"]
+[ext_resource type="Shader" uid="uid://cuwb8oywve3hh" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/dissolve.gdshader" id="17_xjs4p"]
+[ext_resource type="Texture2D" uid="uid://b04fcg8e75ggr" path="res://mods/irida/stages/execretion/assets/poop/block1.png" id="18_tbfik"]
+[ext_resource type="Texture2D" uid="uid://c7tl1lfogctc" path="res://mods/irida/stages/execretion/assets/poop/block2.png" id="19_jmoah"]
+[ext_resource type="Texture2D" uid="uid://b2r56a4vv7xjh" path="res://mods/irida/stages/execretion/assets/poop/cliff.png" id="20_f6n62"]
+[ext_resource type="Texture2D" uid="uid://c1nuiegphocdq" path="res://mods/irida/stages/execretion/assets/poop/debris2.png" id="21_0hvi5"]
+[ext_resource type="Texture2D" uid="uid://bp6fkuuakl82w" path="res://mods/irida/stages/execretion/assets/poop/debris3.png" id="22_1r6xj"]
+[ext_resource type="Texture2D" uid="uid://b5envra2j3itc" path="res://mods/irida/stages/execretion/assets/poop/debris.png" id="23_yjb6j"]
+[ext_resource type="Texture2D" uid="uid://dniuavj2p1vpo" path="res://mods/irida/stages/execretion/assets/poop/fg.png" id="24_bbvha"]
+[ext_resource type="Texture2D" uid="uid://bwdfvigxbxca0" path="res://mods/irida/stages/execretion/assets/poop/floor.png" id="25_42x3y"]
+[ext_resource type="Texture2D" uid="uid://dfosacsd6r4c8" path="res://mods/irida/stages/execretion/assets/poop/light.png" id="26_668kx"]
+[ext_resource type="Texture2D" uid="uid://dt35dd4geha56" path="res://mods/irida/stages/execretion/assets/poop/pipe.png" id="27_aw5us"]
+[ext_resource type="SpriteFrames" uid="uid://c2d0wy7xtkscp" path="res://mods/irida/stages/execretion/assets/poop/animated.res" id="27_cjtrg"]
+[ext_resource type="Texture2D" uid="uid://dthad5407abtb" path="res://mods/irida/stages/execretion/assets/moses/blend.png" id="29_668kx"]
+[ext_resource type="VideoStream" uid="uid://bc4i37tq6v3x7" path="res://mods/irida/videos/execretion/intro.ogv" id="29_jmoah"]
+[ext_resource type="Texture2D" uid="uid://ibe4wcaq8kpo" path="res://mods/irida/stages/execretion/assets/moses/clouds.png" id="30_aw5us"]
+[ext_resource type="Texture2D" uid="uid://c3pit5qrofn6l" path="res://mods/irida/stages/execretion/assets/moses/sun.png" id="30_cjtrg"]
+[ext_resource type="Texture2D" uid="uid://casf1oylb01d0" path="res://mods/irida/stages/execretion/assets/moses/land.png" id="31_krl6n"]
+[ext_resource type="Texture2D" uid="uid://bimuyom71330k" path="res://mods/irida/stages/execretion/assets/under da water/928_Sem_Titulo_20260130232438.png" id="34_asnys"]
+[ext_resource type="SpriteFrames" uid="uid://mel6y8sjo16r" path="res://mods/irida/stages/execretion/assets/moses/wave.res" id="34_aw5us"]
+[ext_resource type="Texture2D" uid="uid://d08jls1iqjm16" path="res://mods/irida/stages/execretion/assets/moses/rocks.png" id="35_hkygu"]
+[ext_resource type="Shader" uid="uid://dpx1i6e8eltm6" path="res://mods/irida/stages/execretion/assets/under da water/float.gdshader" id="36_56pue"]
+[ext_resource type="Texture2D" uid="uid://pb8xsrd4oikf" path="res://mods/irida/stages/execretion/assets/under da water/928_Sem_Titulo_20260130232441.png" id="37_56pue"]
+[ext_resource type="SpriteFrames" uid="uid://cmct8iit2ktxy" path="res://mods/irida/stages/execretion/assets/moses/Pictures.res" id="37_xeqc8"]
+[ext_resource type="Texture2D" uid="uid://slo5lth10vl3" path="res://mods/irida/stages/execretion/assets/under da water/928_Sem_Titulo_20260130232444.png" id="38_iiw1f"]
+[ext_resource type="Texture2D" uid="uid://85i71qg1f8l5" path="res://mods/irida/stages/execretion/assets/under da water/928_Sem_Titulo_20260130232446.png" id="39_mc6fr"]
+[ext_resource type="SpriteFrames" uid="uid://l8xa24kl7o63" path="res://mods/irida/stages/execretion/assets/moses/poop sea transition.res" id="39_wy2im"]
+[ext_resource type="Texture2D" uid="uid://ce6n004e13wj" path="res://mods/irida/stages/execretion/assets/under da water/928_Sem_Titulo_20260130232453.png" id="40_6qv0q"]
+[ext_resource type="Texture2D" uid="uid://bvkefu4vflwt" path="res://mods/irida/stages/execretion/assets/castle/thesky.png" id="40_xjs4p"]
+[ext_resource type="Texture2D" uid="uid://do3hs2cod5jsb" path="res://mods/irida/stages/execretion/assets/under da water/928_Sem_Titulo_20260130232455.png" id="41_ntp1r"]
+[ext_resource type="Texture2D" uid="uid://dcbhea0wig61m" path="res://mods/irida/stages/execretion/assets/under da water/928_Sem_Titulo_20260130232501.png" id="42_7g5ce"]
+[ext_resource type="Texture2D" uid="uid://dvs4nfw5scwne" path="res://mods/irida/stages/execretion/assets/castle/back.png" id="42_hkygu"]
+[ext_resource type="Texture2D" uid="uid://br5mt2vx307p4" path="res://mods/irida/stages/execretion/assets/castle/fort.png" id="43_hkygu"]
+[ext_resource type="SpriteFrames" uid="uid://yei43wuminy8" path="res://mods/irida/stages/execretion/assets/castle/flag2.res" id="43_wlkoa"]
+[ext_resource type="Shader" uid="uid://cimxwehii4xbb" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/god_ray.gdshader" id="44_mc6fr"]
+[ext_resource type="SpriteFrames" uid="uid://bk7lgpiland43" path="res://mods/irida/stages/execretion/assets/castle/flag.res" id="45_k7as6"]
+[ext_resource type="Texture2D" uid="uid://c8xqlbi4d474t" path="res://mods/irida/stages/execretion/assets/castle/base.png" id="46_rm56h"]
+[ext_resource type="Texture2D" uid="uid://bp20jt20arxn0" path="res://mods/irida/stages/execretion/assets/castle/fence.png" id="47_hkygu"]
+[ext_resource type="VideoStream" uid="uid://bfbul6dapgxiw" path="res://mods/irida/videos/execretion/(Scrapped & Outdated) EXECRETION full fanmade cutscene- Jeffy’s Infinite Irida (read description).ogv" id="51_cjtrg"]
+[ext_resource type="VideoStream" uid="uid://mxfykqr8srrc" path="res://mods/irida/videos/execretion/trans.ogv" id="52_wy2im"]
+[ext_resource type="Texture2D" uid="uid://bp7kvdrtsfsk1" path="res://mods/irida/title_cards/execretion.png" id="53_wgky8"]
+[ext_resource type="Shader" uid="uid://xxnveoqp5nm1" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/adjust_hsv_screen.gdshader" id="64_iiw1f"]
+[ext_resource type="Shader" uid="uid://dmrss7jh2ofd0" path="res://the_humble_folder_that_exists_just_for_things_that_will_be_used_for_more_than_one_mod/shaders/simple_bloom.gdshader" id="70_6qv0q"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hkygu"]
+shader = ExtResource("1_hkygu")
+shader_parameter/hue = 0.0
+shader_parameter/saturation = 0.0
+shader_parameter/contrast = 0.0
+shader_parameter/brightness = 0.0
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_bfxxn"]
+blend_mode = 1
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_v82c7"]
+seed = 465
+fractal_type = 2
+fractal_octaves = 2
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_0mg4s"]
+noise = SubResource("FastNoiseLite_v82c7")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_v35s0"]
+noise_type = 2
+seed = 235
+frequency = 0.3282
+cellular_distance_function = 3
+cellular_jitter = 1.4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_4lrjs"]
+noise = SubResource("FastNoiseLite_v35s0")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_psung"]
+noise_type = 4
+frequency = 0.0384
+fractal_type = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_xw7hj"]
+noise = SubResource("FastNoiseLite_psung")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wy2im"]
+shader = ExtResource("17_xjs4p")
+shader_parameter/noisee = SubResource("NoiseTexture2D_0mg4s")
+shader_parameter/noisee2 = SubResource("NoiseTexture2D_4lrjs")
+shader_parameter/noisee3 = SubResource("NoiseTexture2D_xw7hj")
+shader_parameter/progress_f = 0.0
+
+[sub_resource type="Shader" id="Shader_xjs4p"]
+code = "shader_type canvas_item;
+uniform sampler2D noisee;
+uniform sampler2D noisee2;
+uniform sampler2D noisee3;
+render_mode blend_add;
+uniform float progress_f:hint_range(0.0, 1.0, 0.01);
+void fragment() {
+    vec4 main_texture = texture(TEXTURE, UV);
+    vec4 noise_texture = mix(mix(texture(noisee, UV),texture(noisee2, UV),0.33),texture(noisee3, UV),0.1);
+    main_texture.a *= floor(1.0 - progress_f + min(1, noise_texture.x));
+    COLOR = main_texture;
+}
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_asnys"]
+shader = SubResource("Shader_xjs4p")
+shader_parameter/noisee = SubResource("NoiseTexture2D_0mg4s")
+shader_parameter/noisee2 = SubResource("NoiseTexture2D_4lrjs")
+shader_parameter/noisee3 = SubResource("NoiseTexture2D_xw7hj")
+shader_parameter/progress_f = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_axb6c"]
+shader = ExtResource("17_xjs4p")
+shader_parameter/noisee = SubResource("NoiseTexture2D_0mg4s")
+shader_parameter/noisee2 = SubResource("NoiseTexture2D_4lrjs")
+shader_parameter/noisee3 = SubResource("NoiseTexture2D_xw7hj")
+shader_parameter/progress_f = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_t0c03"]
+shader = ExtResource("17_xjs4p")
+shader_parameter/noisee = SubResource("NoiseTexture2D_0mg4s")
+shader_parameter/noisee2 = SubResource("NoiseTexture2D_4lrjs")
+shader_parameter/noisee3 = SubResource("NoiseTexture2D_xw7hj")
+shader_parameter/progress_f = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ugp3h"]
+shader = ExtResource("17_xjs4p")
+shader_parameter/noisee = SubResource("NoiseTexture2D_0mg4s")
+shader_parameter/noisee2 = SubResource("NoiseTexture2D_4lrjs")
+shader_parameter/noisee3 = SubResource("NoiseTexture2D_xw7hj")
+shader_parameter/progress_f = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ykiwa"]
+shader = ExtResource("17_xjs4p")
+shader_parameter/noisee = SubResource("NoiseTexture2D_0mg4s")
+shader_parameter/noisee2 = SubResource("NoiseTexture2D_4lrjs")
+shader_parameter/noisee3 = SubResource("NoiseTexture2D_xw7hj")
+shader_parameter/progress_f = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_w816c"]
+shader = ExtResource("17_xjs4p")
+shader_parameter/noisee = SubResource("NoiseTexture2D_0mg4s")
+shader_parameter/noisee2 = SubResource("NoiseTexture2D_4lrjs")
+shader_parameter/noisee3 = SubResource("NoiseTexture2D_xw7hj")
+shader_parameter/progress_f = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xjs4p"]
+shader = ExtResource("17_xjs4p")
+shader_parameter/noisee = SubResource("NoiseTexture2D_0mg4s")
+shader_parameter/noisee2 = SubResource("NoiseTexture2D_4lrjs")
+shader_parameter/noisee3 = SubResource("NoiseTexture2D_xw7hj")
+shader_parameter/progress_f = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bfxxn"]
+shader = ExtResource("17_xjs4p")
+shader_parameter/noisee = SubResource("NoiseTexture2D_0mg4s")
+shader_parameter/noisee2 = SubResource("NoiseTexture2D_4lrjs")
+shader_parameter/noisee3 = SubResource("NoiseTexture2D_xw7hj")
+shader_parameter/progress_f = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hwf1t"]
+shader = ExtResource("17_xjs4p")
+shader_parameter/noisee = SubResource("NoiseTexture2D_0mg4s")
+shader_parameter/noisee2 = SubResource("NoiseTexture2D_4lrjs")
+shader_parameter/noisee3 = SubResource("NoiseTexture2D_xw7hj")
+shader_parameter/progress_f = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rm56h"]
+shader = ExtResource("17_xjs4p")
+shader_parameter/noisee = SubResource("NoiseTexture2D_0mg4s")
+shader_parameter/noisee2 = SubResource("NoiseTexture2D_4lrjs")
+shader_parameter/noisee3 = SubResource("NoiseTexture2D_xw7hj")
+shader_parameter/progress_f = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hfgsi"]
+shader = ExtResource("17_xjs4p")
+shader_parameter/noisee = SubResource("NoiseTexture2D_0mg4s")
+shader_parameter/noisee2 = SubResource("NoiseTexture2D_4lrjs")
+shader_parameter/noisee3 = SubResource("NoiseTexture2D_xw7hj")
+shader_parameter/progress_f = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_chm2i"]
+shader = ExtResource("17_xjs4p")
+shader_parameter/noisee = SubResource("NoiseTexture2D_0mg4s")
+shader_parameter/noisee2 = SubResource("NoiseTexture2D_4lrjs")
+shader_parameter/noisee3 = SubResource("NoiseTexture2D_xw7hj")
+shader_parameter/progress_f = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_56djv"]
+shader = ExtResource("17_xjs4p")
+shader_parameter/noisee = SubResource("NoiseTexture2D_0mg4s")
+shader_parameter/noisee2 = SubResource("NoiseTexture2D_4lrjs")
+shader_parameter/noisee3 = SubResource("NoiseTexture2D_xw7hj")
+shader_parameter/progress_f = 0.0
+
+[sub_resource type="Gradient" id="Gradient_bfxxn"]
+colors = PackedColorArray(0, 0, 0, 1, 0.62557507, 1.4318898e-06, 5.7756904e-07, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_hwf1t"]
+gradient = SubResource("Gradient_bfxxn")
+fill_to = Vector2(0, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_iiw1f"]
+shader = ExtResource("36_56pue")
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_asnys"]
+blend_mode = 1
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ntp1r"]
+shader = ExtResource("44_mc6fr")
+shader_parameter/angle = 0.67
+shader_parameter/position = 0.245
+shader_parameter/spread = 0.5
+shader_parameter/cutoff = 0.1
+shader_parameter/falloff = 0.64400003059
+shader_parameter/edge_fade = 0.2000000095
+shader_parameter/speed = 1.15
+shader_parameter/ray1_density = 8.0
+shader_parameter/ray2_density = 30.0
+shader_parameter/ray2_intensity = 1.0
+shader_parameter/color = Color(0.96719956, 0.7159233, 0, 0.187)
+shader_parameter/hdr = false
+shader_parameter/seed = 3333.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mc6fr"]
+shader = ExtResource("64_iiw1f")
+shader_parameter/hue = 0.0
+shader_parameter/saturation = 0.0
+shader_parameter/contrast = 0.0
+shader_parameter/brightness = 0.0
+
+[sub_resource type="Shader" id="Shader_iiw1f"]
+code = "shader_type canvas_item;
+
+uniform sampler2D refraction_map;
+
+uniform vec2 refraction_stretch = vec2(1.0, 1.0);
+uniform float refraction_strength : hint_range(0.0, 0.1) = 0.02;
+
+uniform vec4 water_tint : source_color = vec4(0.2, 0.6, 1.0, 0.1);
+uniform float speed : hint_range(0.0, 1.0) = 0.1;
+
+uniform sampler2D SCREEN_TEXTURE : hint_screen_texture, filter_linear_mipmap;
+
+varying vec2 globalposition;
+void vertex(){
+	globalposition = (MODEL_MATRIX * vec4(VERTEX, 0.0, 1.0)).xy;
+}
+
+
+void fragment()
+{
+	vec2 uv = globalposition / 512.0;
+	
+	vec2 refraction_offset = texture(
+		refraction_map, 
+		vec2(
+			mod(uv.x * refraction_stretch.x + TIME * speed, 1.0), 
+			mod(uv.y * refraction_stretch.y + TIME * speed, 1.0))).xy;
+	// Set values between -0.5 and 0.5 (instead of 0 and 1). Otherwise the reflection will move whith increased refraction_strength
+	refraction_offset -= 0.5; 
+	
+	// Get the screen texture and distort it
+	vec4 refraction = texture(SCREEN_TEXTURE, SCREEN_UV - refraction_offset * refraction_strength);
+	
+	vec4 color = vec4(1.0);
+	
+	color.rgb = mix(refraction.rgb, water_tint.rgb, water_tint.a);
+	COLOR = color;
+}"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_iiw1f"]
+offset = Vector3(-1.25, 253.97, 0)
+fractal_octaves = 10
+fractal_lacunarity = 2.195
+fractal_weighted_strength = 0.59
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_mc6fr"]
+noise = SubResource("FastNoiseLite_iiw1f")
+seamless = true
+seamless_blend_skirt = 0.505
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6qv0q"]
+shader = SubResource("Shader_iiw1f")
+shader_parameter/refraction_map = SubResource("NoiseTexture2D_mc6fr")
+shader_parameter/refraction_stretch = Vector2(1, 1)
+shader_parameter/refraction_strength = 0.0150000007125
+shader_parameter/water_tint = Color(0.5802685, 0.27395758, 0.025840001, 0.1)
+shader_parameter/speed = 0.1
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7g5ce"]
+shader = ExtResource("70_6qv0q")
+shader_parameter/Threshold = 0.1
+shader_parameter/Intensity = 1.0
+
+[node name="execretion" type="Node2D" unique_id=950191400 node_paths=PackedStringArray("spawn_spectator", "spawn_player", "spawn_opponent")]
+material = SubResource("ShaderMaterial_hkygu")
+script = ExtResource("1_0vg25")
+default_zoom = 0.5
+spawn_spectator = NodePath("spectator")
+spawn_player = NodePath("player")
+spawn_opponent = NodePath("opponent")
+
+[node name="ba_rect" type="ColorRect" parent="." unique_id=1437699911]
+visible = false
+modulate = Color(1, 1, 1, 0)
+offset_left = -1979.0
+offset_top = -1860.0
+offset_right = 3465.0
+offset_bottom = 748.0
+
+[node name="normal" type="Node2D" parent="." unique_id=752890803]
+
+[node name="nbg" type="Parallax2D" parent="normal" unique_id=1990605477]
+scroll_scale = Vector2(0.1, 0.1)
+repeat_times = 4
+
+[node name="Bg" type="Sprite2D" parent="normal/nbg" unique_id=899871362]
+position = Vector2(-1350, -631)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("2_0vg25")
+centered = false
+
+[node name="ncloud1" type="Parallax2D" parent="normal" unique_id=1013892115]
+scroll_scale = Vector2(0.15, 0.15)
+
+[node name="Cloud1" type="Sprite2D" parent="normal/ncloud1" unique_id=572635312]
+position = Vector2(-490, -465)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("3_xwcvw")
+centered = false
+
+[node name="sea" type="Parallax2D" parent="normal" unique_id=133984729]
+scroll_scale = Vector2(0.2, 0.15)
+
+[node name="Sea" type="Sprite2D" parent="normal/sea" unique_id=110894462]
+position = Vector2(-1363, 125)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("4_wi2f3")
+centered = false
+
+[node name="sun" type="Parallax2D" parent="normal" unique_id=433973689]
+scroll_scale = Vector2(0.5, 0.2)
+scroll_offset = Vector2(-388.2461, -726.1986)
+
+[node name="sun" type="Sprite2D" parent="normal/sun" unique_id=1324553891]
+position = Vector2(1066.782, 2500)
+texture = ExtResource("4_bfxxn")
+
+[node name="light" type="Sprite2D" parent="normal/sun/sun" unique_id=1163418576]
+material = SubResource("CanvasItemMaterial_bfxxn")
+position = Vector2(8, 60)
+scale = Vector2(1.6927968, 1.6927966)
+texture = ExtResource("6_rm56h")
+
+[node name="ncloud2" type="Parallax2D" parent="normal" unique_id=406538003]
+scroll_scale = Vector2(0.3, 0.3)
+
+[node name="Cloud2" type="Sprite2D" parent="normal/ncloud2" unique_id=1404505170]
+position = Vector2(1065, -805)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("5_1lxu8")
+centered = false
+
+[node name="ncloud3" type="Parallax2D" parent="normal" unique_id=1153112014]
+scroll_scale = Vector2(0.32, 0.32)
+
+[node name="Cloud3" type="Sprite2D" parent="normal/ncloud3" unique_id=1669276630]
+position = Vector2(-1835, -835)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("6_madaj")
+centered = false
+
+[node name="ppipe1" type="Parallax2D" parent="normal" unique_id=206682284]
+scroll_scale = Vector2(0.7, 0.7)
+
+[node name="Pipe1" type="Sprite2D" parent="normal/ppipe1" unique_id=618813560]
+position = Vector2(610, -290)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("13_rsrtq")
+centered = false
+
+[node name="parallax_2d" type="Parallax2D" parent="normal" unique_id=2142505075]
+scroll_scale = Vector2(0.4, 0.4)
+
+[node name="Pipe3" type="Sprite2D" parent="normal/parallax_2d" unique_id=367071956]
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("15_jmoah")
+centered = false
+
+[node name="nblock4" type="Parallax2D" parent="normal" unique_id=1507762247]
+scroll_scale = Vector2(0.6, 0.6)
+
+[node name="Block4" type="Sprite2D" parent="normal/nblock4" unique_id=640842407]
+position = Vector2(1792.1411, -304.2708)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("7_cu7sh")
+centered = false
+
+[node name="nblock" type="Parallax2D" parent="normal" unique_id=1853102699]
+scroll_scale = Vector2(0.5, 0.5)
+
+[node name="Blocks" type="Sprite2D" parent="normal/nblock" unique_id=1549460424]
+position = Vector2(75, -505)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("8_5jus5")
+centered = false
+
+[node name="nblock2" type="Parallax2D" parent="normal" unique_id=1752921975]
+scroll_scale = Vector2(0.75, 0.75)
+
+[node name="Block2" type="Sprite2D" parent="normal/nblock2" unique_id=949054617]
+position = Vector2(1035, -170)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("9_w7pri")
+centered = false
+
+[node name="nblock3" type="Parallax2D" parent="normal" unique_id=468845639]
+
+[node name="Block3" type="Sprite2D" parent="normal/nblock3" unique_id=786853408]
+position = Vector2(-1080, -530)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("10_welat")
+centered = false
+
+[node name="nblock1" type="Parallax2D" parent="normal" unique_id=322434455]
+
+[node name="Block1" type="Sprite2D" parent="normal/nblock1" unique_id=789091313]
+position = Vector2(-1490, -200)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("11_07vwm")
+centered = false
+
+[node name="Floor" type="Sprite2D" parent="normal" unique_id=2135326677]
+position = Vector2(-2000, 10)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("12_00i6m")
+centered = false
+
+[node name="ppipe2" type="Parallax2D" parent="normal" unique_id=899481763]
+scale = Vector2(1.2, 1.2)
+scroll_scale = Vector2(1.2, 1.2)
+scroll_offset = Vector2(123, -58)
+
+[node name="Pipe2" type="Sprite2D" parent="normal/ppipe2" unique_id=396983746]
+z_index = 4
+texture = ExtResource("14_tbfik")
+centered = false
+
+[node name="shaketimer" type="Timer" parent="normal" unique_id=787480940]
+wait_time = 0.1
+
+[node name="poop" type="Node2D" parent="." unique_id=1516508422]
+visible = false
+
+[node name="pbg" type="Parallax2D" parent="poop" unique_id=1917360960]
+scroll_scale = Vector2(0.2, 0.2)
+
+[node name="bg" type="Sprite2D" parent="poop/pbg" unique_id=2096463702]
+material = SubResource("ShaderMaterial_wy2im")
+position = Vector2(-1906.0002, -830.0001)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("17_rsrtq")
+centered = false
+
+[node name="light" type="Sprite2D" parent="poop/pbg" unique_id=45615314]
+material = SubResource("ShaderMaterial_asnys")
+position = Vector2(-1906.0002, -829.00006)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("26_668kx")
+centered = false
+
+[node name="pcliff" type="Parallax2D" parent="poop" unique_id=917347884]
+scroll_scale = Vector2(0.45, 0.45)
+
+[node name="cliff" type="Sprite2D" parent="poop/pcliff" unique_id=1144714615]
+material = SubResource("ShaderMaterial_axb6c")
+position = Vector2(1860.0052, -542.53613)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("20_f6n62")
+centered = false
+
+[node name="waterfall_2" type="AnimatedSprite2D" parent="poop/pcliff" unique_id=568732064]
+material = SubResource("ShaderMaterial_t0c03")
+position = Vector2(-1500, -860)
+scale = Vector2(1.2, 1.2)
+sprite_frames = ExtResource("27_cjtrg")
+animation = &"waterfall2"
+autoplay = "waterfall2"
+frame_progress = 0.15577076
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="pdebris1" type="Parallax2D" parent="poop" unique_id=2143628434]
+scroll_scale = Vector2(0.65, 0.65)
+
+[node name="debris" type="Sprite2D" parent="poop/pdebris1" unique_id=1713593087]
+material = SubResource("ShaderMaterial_ugp3h")
+position = Vector2(-910, -530)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("23_yjb6j")
+centered = false
+
+[node name="pdebris1_2" type="Parallax2D" parent="poop" unique_id=950993827]
+scroll_scale = Vector2(0.75, 0.75)
+
+[node name="debris_2" type="Sprite2D" parent="poop/pdebris1_2" unique_id=1044104844]
+material = SubResource("ShaderMaterial_ykiwa")
+position = Vector2(-1310, -325)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_0hvi5")
+centered = false
+
+[node name="debris_3" type="Sprite2D" parent="poop/pdebris1_2" unique_id=2041808333]
+material = SubResource("ShaderMaterial_w816c")
+position = Vector2(1425, -200)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("22_1r6xj")
+centered = false
+
+[node name="ppipe" type="Parallax2D" parent="poop" unique_id=277377299]
+scroll_scale = Vector2(0.4, 0.4)
+
+[node name="pipe" type="Sprite2D" parent="poop/ppipe" unique_id=678649388]
+material = SubResource("ShaderMaterial_xjs4p")
+position = Vector2(170, 290)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("27_aw5us")
+centered = false
+
+[node name="pblock_1" type="Parallax2D" parent="poop" unique_id=1226189283]
+scroll_scale = Vector2(0.5, 0.5)
+
+[node name="block_1" type="Sprite2D" parent="poop/pblock_1" unique_id=3484131]
+material = SubResource("ShaderMaterial_bfxxn")
+position = Vector2(-65, -335)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("18_tbfik")
+centered = false
+
+[node name="pblock_2" type="Parallax2D" parent="poop" unique_id=1362180838]
+scroll_scale = Vector2(0.52, 0.52)
+
+[node name="block_2" type="Sprite2D" parent="poop/pblock_2" unique_id=1815903794]
+material = SubResource("ShaderMaterial_hwf1t")
+position = Vector2(660, -285)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("19_jmoah")
+centered = false
+
+[node name="pplant" type="Parallax2D" parent="poop" unique_id=1436985464]
+scroll_scale = Vector2(0.7, 0.7)
+
+[node name="plant" type="AnimatedSprite2D" parent="poop/pplant" unique_id=290771749]
+material = SubResource("ShaderMaterial_rm56h")
+position = Vector2(785, -490)
+scale = Vector2(1.2, 1.2)
+sprite_frames = ExtResource("27_cjtrg")
+animation = &"PP_execretion"
+autoplay = "PP_execretion"
+frame_progress = 0.48400247
+centered = false
+
+[node name="fg" type="Sprite2D" parent="poop" unique_id=1830199542]
+material = SubResource("ShaderMaterial_hfgsi")
+position = Vector2(3881, 666)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("24_bbvha")
+centered = false
+
+[node name="floor" type="Sprite2D" parent="poop" unique_id=165981277]
+material = SubResource("ShaderMaterial_chm2i")
+position = Vector2(-2000, -250)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("25_42x3y")
+centered = false
+
+[node name="waterfall" type="AnimatedSprite2D" parent="poop" unique_id=7064238]
+material = SubResource("ShaderMaterial_56djv")
+position = Vector2(-1995, -1195)
+scale = Vector2(1.2, 1.2)
+sprite_frames = ExtResource("27_cjtrg")
+animation = &"waterfall1"
+autoplay = "waterfall1"
+frame_progress = 0.060750525
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="parallax_2d" type="Parallax2D" parent="poop" unique_id=1499343045]
+
+[node name="h" type="CanvasLayer" parent="poop" unique_id=594651485]
+layer = 0
+
+[node name="headach" type="Node2D" parent="poop/h" unique_id=1619621662]
+unique_name_in_owner = true
+visible = false
+
+[node name="bg" type="TextureRect" parent="poop/h/headach" unique_id=1561456106]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1280.0
+offset_bottom = 720.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_hwf1t")
+
+[node name="drown" type="Node2D" parent="." unique_id=1603409009]
+visible = false
+position = Vector2(455, -267)
+
+[node name="928_sem_titulo_20260130232438" type="Sprite2D" parent="drown" unique_id=1042686156]
+position = Vector2(639.9999, 360)
+scale = Vector2(1.22, 1.22)
+texture = ExtResource("34_asnys")
+
+[node name="928_sem_titulo_20260130232444" type="Sprite2D" parent="drown" unique_id=63736513]
+material = SubResource("ShaderMaterial_iiw1f")
+position = Vector2(639.35986, 359.6399)
+scale = Vector2(1.22, 1.22)
+texture = ExtResource("38_iiw1f")
+
+[node name="928_sem_titulo_20260130232446" type="Sprite2D" parent="drown" unique_id=1495455673]
+material = SubResource("ShaderMaterial_iiw1f")
+position = Vector2(639.35986, 359.6399)
+scale = Vector2(1.22, 1.22)
+texture = ExtResource("39_mc6fr")
+
+[node name="928_sem_titulo_20260130232453" type="Sprite2D" parent="drown" unique_id=1860934555]
+material = SubResource("ShaderMaterial_iiw1f")
+position = Vector2(639.35986, 359.6399)
+scale = Vector2(1.22, 1.22)
+texture = ExtResource("40_6qv0q")
+
+[node name="parallax_2d" type="Parallax2D" parent="drown" unique_id=1269467779]
+scroll_scale = Vector2(1, 0.45)
+scroll_offset = Vector2(-27, -389.183)
+
+[node name="928_sem_titulo_20260130232455" type="Sprite2D" parent="drown/parallax_2d" unique_id=301109109]
+position = Vector2(666.03735, 494.08337)
+scale = Vector2(1.22, 1.22)
+texture = ExtResource("41_ntp1r")
+
+[node name="928_sem_titulo_20260130232501" type="Sprite2D" parent="drown" unique_id=139564552]
+material = SubResource("ShaderMaterial_iiw1f")
+position = Vector2(639.35986, 359.6399)
+scale = Vector2(1.22, 1.22)
+texture = ExtResource("42_7g5ce")
+
+[node name="928_sem_titulo_20260130232441" type="Sprite2D" parent="drown" unique_id=1327540467]
+material = SubResource("CanvasItemMaterial_asnys")
+position = Vector2(639.35986, 359.63965)
+scale = Vector2(1.22, 1.22)
+texture = ExtResource("37_56pue")
+metadata/_edit_lock_ = true
+
+[node name="ray" type="ColorRect" parent="drown" unique_id=1234207369]
+material = SubResource("ShaderMaterial_ntp1r")
+offset_left = -788.0
+offset_top = -904.0
+offset_right = 2390.0
+offset_bottom = 1511.0
+
+[node name="moss" type="Node2D" parent="." unique_id=1791602373]
+visible = false
+
+[node name="mblend" type="Parallax2D" parent="moss" unique_id=1636933354]
+scroll_scale = Vector2(1.1, 1)
+
+[node name="blend" type="Sprite2D" parent="moss/mblend" unique_id=409343720]
+position = Vector2(-2000, -1400)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("29_668kx")
+centered = false
+
+[node name="msun" type="Parallax2D" parent="moss" unique_id=389523099]
+scroll_scale = Vector2(1.05, 1)
+
+[node name="sun" type="Sprite2D" parent="moss/msun" unique_id=598719136]
+position = Vector2(318, -740)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("30_cjtrg")
+centered = false
+
+[node name="mclouds" type="Parallax2D" parent="moss" unique_id=1954402313]
+scroll_scale = Vector2(1.1, 1)
+
+[node name="clouds" type="Sprite2D" parent="moss/mclouds" unique_id=883840145]
+position = Vector2(-2000, -1400)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("30_aw5us")
+centered = false
+
+[node name="land" type="Sprite2D" parent="moss" unique_id=1314128699]
+position = Vector2(-2000, -1400)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("31_krl6n")
+centered = false
+
+[node name="waves" type="AnimatedSprite2D" parent="moss" unique_id=2101838090]
+position = Vector2(-2000, -1400)
+scale = Vector2(1.2, 1.2)
+sprite_frames = ExtResource("34_aw5us")
+animation = &"wave"
+autoplay = "wave"
+frame_progress = 0.8167842
+centered = false
+
+[node name="rocks" type="Sprite2D" parent="moss" unique_id=624071973]
+position = Vector2(-1919.0001, -272)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("35_hkygu")
+centered = false
+
+[node name="moss_black" type="Node2D" parent="." unique_id=1855610803]
+visible = false
+
+[node name="color_rect" type="ColorRect" parent="moss_black" unique_id=1078004908]
+offset_left = -11517.0
+offset_top = -3289.0
+offset_right = 7187.0
+offset_bottom = 4678.0
+color = Color(0, 0, 0, 1)
+
+[node name="parallax_2d" type="Parallax2D" parent="moss_black" unique_id=582496655]
+repeat_size = Vector2(0, 3529.555)
+autoscroll = Vector2(0, -480)
+repeat_times = 2
+
+[node name="pictures" type="AnimatedSprite2D" parent="moss_black/parallax_2d" unique_id=487169071]
+position = Vector2(-1100, -1284)
+sprite_frames = ExtResource("37_xeqc8")
+animation = &"The_Pictures"
+autoplay = "The_Pictures"
+frame_progress = 0.7219881
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="castle" type="Node2D" parent="." unique_id=593664462]
+visible = false
+position = Vector2(-340, 140)
+
+[node name="csky" type="Parallax2D" parent="castle" unique_id=1908199141]
+scroll_scale = Vector2(0.9, 0.9)
+
+[node name="thesky" type="Sprite2D" parent="castle/csky" unique_id=599069471]
+position = Vector2(-2000, -2000)
+texture = ExtResource("40_xjs4p")
+centered = false
+
+[node name="cback" type="Parallax2D" parent="castle" unique_id=1153672542]
+scroll_scale = Vector2(0.95, 0.95)
+
+[node name="back" type="Sprite2D" parent="castle/cback" unique_id=2082047326]
+position = Vector2(-2000, -1453)
+texture = ExtResource("42_hkygu")
+centered = false
+
+[node name="fort" type="Sprite2D" parent="castle" unique_id=296302581]
+position = Vector2(-520, -1947)
+texture = ExtResource("43_hkygu")
+centered = false
+
+[node name="flag2" type="AnimatedSprite2D" parent="castle" unique_id=596381636]
+position = Vector2(-2000, -2000)
+sprite_frames = ExtResource("43_wlkoa")
+animation = &"flag2"
+autoplay = "flag2"
+centered = false
+
+[node name="base" type="Sprite2D" parent="castle" unique_id=882477525]
+position = Vector2(-2000, -2000)
+texture = ExtResource("46_rm56h")
+centered = false
+
+[node name="flag1" type="AnimatedSprite2D" parent="castle" unique_id=409497214]
+position = Vector2(-2000, -2000)
+sprite_frames = ExtResource("45_k7as6")
+animation = &"flag"
+autoplay = "flag"
+centered = false
+
+[node name="fence" type="Sprite2D" parent="castle" unique_id=671885573]
+position = Vector2(-2000, -397)
+texture = ExtResource("47_hkygu")
+centered = false
+
+[node name="player" type="Marker2D" parent="." unique_id=411551278]
+position = Vector2(1232, 140)
+script = ExtResource("2_sohj3")
+
+[node name="opponent" type="Marker2D" parent="." unique_id=48928527]
+position = Vector2(-108, 140)
+script = ExtResource("2_sohj3")
+
+[node name="spectator" type="Marker2D" parent="." unique_id=534075029]
+position = Vector2(18552, -7905)
+script = ExtResource("2_sohj3")
+
+[node name="videos" type="CanvasLayer" parent="." unique_id=1490682991]
+layer = 0
+
+[node name="hsv_shader" type="ColorRect" parent="videos" unique_id=1832118101]
+visible = false
+material = SubResource("ShaderMaterial_mc6fr")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="water_distort" type="ColorRect" parent="videos" unique_id=1044276959]
+visible = false
+material = SubResource("ShaderMaterial_6qv0q")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="intro" type="VideoStreamPlayer" parent="videos" unique_id=145948133]
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+stream = ExtResource("29_jmoah")
+metadata/_edit_lock_ = true
+
+[node name="grow_up" type="VideoStreamPlayer" parent="videos" unique_id=1521584219]
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+stream = ExtResource("52_wy2im")
+volume_db = -80.0
+metadata/_edit_lock_ = true
+
+[node name="cutscene_of_all_time" type="VideoStreamPlayer" parent="videos" unique_id=1178919854]
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+stream = ExtResource("51_cjtrg")
+volume_db = -80.0
+metadata/_edit_use_anchors_ = true
+metadata/_edit_lock_ = true
+
+[node name="back_buffer_copy" type="BackBufferCopy" parent="videos" unique_id=1803730707]
+copy_mode = 2
+
+[node name="poopy" type="AnimatedSprite2D" parent="videos" unique_id=1472036644]
+unique_name_in_owner = true
+visible = false
+position = Vector2(640, 360)
+sprite_frames = ExtResource("39_wy2im")
+animation = &"poop_wave"
+
+[node name="title_card" type="CanvasLayer" parent="." unique_id=23168053]
+
+[node name="card" type="Sprite2D" parent="title_card" unique_id=1676929382]
+visible = false
+position = Vector2(640, 360)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("53_wgky8")
+
+[node name="bloom" type="ColorRect" parent="title_card" unique_id=1956919877]
+material = SubResource("ShaderMaterial_7g5ce")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

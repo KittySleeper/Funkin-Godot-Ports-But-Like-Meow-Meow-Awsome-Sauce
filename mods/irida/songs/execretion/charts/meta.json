@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#B06E38",
+	"opponentModeAllowed": false,
+	"icon": "poop",
+	"difficulties": [
+		"normal"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Execretion",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 190
+}

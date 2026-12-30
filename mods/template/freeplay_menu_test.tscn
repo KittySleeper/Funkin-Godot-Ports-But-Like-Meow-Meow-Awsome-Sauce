@@ -4,4 +4,4 @@
 
 [node name="FreeplayMenu" unique_id=1733449955 instance=ExtResource("1_amtol")]
 songs_folder = "res://mods/template/songs/"
-songs = Array[StringName]([&"test"])
+songs = Array[StringName]([&"test", &"floccinaucinihilipilificatiophobia"])

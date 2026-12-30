@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dmoepm00llloi" path="res://engine/gameplay/characters/character.gd" id="1_fy4la"]
 [ext_resource type="Script" uid="uid://b7lu04jsahckp" path="res://engine/gameplay/characters/health_icon.gd" id="2_45b8r"]
-[ext_resource type="Texture2D" uid="uid://d2c1hlp80sm2q" path="res://mods/funkin/characters/gf/icon.png" id="3_lohxl"]
+[ext_resource type="Texture2D" uid="uid://bh6dot22l1m37" path="res://mods/irida/characters/shucks/rose/icon.png" id="3_htjwq"]
 [ext_resource type="Script" uid="uid://c5ju3u657fyae" path="res://addons/gdanimate/animate_symbol_2d.gd" id="4_vmb1p"]
 [ext_resource type="Script" uid="uid://dy4vnmv4435ty" path="res://addons/gdanimate/formats/animate_symbol_library.gd" id="5_m358q"]
 [ext_resource type="Script" uid="uid://dkyyuwqo0dy7q" path="res://addons/gdanimate/formats/texture_atlas/atlas.gd" id="6_nwq01"]
@@ -13,8 +13,8 @@
 
 [sub_resource type="Resource" id="Resource_1qgms"]
 script = ExtResource("2_45b8r")
-texture = ExtResource("3_lohxl")
-color = Color(0.647288, 0, 0.3019, 1)
+texture = ExtResource("3_htjwq")
+color = Color(0.46666667, 0.7411765, 0.80784315, 1)
 
 [sub_resource type="Resource" id="Resource_rd82c"]
 script = ExtResource("6_nwq01")

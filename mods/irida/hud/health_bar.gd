@@ -55,7 +55,7 @@ func _process(delta: float) -> void:
 		last_song_health = lerped_health
 
 	bar.value = lerped_health
-	for icon: CanvasItem in [opponent_icon, player_icon]:
+	for icon: CanvasItem in icons.get_children():
 		icon.scale = Vector2(1.2, 1.2).lerp(Vector2.ONE, icon_lerp())
 
 	_update_icon_animation(player_icon, true)

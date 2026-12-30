@@ -146,11 +146,12 @@ static func load_legacy(song_folder: String, difficulty: StringName) -> Chart:
 
 	chart.sort()
 
-	var stacked_note_count: int = chart.remove_stacked_notes()
-	print("Loaded LegacyFunkinChart(%s) with %s stacked notes detected." % [
-		song_data["song"],
-		stacked_note_count,
-	])
+	if song_data["song"] != "floccinaucinihilipilificatiophobia":
+		var stacked_note_count: int = chart.remove_stacked_notes()
+		print("Loaded LegacyFunkinChart(%s) with %s stacked notes detected." % [
+			song_data["song"],
+			stacked_note_count,
+		])
 
 	chart.set_timings()
 	return chart

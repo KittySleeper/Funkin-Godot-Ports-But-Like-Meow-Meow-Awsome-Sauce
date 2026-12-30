@@ -11,7 +11,7 @@
 [ext_resource type="VideoStream" uid="uid://d4d8w30ssrjic" path="res://mods/irida/videos/shucks/youbitch.ogv" id="8_sf6ch"]
 [ext_resource type="PackedScene" uid="uid://cpuh1e7qkhc5k" path="res://mods/irida/characters/shucks/detg/char/run/char.tscn" id="11_jmssk"]
 [ext_resource type="PackedScene" uid="uid://duf5023acelpp" path="res://mods/irida/characters/shucks/marvin/char/run/char.tscn" id="11_sfikv"]
-[ext_resource type="SpriteFrames" uid="uid://0n8s3qqpaqc8" path="res://mods/irida/stages/shucks/assets/ShucksText.res" id="12_jmssk"]
+[ext_resource type="SpriteFrames" uid="uid://0n8s3qqpaqc8" path="res://mods/irida/stages/shucks/assets/chair/ShucksText.res" id="12_jmssk"]
 [ext_resource type="Script" uid="uid://xcwf8fppek0h" path="res://engine/common/animated_sprite.gd" id="13_lf42v"]
 
 [node name="script" type="Node2D" unique_id=591322033]
